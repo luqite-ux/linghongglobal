@@ -23,6 +23,7 @@ const jetbrains = JetBrains_Mono({ subsets: ['latin'], variable: '--font-jetbrai
 export async function generateMetadata(): Promise<Metadata> {
   const tenant = await getTenantSiteData('en')
   const baseUrl = resolveSiteBaseUrl(tenant.domain)
+  const isCanonical = Boolean(process.env.NEXT_PUBLIC_CANONICAL_HOST?.trim())
 
   return {
     metadataBase: new URL(baseUrl),
@@ -32,6 +33,21 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     description: tenant.siteDescription,
     keywords: tenant.seoKeywords,
+    robots: isCanonical
+      ? {
+          index: true,
+          follow: true,
+          'max-image-preview': 'large',
+          googleBot: {
+            index: true,
+            follow: true,
+            'max-image-preview': 'large',
+          },
+        }
+      : {
+          index: false,
+          follow: false,
+        },
     icons: {
       icon: [
         { url: '/icon.png', sizes: '192x192', type: 'image/png' },

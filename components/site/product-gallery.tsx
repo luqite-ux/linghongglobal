@@ -21,6 +21,8 @@ export function ProductGallery({
         <img
           src={activeUrl}
           alt={`${productName} - view ${selected + 1}`}
+          width={800}
+          height={600}
           className="h-full w-full object-contain p-6"
         />
       </div>
@@ -44,6 +46,8 @@ export function ProductGallery({
               <img
                 src={imgUrl}
                 alt={`${productName} angle ${idx + 1}`}
+                width={320}
+                height={240}
                 className="h-full w-full object-contain"
                 loading="lazy"
               />

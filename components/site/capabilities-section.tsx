@@ -90,6 +90,8 @@ export function CapabilitiesSection({
             <img
               src={banner2 || ASSETS.banner2}
               alt="Robotic stamping line with yellow robot arms beside large presses"
+              width={1200}
+              height={675}
               className="aspect-[16/9] w-full object-cover object-right"
               loading="lazy"
             />
@@ -102,6 +104,8 @@ export function CapabilitiesSection({
             <img
               src={banner3 || ASSETS.banner3}
               alt="Hexagon coordinate measuring machine inspecting a stamped part"
+              width={1200}
+              height={675}
               className="aspect-[16/9] w-full object-cover object-right"
               loading="lazy"
             />
@@ -146,6 +150,8 @@ export function CapabilitiesSection({
                           <img
                             src={url}
                             alt={`${group.captionPrefix} ${idx + 1} - Kunshan Linghong Hardware`}
+                            width={800}
+                            height={600}
                             className="h-full w-full object-cover"
                             loading="lazy"
                           />

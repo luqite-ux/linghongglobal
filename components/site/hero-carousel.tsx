@@ -121,6 +121,8 @@ export function HeroCarousel({
               <img
                 src={s.image || '/placeholder.svg'}
                 alt={s.alt}
+                width={1920}
+                height={800}
                 style={{ objectPosition: s.objectPosition }}
                 className="h-full w-full object-cover"
                 loading={i === 0 ? 'eager' : 'lazy'}

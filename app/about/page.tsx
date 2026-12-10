@@ -65,6 +65,8 @@ export default async function AboutPage() {
               <img
                 src={tenant.bannerUrls[1] || tenant.factoryGallery[0] || '/placeholder.svg'}
                 alt="Robotic stamping line at Kunshan Linghong Hardware factory"
+                width={1200}
+                height={675}
                 className="aspect-[16/9] w-full object-cover object-right"
               />
             </div>

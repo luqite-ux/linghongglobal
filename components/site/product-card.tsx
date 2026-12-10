@@ -18,6 +18,8 @@ export function ProductCard({
         <img
           src={product.image || '/placeholder.svg'}
           alt={product.name}
+          width={800}
+          height={600}
           className="h-full w-full object-contain p-3 transition-transform duration-300 group-hover:scale-[1.03]"
           loading="lazy"
         />

@@ -60,6 +60,8 @@ export function SiteHeader({
           <img
             src={logoUrl || ASSETS.logo}
             alt="LH Kunshan Linghong Hardware logo"
+            width={134}
+            height={40}
             className="h-10 w-auto object-contain"
           />
         </Link>

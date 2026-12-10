@@ -33,6 +33,9 @@ export function SiteFooter({
             <img
               src={logoUrl || ASSETS.logo}
               alt="LH Kunshan Linghong Hardware logo"
+              width={134}
+              height={40}
+              loading="lazy"
               className="h-10 w-auto object-contain"
             />
           </Link>

@@ -51,7 +51,7 @@ export function CertificatesSection({
                       className="group relative block aspect-[210/297] w-full overflow-hidden rounded-md border border-border bg-background"
                     >
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={c.src || '/placeholder.svg'} alt={c.alt} className="h-full w-full object-contain" />
+                      <img src={c.src || '/placeholder.svg'} alt={c.alt} width={420} height={594} loading="lazy" className="h-full w-full object-contain" />
                       <span className="absolute bottom-2 right-2 inline-flex size-8 items-center justify-center rounded-md border border-border bg-background text-foreground opacity-90 group-hover:text-primary">
                         <ZoomIn className="size-4" />
                       </span>
