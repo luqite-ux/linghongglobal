@@ -115,7 +115,7 @@ export default async function HomePage() {
       </RevealBlock>
 
       <RevealBlock>
-        <section id="faq" className="border-b border-border bg-background py-20">
+        <section id="faq" data-section-id="faq-updates-and-rfq" className="border-b border-border bg-background py-20">
           <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
             <div className="lg:col-span-4">
               <p className="font-mono text-sm font-medium uppercase tracking-widest text-copper">

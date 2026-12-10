@@ -28,7 +28,7 @@ export function CertificatesSection({
   ]
 
   return (
-    <section id="certifications" className="border-b border-border bg-background py-20">
+    <section id="certifications" data-section-id="certifications-dual-cards" className="border-b border-border bg-background py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {!standalone && (
           <div className="max-w-2xl">

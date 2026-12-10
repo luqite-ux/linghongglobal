@@ -27,7 +27,7 @@ export function ProductShowcase({
   const list = active === 'all' ? products : products.filter((p) => p.categorySlug === active)
 
   return (
-    <section id="products" className="border-b border-border bg-background py-20">
+    <section id="products" data-section-id="product-portfolio-showcase" className="border-b border-border bg-background py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div className="max-w-2xl">

@@ -4,7 +4,7 @@ import { CASES, ECOSYSTEM } from '@/lib/site-data'
 
 export function CasesSection({ standalone = false }: { standalone?: boolean }) {
   return (
-    <section id="cases" className="border-b border-border bg-background py-20">
+    <section id="cases" data-section-id="cases-and-partner-ecosystem" className="border-b border-border bg-background py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {!standalone && (
           <div className="flex flex-wrap items-end justify-between gap-6">

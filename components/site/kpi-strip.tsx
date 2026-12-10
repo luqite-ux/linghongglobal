@@ -51,7 +51,7 @@ function CountUp({
 
 export function KpiStrip() {
   return (
-    <section aria-label="Manufacturing at a glance" className="border-b border-border bg-background">
+    <section data-section-id="verified-kpi-counters" aria-label="Manufacturing at a glance" className="border-b border-border bg-background">
       <div className="mx-auto grid max-w-7xl grid-cols-2 gap-x-6 gap-y-8 px-4 py-12 sm:px-6 lg:grid-cols-4 lg:gap-x-0 lg:px-8">
         <div className="lg:border-r lg:border-border lg:pr-8">
           <p className="font-mono text-4xl font-semibold text-foreground lg:text-5xl"><CountUp to={2009} format={false} /></p>

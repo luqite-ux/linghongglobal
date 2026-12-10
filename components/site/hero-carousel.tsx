@@ -99,7 +99,7 @@ export function HeroCarousel({
   const go = (n: number) => setIndex((n + slides.length) % slides.length)
 
   return (
-    <section aria-roledescription="carousel" aria-label="Featured capabilities" className="border-b border-border bg-background">
+    <section data-section-id="hero-banner" aria-roledescription="carousel" aria-label="Featured capabilities" className="border-b border-border bg-background">
       <h1 className="sr-only">Kunshan Linghong Hardware: Precision Metal Stamping and EV Copper Busbars</h1>
       <div className="grid" aria-live={playing ? 'off' : 'polite'}>
         {slides.map((s, i) => (

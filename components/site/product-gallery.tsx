@@ -16,14 +16,20 @@ export function ProductGallery({
 
   return (
     <div className="space-y-4">
-      <div className="aspect-[4/3] overflow-hidden rounded-lg border border-border bg-background">
+      <div className="aspect-[4/3] overflow-hidden rounded-lg border border-border bg-[#f7f7f5]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={activeUrl}
           alt={`${productName} - view ${selected + 1}`}
           width={800}
           height={600}
-          className="h-full w-full object-contain p-6"
+          className={
+            selected === 0 ||
+            activeUrl.includes('-4x3.webp') ||
+            /_IM(?:272|278|289|314|324|332)\./.test(activeUrl)
+              ? 'h-full w-full object-cover'
+              : 'h-full w-full object-contain'
+          }
         />
       </div>
       {safeImages.length > 1 && (
@@ -36,7 +42,7 @@ export function ProductGallery({
               aria-label={`View image ${idx + 1} of ${safeImages.length} for ${productName}`}
               aria-current={idx === selected ? 'true' : undefined}
               className={cn(
-                'aspect-[4/3] overflow-hidden rounded-md border bg-background p-1.5 transition-colors',
+                'aspect-[4/3] overflow-hidden rounded-md border bg-background transition-colors',
                 idx === selected
                   ? 'border-primary ring-2 ring-primary/20'
                   : 'border-border hover:border-foreground/40',
@@ -48,7 +54,7 @@ export function ProductGallery({
                 alt={`${productName} angle ${idx + 1}`}
                 width={320}
                 height={240}
-                className="h-full w-full object-contain"
+                className="h-full w-full object-cover"
                 loading="lazy"
               />
             </button>

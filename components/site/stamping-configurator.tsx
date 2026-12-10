@@ -84,7 +84,7 @@ export function StampingConfigurator() {
   }
 
   return (
-    <section id="configurator" className="border-b border-border bg-background py-10 lg:py-12">
+    <section id="configurator" data-section-id="threejs-busbar-cell" className="border-b border-border bg-background py-10 lg:py-12">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-2 lg:flex-row lg:items-end lg:justify-between">
           <div>

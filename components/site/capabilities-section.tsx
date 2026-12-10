@@ -60,7 +60,7 @@ export function CapabilitiesSection({
   }
 
   return (
-    <section id="capabilities" className="border-b border-border bg-background py-20">
+    <section id="capabilities" data-section-id="manufacturing-qc-capabilities" className="border-b border-border bg-background py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {!standalone && (
           <div className="flex flex-wrap items-end justify-between gap-6">
