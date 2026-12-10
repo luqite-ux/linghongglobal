@@ -61,7 +61,7 @@ export function KpiStrip() {
         <div className="lg:border-r lg:border-border lg:px-8">
           <p className="font-mono text-4xl font-semibold text-foreground lg:text-5xl"><CountUp to={5300} suffix=" m²" /></p>
           <p className="mt-2 text-sm font-medium text-foreground">Kunshan Facility</p>
-          <p className="text-sm text-muted-foreground">Kunshan Economic Development Zone</p>
+          <p className="text-sm text-muted-foreground">Kunshan EDZ, Jiangsu</p>
         </div>
         <div className="lg:border-r lg:border-border lg:px-8">
           <p className="font-mono text-4xl font-semibold text-foreground lg:text-5xl"><CountUp to={18} suffix="+" /></p>
@@ -74,7 +74,7 @@ export function KpiStrip() {
           </p>
           <p className="mt-2 text-sm font-medium text-foreground">MOQ</p>
           <p className="text-sm text-muted-foreground">
-            Sample lead time <span className="font-mono font-medium text-copper"><CountUp to={20} suffix="–25 d" /></span>
+            Sample lead time <span className="font-mono font-medium text-copper"><CountUp to={20} suffix="–25 days" /></span>
           </p>
         </div>
       </div>
