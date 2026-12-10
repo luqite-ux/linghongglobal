@@ -6,6 +6,8 @@ import { SiteFooter } from '@/components/site/footer'
 import { AnalyticsEventsListener } from '@/components/site/analytics-events-listener'
 import { PreviewBanner } from '@/components/site/preview-banner'
 import {
+  buildBoundedSeoDescription,
+  buildBoundedSeoTitle,
   getBackendCategories,
   getSafeSiteContent,
   getTenantSiteData,
@@ -28,10 +30,10 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     metadataBase: new URL(baseUrl),
     title: {
-      default: tenant.siteTitle,
-      template: `%s | ${tenant.brandName}`,
+      default: tenant.seoTitle && tenant.seoTitle.length <= 65 ? tenant.seoTitle : buildBoundedSeoTitle(tenant.siteTitle),
+      template: '%s | Kunshan Linghong',
     },
-    description: tenant.siteDescription,
+    description: buildBoundedSeoDescription(tenant.seoDescription || tenant.siteDescription),
     keywords: tenant.seoKeywords,
     robots: isCanonical
       ? {

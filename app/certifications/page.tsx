@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   title: 'Certifications',
   description:
     'IATF 16949:2016 certificate no. 0546870 (CASC 2024A4634) for Kunshan Linghong Hardware Co., Ltd.',
+  alternates: { canonical: '/certifications' },
 }
 
 export default async function CertificationsPage() {

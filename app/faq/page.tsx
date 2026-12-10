@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: 'FAQ',
   description:
     'Twenty-six procurement questions covering MOQ, 20-25 day sampling, 20-day mass lead time, tooling, materials, quality systems and shipping.',
+  alternates: { canonical: '/faq' },
 }
 
 export default function FaqPage() {

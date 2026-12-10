@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowRight, Newspaper } from 'lucide-react'
 import { HeroCarousel } from '@/components/site/hero-carousel'
@@ -22,6 +23,10 @@ import { findModule, readText, typoStyle } from '@/lib/site-content/display'
 import { buildFaqPageSchema, serializeJsonLd } from '@/lib/seo-schema'
 
 export const revalidate = 60
+
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+}
 
 export default async function HomePage() {
   const [tenant, categories, products, articles, snapshot] = await Promise.all([

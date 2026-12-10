@@ -1,6 +1,30 @@
+import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import { getPublishedArticleBySlug, getTenantSiteData } from '@/lib/catalog'
+import {
+  buildBoundedSeoDescription,
+  buildBoundedSeoTitle,
+  getPublishedArticleBySlug,
+  getTenantSiteData,
+  resolveSiteBaseUrl,
+} from '@/lib/catalog'
 import { isLocaleEnabled } from '@/lib/i18n'
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; slug: string }>
+}): Promise<Metadata> {
+  const { locale, slug } = await params
+  const tenant = await getTenantSiteData(locale)
+  if (!isLocaleEnabled(tenant, locale)) return {}
+  const article = await getPublishedArticleBySlug(slug, locale)
+  if (!article) return {}
+  return {
+    title: { absolute: buildBoundedSeoTitle(article.seoTitle || article.title) },
+    description: buildBoundedSeoDescription(article.seoDescription || article.excerpt || article.title),
+    alternates: { canonical: `${resolveSiteBaseUrl(tenant.domain)}/${locale}/news/${article.slug}` },
+  }
+}
 
 export default async function LocalizedArticleDetailPage({
   params,

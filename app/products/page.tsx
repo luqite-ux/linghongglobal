@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   title: 'Products',
   description:
     'Twelve stamping and copper busbar series: EV/ESS busbars, electrode collectors, automotive stampings and precision hardware.',
+  alternates: { canonical: '/products' },
 }
 
 export default async function ProductsPage({

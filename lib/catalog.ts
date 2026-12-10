@@ -504,3 +504,27 @@ export async function getSafeSiteContent(locale = 'en'): Promise<SiteSnapshot | 
     return null
   }
 }
+
+export function buildBoundedSeoTitle(rawTitle: string, brandSuffix = 'Linghong', maxLen = 65): string {
+  const clean = rawTitle
+    .replace(/\s*\|\s*(?:Kunshan\s+)?Linghong(?:\s+Hardware(?:\s+Co\.,?\s*Ltd\.?)?)?\s*$/gi, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+  if (!clean) return `Kunshan Linghong | Stamping & EV Busbars`
+  const suffix = ` | ${brandSuffix}`
+  if (clean.length + suffix.length <= maxLen) return `${clean}${suffix}`
+  const budget = Math.max(20, maxLen - suffix.length)
+  const slice = clean.slice(0, budget)
+  const cut = slice.lastIndexOf(' ')
+  const trimmed = (cut > 18 ? slice.slice(0, cut) : slice).replace(/[\s,&/+-]+$/, '')
+  return `${trimmed}${suffix}`
+}
+
+export function buildBoundedSeoDescription(rawText: string, maxLen = 152): string {
+  const clean = rawText.replace(/\s+/g, ' ').trim()
+  if (!clean || clean.length <= maxLen) return clean
+  const slice = clean.slice(0, maxLen - 1)
+  const cut = slice.lastIndexOf(' ')
+  const trimmed = (cut > 60 ? slice.slice(0, cut) : slice).replace(/[\s,.;:-]+$/, '')
+  return `${trimmed}.`
+}

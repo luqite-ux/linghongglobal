@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { HeroCarousel } from '@/components/site/hero-carousel'
@@ -9,13 +10,31 @@ import { CasesSection } from '@/components/site/cases-section'
 import { CertificatesSection } from '@/components/site/certificates-section'
 import { ContactSection } from '@/components/site/contact-block'
 import {
+  buildBoundedSeoDescription,
+  buildBoundedSeoTitle,
   getBackendCategories,
   getBackendProducts,
   getSafeSiteContent,
   getTenantSiteData,
+  resolveSiteBaseUrl,
 } from '@/lib/catalog'
 import { isLocaleEnabled } from '@/lib/i18n'
 import { findModule, readText } from '@/lib/site-content/display'
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>
+}): Promise<Metadata> {
+  const { locale } = await params
+  const tenant = await getTenantSiteData(locale)
+  if (!isLocaleEnabled(tenant, locale)) return {}
+  return {
+    title: { absolute: buildBoundedSeoTitle(tenant.seoTitle || tenant.siteTitle) },
+    description: buildBoundedSeoDescription(tenant.seoDescription || tenant.siteDescription),
+    alternates: { canonical: `${resolveSiteBaseUrl(tenant.domain)}/${locale}` },
+  }
+}
 
 export default async function LocalizedHomePage({
   params,

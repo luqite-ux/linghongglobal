@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   title: 'About',
   description:
     'Kunshan Linghong Hardware Co., Ltd. is a direct manufacturer of precision metal stampings and EV/ESS copper busbar assemblies in Kunshan, Jiangsu.',
+  alternates: { canonical: '/about' },
 }
 
 export default async function AboutPage() {

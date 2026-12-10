@@ -1,8 +1,32 @@
+import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { ProductGallery } from '@/components/site/product-gallery'
 import { ContactSection } from '@/components/site/contact-block'
-import { getBackendProductBySlug, getTenantSiteData } from '@/lib/catalog'
+import {
+  buildBoundedSeoDescription,
+  buildBoundedSeoTitle,
+  getBackendProductBySlug,
+  getTenantSiteData,
+  resolveSiteBaseUrl,
+} from '@/lib/catalog'
 import { isLocaleEnabled } from '@/lib/i18n'
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; slug: string }>
+}): Promise<Metadata> {
+  const { locale, slug } = await params
+  const tenant = await getTenantSiteData(locale)
+  if (!isLocaleEnabled(tenant, locale)) return {}
+  const product = await getBackendProductBySlug(slug, locale)
+  if (!product) return {}
+  return {
+    title: { absolute: buildBoundedSeoTitle(product.seoTitle || product.name) },
+    description: buildBoundedSeoDescription(product.seoDescription || product.overview),
+    alternates: { canonical: `${resolveSiteBaseUrl(tenant.domain)}/${locale}/products/${product.slug}` },
+  }
+}
 
 export default async function LocalizedProductDetailPage({
   params,

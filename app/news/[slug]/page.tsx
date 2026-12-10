@@ -3,6 +3,8 @@ import Link from 'next/link'
 import { notFound, permanentRedirect } from 'next/navigation'
 import { ArrowLeft } from 'lucide-react'
 import {
+  buildBoundedSeoDescription,
+  buildBoundedSeoTitle,
   getPublishedArticleBySlug,
   getTenantSiteData,
   resolveSiteBaseUrl,
@@ -21,8 +23,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const article = await getPublishedArticleBySlug(slug, 'en')
   if (!article) return { title: 'Article Not Found' }
   return {
-    title: article.seoTitle || article.title,
-    description: (article.seoDescription || article.excerpt || article.title).slice(0, 158),
+    title: { absolute: buildBoundedSeoTitle(article.seoTitle || article.title) },
+    description: buildBoundedSeoDescription(article.seoDescription || article.excerpt || article.title),
     ...(article.seoKeywords?.length ? { keywords: article.seoKeywords } : {}),
     alternates: {
       canonical: `${resolveSiteBaseUrl()}/news/${article.slug}`,

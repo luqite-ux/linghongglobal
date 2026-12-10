@@ -1,8 +1,23 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { PageIntro } from '@/components/site/page-intro'
-import { getPublishedArticles, getTenantSiteData } from '@/lib/catalog'
+import { getPublishedArticles, getTenantSiteData, resolveSiteBaseUrl } from '@/lib/catalog'
 import { isLocaleEnabled } from '@/lib/i18n'
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>
+}): Promise<Metadata> {
+  const { locale } = await params
+  const tenant = await getTenantSiteData(locale)
+  if (!isLocaleEnabled(tenant, locale)) return {}
+  return {
+    title: 'News',
+    alternates: { canonical: `${resolveSiteBaseUrl(tenant.domain)}/${locale}/news` },
+  }
+}
 
 export default async function LocalizedNewsPage({
   params,

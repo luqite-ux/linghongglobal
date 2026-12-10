@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   title: 'Contact',
   description:
     'Contact Kunshan Linghong Hardware Co., Ltd. for precision metal stamping and EV copper busbar quotations.',
+  alternates: { canonical: '/contact' },
 }
 
 export default async function ContactPage() {

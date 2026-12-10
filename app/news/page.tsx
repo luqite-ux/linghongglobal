@@ -9,6 +9,7 @@ export const revalidate = 60
 export const metadata: Metadata = {
   title: 'News',
   description: 'Company updates and engineering articles from Kunshan Linghong Hardware Co., Ltd.',
+  alternates: { canonical: '/news' },
 }
 
 export default async function NewsPage() {

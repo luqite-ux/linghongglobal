@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   title: 'Capabilities',
   description:
     'Robotic 250T-600T stamping lines, in-house progressive die tooling, wire EDM, CMM and salt-spray laboratory in Kunshan.',
+  alternates: { canonical: '/capabilities' },
 }
 
 export default async function CapabilitiesPage() {

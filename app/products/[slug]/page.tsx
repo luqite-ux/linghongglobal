@@ -7,6 +7,8 @@ import { ProductGallery } from '@/components/site/product-gallery'
 import { PrintSpecButton } from '@/components/site/print-spec-button'
 import { ContactSection } from '@/components/site/contact-block'
 import {
+  buildBoundedSeoDescription,
+  buildBoundedSeoTitle,
   getBackendCategories,
   getBackendProductBySlug,
   getBackendProducts,
@@ -35,8 +37,8 @@ export async function generateMetadata({
   const p = await getBackendProductBySlug(canonicalSlug, 'en')
   return p
     ? {
-        title: p.seoTitle || p.name,
-        description: p.seoDescription || p.overview,
+        title: { absolute: buildBoundedSeoTitle(p.seoTitle || p.name) },
+        description: buildBoundedSeoDescription(p.seoDescription || p.overview),
         alternates: {
           canonical: `${resolveSiteBaseUrl()}/products/${p.slug}`,
         },
