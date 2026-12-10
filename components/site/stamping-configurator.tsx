@@ -84,19 +84,21 @@ export function StampingConfigurator() {
   }
 
   return (
-    <section id="configurator" className="border-b border-border bg-background py-20">
+    <section id="configurator" className="border-b border-border bg-background py-10 lg:py-12">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl">
-          <p className="font-mono text-sm font-medium uppercase tracking-widest text-copper">Interactive process cell</p>
-          <h2 className="mt-3 text-balance text-3xl font-bold md:text-4xl">See how your part moves through our press line</h2>
-          <p className="mt-4 text-pretty text-base leading-relaxed text-muted-foreground">
-            Pick an insulation process and material gauge. The cell rebuilds in 3D and the fit readout updates for matching press tonnage, MOQ and sample cycle.
+        <div className="flex flex-col gap-2 lg:flex-row lg:items-end lg:justify-between">
+          <div>
+            <p className="font-mono text-xs font-medium uppercase tracking-widest text-copper">Interactive process cell</p>
+            <h2 className="mt-1.5 text-balance text-2xl font-bold md:text-3xl">See how your part moves through our press line</h2>
+          </div>
+          <p className="max-w-lg text-pretty text-sm leading-relaxed text-muted-foreground">
+            Pick an insulation process and material gauge. The cell rebuilds in 3D and updates matching press tonnage, MOQ and sample cycle.
           </p>
         </div>
 
-        <div className="mt-10 grid gap-8 lg:grid-cols-12">
+        <div className="mt-6 grid items-start gap-6 lg:grid-cols-12">
           <div className="lg:col-span-8">
-            <div className="stage-mask relative h-[380px] w-full sm:h-[480px] lg:h-[560px]">
+            <div className="stage-mask relative h-[300px] w-full sm:h-[360px] lg:h-[400px]">
               <div ref={hostRef} className={cn('absolute inset-0 cursor-grab active:cursor-grabbing', mode !== 'webgl' && 'invisible')} role="img" aria-label={`3D model of the ${processLabel} part at stage ${stage + 1}: ${PROCESS_STEPS[stage].title}. Drag to rotate.`} />
               {mode === 'fallback' && <StaticSchematic stage={stage} process={processIdx} />}
               {mode === 'loading' && <p className="absolute inset-0 flex items-center justify-center text-sm text-muted-foreground">Loading 3D cell…</p>}
@@ -134,9 +136,9 @@ export function StampingConfigurator() {
           <div className="lg:col-span-4">
             <fieldset>
               <legend className="text-sm font-semibold text-foreground">Process / Insulation Type</legend>
-              <div className="mt-3 grid grid-cols-2 gap-2">
+              <div className="mt-2 grid grid-cols-2 gap-2">
                 {PROCESS_OPTIONS.map((p, i) => (
-                  <label key={p} className={cn('flex cursor-pointer items-center rounded-md border px-3 py-2.5 text-sm font-medium transition-colors has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-primary', i === processIdx ? 'border-primary bg-background text-primary' : 'border-border hover:border-foreground/40')}>
+                  <label key={p} className={cn('flex cursor-pointer items-center rounded-md border px-2.5 py-2 text-xs font-medium leading-snug transition-colors has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-primary sm:text-sm', i === processIdx ? 'border-primary bg-background text-primary' : 'border-border hover:border-foreground/40')}>
                     <input type="radio" name="process" className="sr-only" checked={i === processIdx} onChange={() => setProcessIdx(i)} />
                     {p}
                   </label>
@@ -144,11 +146,11 @@ export function StampingConfigurator() {
               </div>
             </fieldset>
 
-            <fieldset className="mt-6">
+            <fieldset className="mt-4">
               <legend className="text-sm font-semibold text-foreground">Material & Gauge Class</legend>
-              <div className="mt-3 grid grid-cols-2 gap-2">
+              <div className="mt-2 grid grid-cols-2 gap-2">
                 {GAUGE_OPTIONS.map((g, i) => (
-                  <label key={g.label} className={cn('flex cursor-pointer items-center rounded-md border px-3 py-2.5 text-sm font-medium transition-colors has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-primary', i === gaugeIdx ? 'border-primary bg-background text-primary' : 'border-border hover:border-foreground/40')}>
+                  <label key={g.label} className={cn('flex cursor-pointer items-center rounded-md border px-2.5 py-2 text-xs font-medium leading-snug transition-colors has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-primary sm:text-sm', i === gaugeIdx ? 'border-primary bg-background text-primary' : 'border-border hover:border-foreground/40')}>
                     <input type="radio" name="gauge" className="sr-only" checked={i === gaugeIdx} onChange={() => setGaugeIdx(i)} />
                     {g.label}
                   </label>
@@ -156,28 +158,28 @@ export function StampingConfigurator() {
               </div>
             </fieldset>
 
-            <div className="mt-6 rounded-md bg-secondary p-5" aria-live="polite">
+            <div className="mt-4 rounded-md border border-border bg-[#faf9f6] p-4" aria-live="polite">
               <p className="text-sm font-semibold text-foreground">Engineering fit readout</p>
-              <dl className="mt-3 grid grid-cols-2 gap-x-4 gap-y-3 text-sm">
+              <dl className="mt-2.5 grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
                 <div>
-                  <dt className="text-muted-foreground">Matching press</dt>
-                  <dd className="font-mono text-lg font-semibold text-foreground">{gauge.tonnage}</dd>
+                  <dt className="text-xs text-muted-foreground">Matching press</dt>
+                  <dd className="font-mono text-base font-semibold text-foreground">{gauge.tonnage}</dd>
                 </div>
                 <div>
-                  <dt className="text-muted-foreground">Press range</dt>
-                  <dd className="font-mono text-lg font-semibold text-foreground">250T–600T</dd>
+                  <dt className="text-xs text-muted-foreground">Press range</dt>
+                  <dd className="font-mono text-base font-semibold text-foreground">250T–600T</dd>
                 </div>
                 <div>
-                  <dt className="text-muted-foreground">MOQ</dt>
-                  <dd className="font-mono text-lg font-semibold text-foreground">2,000 pcs</dd>
+                  <dt className="text-xs text-muted-foreground">MOQ</dt>
+                  <dd className="font-mono text-base font-semibold text-foreground">2,000 pcs</dd>
                 </div>
                 <div>
-                  <dt className="text-muted-foreground">Sample cycle</dt>
-                  <dd className="font-mono text-lg font-semibold text-copper">20–25 days</dd>
+                  <dt className="text-xs text-muted-foreground">Sample cycle</dt>
+                  <dd className="font-mono text-base font-semibold text-copper">20–25 days</dd>
                 </div>
                 <div className="col-span-2">
-                  <dt className="text-muted-foreground">Insulation</dt>
-                  <dd className="font-medium text-foreground">{INSULATION_NOTE[processIdx]}</dd>
+                  <dt className="text-xs text-muted-foreground">Insulation</dt>
+                  <dd className="text-sm font-medium text-foreground">{INSULATION_NOTE[processIdx]}</dd>
                 </div>
               </dl>
             </div>
@@ -185,7 +187,7 @@ export function StampingConfigurator() {
             <button
               type="button"
               onClick={requestQuote}
-              className="mt-5 inline-flex h-12 w-full items-center justify-center gap-2 rounded-md bg-primary px-5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+              className="mt-4 inline-flex h-11 w-full items-center justify-center gap-2 rounded-md bg-primary px-5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
             >
               Request Quote with This Spec
               <ArrowRight className="size-4" />

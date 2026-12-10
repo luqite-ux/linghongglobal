@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "baseUrl": "http://127.0.0.1:3411",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "desktop_1920",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "name": "mobile_390",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "routes": [
+    "/",
+    "/products",
+    "/capabilities",
+    "/cases",
+    "/certifications",
+    "/about",
+    "/faq",
+    "/contact",
+    "/news"
+  ],
+  "verifiedAt": "2026-12-10T02:24:24.091Z"
+}

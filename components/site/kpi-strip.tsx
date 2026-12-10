@@ -2,7 +2,17 @@
 
 import { useEffect, useRef, useState } from 'react'
 
-function CountUp({ to, suffix = '', duration = 1400 }: { to: number; suffix?: string; duration?: number }) {
+function CountUp({
+  to,
+  suffix = '',
+  duration = 1400,
+  format = true,
+}: {
+  to: number
+  suffix?: string
+  duration?: number
+  format?: boolean
+}) {
   const ref = useRef<HTMLSpanElement>(null)
   const [value, setValue] = useState(to)
 
@@ -33,7 +43,7 @@ function CountUp({ to, suffix = '', duration = 1400 }: { to: number; suffix?: st
 
   return (
     <span ref={ref}>
-      {value.toLocaleString('en-US')}
+      {format ? value.toLocaleString('en-US') : String(value)}
       {suffix}
     </span>
   )
@@ -42,9 +52,9 @@ function CountUp({ to, suffix = '', duration = 1400 }: { to: number; suffix?: st
 export function KpiStrip() {
   return (
     <section aria-label="Manufacturing at a glance" className="border-b border-border bg-background">
-      <div className="mx-auto grid max-w-7xl grid-cols-2 gap-y-10 px-4 py-12 sm:px-6 lg:grid-cols-4 lg:px-8">
+      <div className="mx-auto grid max-w-7xl grid-cols-2 gap-x-6 gap-y-8 px-4 py-12 sm:px-6 lg:grid-cols-4 lg:gap-x-0 lg:px-8">
         <div className="lg:border-r lg:border-border lg:pr-8">
-          <p className="font-mono text-4xl font-semibold text-foreground lg:text-5xl"><CountUp to={2009} /></p>
+          <p className="font-mono text-4xl font-semibold text-foreground lg:text-5xl"><CountUp to={2009} format={false} /></p>
           <p className="mt-2 text-sm font-medium text-foreground">Stamping Heritage</p>
           <p className="text-sm text-muted-foreground">Company established 2016</p>
         </div>

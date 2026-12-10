@@ -75,8 +75,8 @@ function buildBarPart(processIdx: number, th: number): Part {
     B.add(jB)
     jackets.push(jA, jB)
   } else {
-    const housing = new THREE.Mesh(new RoundedBoxGeometry(1.5, 0.18, 1.5, 4, 0.05), mat(0x1c1c1f, 0.1, 0.55))
-    housing.position.set(0.95, -0.05, 0)
+    const housing = new THREE.Mesh(new RoundedBoxGeometry(1.5, 0.24, 1.5, 4, 0.05), mat(0x1c1c1f, 0.1, 0.55))
+    housing.position.set(0.95, th * 0.5 + 0.08, 0)
     A.add(housing)
     jackets.push(housing)
     const nutMat = mat(0xb87333, 0.85, 0.32)
@@ -100,7 +100,7 @@ function buildBarPart(processIdx: number, th: number): Part {
       B.rotation.z = p * (Math.PI / 2)
       C.rotation.z = -p * (Math.PI / 2)
       root.position.x = -1.9 + p * 0.7
-      const j = stage < 2 ? 0 : stage === 2 ? ease(clamp01(t * 1.2)) : 1
+      const j = stage < 2 ? 0 : stage === 2 ? 0.38 + 0.62 * ease(clamp01(t * 2.2)) : 1
       jackets.forEach((m) => {
         m.visible = j > 0.01
         m.scale.setScalar(Math.max(j, 0.001))

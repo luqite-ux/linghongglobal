@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "issue_id": "VIS-WHITE-SURFACE-NO-BLUE-BG",
+  "checked_at": "2026-12-10T02:29:34.986Z",
+  "repo_dir": "d:\\Cursor\\Grand\\dulizhan\\linghongglobal",
+  "scanned_files_count": 34,
+  "css_surface_vars": {
+    "--background": "#ffffff",
+    "--card": "#ffffff",
+    "--secondary": "#ffffff",
+    "--muted": "#ffffff",
+    "--sidebar": "#ffffff",
+    "--sidebar-accent": "#ffffff"
+  },
+  "pass": true,
+  "violations": [],
+  "owner_exception": null
+}

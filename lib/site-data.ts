@@ -1,18 +1,25 @@
 const R2 = 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal'
-const R2_REP = `${R2}/v0-input/representative`
+const PROD = `${R2}/prod`
 
 export const ASSETS = {
   logo: `${R2}/brand/logo.png`,
   banner1: `${R2}/banner/banner-1-busbars.webp`,
   banner2: `${R2}/banner/banner-2-stamping-lines.webp`,
   banner3: `${R2}/banner/banner-3-metrology-closure.webp`,
-  vulcanized: `${R2_REP}/prod-vulcanized.png`,
-  ccs: `${R2_REP}/prod-ccs-p18.png`,
-  seat: `${R2_REP}/prod-seat.png`,
-  tray: `${R2_REP}/prod-tray.png`,
-  certEn: `${R2}/prod/iatf-16949-2016__p25_img19_IM427.webp`,
-  certCn: `${R2}/prod/iatf-16949-2016__p25_img18_IM426.webp`,
-  pvcBusbar: `${R2}/prod/pvc-dip-coated-copper-busbar__p16_img07_IM280.webp`,
+  vulcanized: `${PROD}/vulcanized-insulated-copper-busbar__p16_img04_IM277.webp`,
+  pvcBusbar: `${PROD}/pvc-dip-coated-copper-busbar__p16_img07_IM280.webp`,
+  dualColor: `${PROD}/bdu-pdu-dual-color-busbar__p17_img04_IM285.webp`,
+  ccs: `${PROD}/insert-molded-bdu-pdu-ccs-busbar__p18_img06_IM297.webp`,
+  bareCopper: `${PROD}/precision-bare-copper-busbar__p19_img04_IM307.webp`,
+  collectorPlate: `${PROD}/ev-electrode-collector-plates__p15_img08_IM272.webp`,
+  tray: `${PROD}/battery-tray-underbody-stampings__p20_img05_IM321.webp`,
+  seat: `${PROD}/automotive-seat-frame-ccb-brackets__p21_img05_IM332.webp`,
+  hinge: `${PROD}/door-hood-trunk-hinge-latches__p22_img05_IM344.webp`,
+  weldedBracket: `${PROD}/welded-hinge-mounting-brackets__p23_img05_IM372.webp`,
+  studBracket: `${PROD}/press-fit-stud-hardware-brackets__p19_img09_IM312.webp`,
+  applianceEnclosure: `${PROD}/appliance-enclosure-shield-stampings__p19_img13_IM316.webp`,
+  certEn: `${PROD}/iatf-16949-2016__p25_img19_IM427.webp`,
+  certCn: `${PROD}/iatf-16949-2016__p25_img18_IM426.webp`,
 }
 
 export const COMPANY = {
@@ -111,7 +118,7 @@ export const PRODUCTS: Product[] = [
     name: 'Dual-Color BDU/PDU Busbars with Press-Fit Nuts',
     category: 'new-energy-busbars',
     summary: 'Positive and negative colour-coded busbars with pressed-in nuts for BDU and PDU assemblies.',
-    image: ASSETS.ccs,
+    image: ASSETS.dualColor,
     specs: [
       ['Base material', 'T2 copper with press-fit nuts'],
       ['Typical gauge', '3.0 – 5.0 mm'],
@@ -137,7 +144,7 @@ export const PRODUCTS: Product[] = [
     name: 'Precision Bare Copper Busbars',
     category: 'new-energy-busbars',
     summary: 'Stamped and formed bare or plated copper busbars for modules, inverters and power distribution.',
-    image: ASSETS.vulcanized,
+    image: ASSETS.bareCopper,
     specs: [
       ['Base material', 'T2 copper'],
       ['Typical gauge', '1.5 – 6.0 mm'],
@@ -150,9 +157,7 @@ export const PRODUCTS: Product[] = [
     name: 'EV Electrode Collector Plates & Formed Copper Tabs',
     category: 'electrode-collectors',
     summary: 'Fine-blanked collector plates and formed tabs produced on in-house progressive tooling.',
-    image: ASSETS.banner1,
-    fit: 'cover',
-    pos: '92% 88%',
+    image: ASSETS.collectorPlate,
     specs: [
       ['Base material', 'Copper, nickel-plated steel'],
       ['Typical gauge', '0.3 – 1.5 mm'],
@@ -191,7 +196,7 @@ export const PRODUCTS: Product[] = [
     name: 'Four-Door & Two-Lid Hinges and Latches',
     category: 'automotive-stampings',
     summary: 'Stamped hinge and latch components for passenger vehicle door, hood and trunk closures.',
-    image: ASSETS.seat,
+    image: ASSETS.hinge,
     specs: [
       ['Base material', 'Carbon and alloy steel'],
       ['Typical gauge', '2.0 – 4.0 mm'],
@@ -204,7 +209,7 @@ export const PRODUCTS: Product[] = [
     name: 'Stamped & Welded Door Hinge Mounting Brackets',
     category: 'automotive-stampings',
     summary: 'Multi-piece stamped and welded mounting brackets for door hinge attachment.',
-    image: ASSETS.seat,
+    image: ASSETS.weldedBracket,
     specs: [
       ['Base material', 'Steel sheet'],
       ['Typical gauge', '2.0 – 4.0 mm'],
@@ -217,9 +222,7 @@ export const PRODUCTS: Product[] = [
     name: 'Press-Fit Stud Hardware Brackets',
     category: 'precision-hardware',
     summary: 'Precision brackets with pressed-in studs and nuts for electrical and mechanical assemblies.',
-    image: ASSETS.banner3,
-    fit: 'cover',
-    pos: '78% 85%',
+    image: ASSETS.studBracket,
     specs: [
       ['Base material', 'Steel, stainless, copper'],
       ['Typical gauge', '0.8 – 3.0 mm'],
@@ -232,9 +235,7 @@ export const PRODUCTS: Product[] = [
     name: 'Home Appliance & Enclosure Metal Stampings',
     category: 'precision-hardware',
     summary: 'Enclosure panels, covers and structural metal parts for home appliance programs.',
-    image: ASSETS.banner3,
-    fit: 'cover',
-    pos: '88% 78%',
+    image: ASSETS.applianceEnclosure,
     specs: [
       ['Base material', 'SPCC, galvanized, stainless'],
       ['Typical gauge', '0.5 – 2.5 mm'],
@@ -322,7 +323,7 @@ export const PROCESS_OPTIONS = [
 export const GAUGE_OPTIONS = [
   { label: '1.5 mm T2 Copper / SPCC', tonnage: '250T' },
   { label: '3.0 mm T2 Copper Bar', tonnage: '315T' },
-  { label: '5.0 mm High-Current Busbar', tonnage: '450T' },
+  { label: '5.0 mm High-Current Busbar', tonnage: '315T / 600T' },
   { label: '6.0 mm EV Tray Plate', tonnage: '600T' },
 ] as const
 

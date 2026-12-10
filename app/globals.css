@@ -12,9 +12,9 @@
   --popover-foreground: #0f172a;
   --primary: #0010ce;
   --primary-foreground: #ffffff;
-  --secondary: #f6f5f2;
+  --secondary: #ffffff;
   --secondary-foreground: #0f172a;
-  --muted: #f6f5f2;
+  --muted: #ffffff;
   --muted-foreground: #475569;
   --accent: #f6f5f2;
   --accent-foreground: #0f172a;
@@ -34,7 +34,7 @@
   --sidebar-foreground: #0f172a;
   --sidebar-primary: #0010ce;
   --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #f6f5f2;
+  --sidebar-accent: #ffffff;
   --sidebar-accent-foreground: #0f172a;
   --sidebar-border: #e5e5e5;
   --sidebar-ring: #0010ce;

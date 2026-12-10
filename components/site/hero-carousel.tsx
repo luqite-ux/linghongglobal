@@ -6,8 +6,24 @@ import { ArrowRight, ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react
 import { ASSETS } from '@/lib/site-data'
 import { cn } from '@/lib/utils'
 
-const SLIDES = [
+interface BannerSlide {
+  bannerId: 'banner-1' | 'banner-2' | 'banner-3'
+  image: string
+  alt: string
+  eyebrow: string
+  title: string
+  body: string
+  cta: string
+  href: string
+  copySide: 'left'
+  safeZoneSide: 'left'
+  objectPosition: 'right center'
+  copyMaxWidthClass: string
+}
+
+const SLIDES: BannerSlide[] = [
   {
+    bannerId: 'banner-1',
     image: ASSETS.banner1,
     alt: 'Orange insulated copper busbar, black insert-molded BDU housing and nickel-plated stamped plate on a white studio surface',
     eyebrow: 'EV / ESS Busbars',
@@ -15,8 +31,13 @@ const SLIDES = [
     body: 'Vulcanized, PVC dip-coated and insert-molded busbar assemblies for EV battery packs, BDU/PDU and ESS programs.',
     cta: 'Explore EV Busbars',
     href: '/products?category=new-energy-busbars',
+    copySide: 'left',
+    safeZoneSide: 'left',
+    objectPosition: 'right center',
+    copyMaxWidthClass: 'md:max-w-[440px] lg:max-w-[480px]',
   },
   {
+    bannerId: 'banner-2',
     image: ASSETS.banner2,
     alt: 'Row of beige stamping presses with yellow robotic arms in a bright factory hall',
     eyebrow: 'Stamping & Tooling',
@@ -24,8 +45,13 @@ const SLIDES = [
     body: 'Robotic 250T and 315T lines plus a 600T press, fed by progressive dies built and maintained in our own tool room.',
     cta: 'Inspect Manufacturing Fleet',
     href: '/capabilities',
+    copySide: 'left',
+    safeZoneSide: 'left',
+    objectPosition: 'right center',
+    copyMaxWidthClass: 'md:max-w-[420px] lg:max-w-[460px]',
   },
   {
+    bannerId: 'banner-3',
     image: ASSETS.banner3,
     alt: 'Coordinate measuring machine probing a stamped automotive bracket on a granite table',
     eyebrow: 'Quality & Metrology',
@@ -33,6 +59,10 @@ const SLIDES = [
     body: 'IATF 16949:2016 registered, with Hexagon CMM, VMM, salt-spray and tensile verification in-house.',
     cta: 'View Certificates & Cases',
     href: '/certifications',
+    copySide: 'left',
+    safeZoneSide: 'left',
+    objectPosition: 'right center',
+    copyMaxWidthClass: 'md:max-w-[440px] lg:max-w-[480px]',
   },
 ]
 
@@ -58,31 +88,34 @@ export function HeroCarousel() {
       <div className="grid" aria-live={playing ? 'off' : 'polite'}>
         {SLIDES.map((s, i) => (
           <div
-            key={s.title}
+            key={s.bannerId}
+            data-banner-slide={s.bannerId}
+            data-copy-side={s.copySide}
             role="group"
             aria-roledescription="slide"
             aria-label={`${i + 1} of ${SLIDES.length}`}
             aria-hidden={i !== index}
             className={cn(
-              'relative col-start-1 row-start-1 flex flex-col transition-opacity duration-700 md:block',
-              i === index ? 'z-10 opacity-100' : 'pointer-events-none opacity-0',
+              'relative col-start-1 row-start-1 flex flex-col transition-opacity duration-300 md:block',
+              i === index ? 'z-10 visible opacity-100' : 'pointer-events-none invisible opacity-0',
             )}
           >
-            <div className="aspect-[16/9] w-full md:aspect-[1920/800]">
+            <div className="aspect-[16/9] w-full overflow-hidden md:aspect-[1920/800]">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={s.image || '/placeholder.svg'}
                 alt={s.alt}
-                className="h-full w-full object-cover object-right"
+                style={{ objectPosition: s.objectPosition }}
+                className="h-full w-full object-cover"
                 loading={i === 0 ? 'eager' : 'lazy'}
                 fetchPriority={i === 0 ? 'high' : 'auto'}
               />
             </div>
-            <div className="mx-auto w-full max-w-7xl px-4 py-8 sm:px-6 md:absolute md:inset-0 md:flex md:items-center md:py-0 lg:px-8">
-              <div className="w-fit max-w-xl text-left">
+            <div className="mx-auto w-full max-w-7xl px-4 py-8 sm:px-6 md:absolute md:inset-0 md:flex md:items-center md:justify-start md:py-0 lg:px-8">
+              <div data-banner-copy={s.bannerId} className={cn('w-fit text-left', s.copyMaxWidthClass)}>
                 <p className="font-mono text-sm font-medium uppercase tracking-widest text-copper">{s.eyebrow}</p>
-                <h2 className="mt-3 text-balance text-3xl font-bold leading-tight text-foreground lg:text-5xl">{s.title}</h2>
-                <p className="mt-4 max-w-md text-pretty text-base leading-relaxed text-muted-foreground">{s.body}</p>
+                <h2 className="mt-3 text-balance text-2xl font-bold leading-tight text-foreground sm:text-3xl lg:text-[42px] lg:leading-[1.12]">{s.title}</h2>
+                <p className="mt-3 max-w-md text-pretty text-base leading-relaxed text-muted-foreground">{s.body}</p>
                 <Link
                   href={s.href}
                   tabIndex={i === index ? 0 : -1}
@@ -101,7 +134,7 @@ export function HeroCarousel() {
         <div className="flex items-center gap-2" role="tablist" aria-label="Choose slide">
           {SLIDES.map((s, i) => (
             <button
-              key={s.title}
+              key={s.bannerId}
               type="button"
               role="tab"
               aria-selected={i === index}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-12-10T02:24:24.091Z",
+  "routes": [
+    "/",
+    "/products",
+    "/products/vulcanized-insulated-copper-busbar",
+    "/capabilities",
+    "/cases",
+    "/certifications",
+    "/about",
+    "/faq",
+    "/news",
+    "/contact"
+  ]
+}

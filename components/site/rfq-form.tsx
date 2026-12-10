@@ -115,7 +115,7 @@ export function RfqForm({ initialSpec = '' }: { initialSpec?: string }) {
         disabled={status.kind === 'sending'}
         className="mt-6 inline-flex h-12 w-full items-center justify-center rounded-md bg-primary px-5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 disabled:opacity-60"
       >
-        {status.kind === 'sending' ? 'Sending…' : 'Submit Inquiry'}
+        {status.kind === 'sending' ? 'Sending…' : 'Submit RFQ'}
       </button>
     </form>
   )

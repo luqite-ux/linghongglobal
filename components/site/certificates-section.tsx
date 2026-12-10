@@ -29,7 +29,7 @@ export function CertificatesSection({ standalone = false }: { standalone?: boole
                   <DialogTrigger asChild>
                     <button type="button" aria-label={`Enlarge ${c.label} certificate`} className="group relative block aspect-[210/297] w-full overflow-hidden rounded-md border border-border bg-background">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={c.src || '/placeholder.svg'} alt={c.alt} loading="lazy" className="h-full w-full object-contain" />
+                      <img src={c.src || '/placeholder.svg'} alt={c.alt} className="h-full w-full object-contain" />
                       <span className="absolute bottom-2 right-2 inline-flex size-8 items-center justify-center rounded-md border border-border bg-background text-foreground opacity-90 group-hover:text-primary">
                         <ZoomIn className="size-4" />
                       </span>
@@ -65,11 +65,11 @@ export function CertificatesSection({ standalone = false }: { standalone?: boole
             </dl>
 
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
-              <div className="rounded-md bg-secondary p-4">
+              <div className="rounded-md border border-border bg-[#faf9f6] p-4">
                 <p className="font-heading text-base font-bold">ISO 9001:2015</p>
                 <p className="mt-1 text-sm text-muted-foreground">Certification plan in progress.</p>
               </div>
-              <div className="rounded-md bg-secondary p-4">
+              <div className="rounded-md border border-border bg-[#faf9f6] p-4">
                 <p className="font-heading text-base font-bold">VDA 6.3</p>
                 <p className="mt-1 text-sm text-muted-foreground">Process audit planned.</p>
               </div>

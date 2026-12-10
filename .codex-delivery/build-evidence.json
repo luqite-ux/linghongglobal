@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "command": "corepack pnpm exec tsc --noEmit && corepack pnpm build",
+  "nextVersion": "16.5.1",
+  "staticPagesGenerated": 23,
+  "whiteSurfaceAuditPass": true,
+  "result": "PASS",
+  "verifiedAt": "2026-12-10T02:24:24.091Z"
+}
