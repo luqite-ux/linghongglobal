@@ -22,7 +22,7 @@ export default async function NewsPage() {
       <PageIntro
         eyebrow="News"
         title="Company news &amp; engineering updates"
-        description={`Technical updates and company announcements from ${tenant.legalName}.`}
+        description={`Technical updates and company announcements from ${tenant.legalName.replace(/\.+$/, '')}.`}
       />
       <section className="bg-background py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -53,6 +53,8 @@ export default async function NewsPage() {
                       <img
                         src={article.featuredImage || tenant.bannerUrls[0] || '/placeholder.svg'}
                         alt={article.title}
+                        width={800}
+                        height={500}
                         className="h-full w-full object-cover"
                         loading="lazy"
                       />

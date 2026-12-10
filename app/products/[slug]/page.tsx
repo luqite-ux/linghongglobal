@@ -62,12 +62,18 @@ export default async function ProductPage({
   ])
 
   if (!product) {
+    let nextSlug: string | null = null
     try {
-      const nextSlug = await loadEntryRedirect(adapterConfig(), 'product', slug)
-      if (nextSlug && nextSlug !== slug) permanentRedirect(`/products/${nextSlug}`)
+      nextSlug = await loadEntryRedirect(
+        adapterConfig(),
+        'product',
+        slug,
+        (input, init) => fetch(input, { ...init, cache: undefined, next: { revalidate: 60 } }),
+      )
     } catch {
       // Fall through to 404 when redirect lookup unavailable
     }
+    if (nextSlug && nextSlug !== slug) permanentRedirect(`/products/${nextSlug}`)
     notFound()
   }
 

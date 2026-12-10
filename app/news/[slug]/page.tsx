@@ -34,12 +34,13 @@ export default async function NewsArticlePage({ params }: Props) {
   const { slug } = await params
   const article = await getPublishedArticleBySlug(slug, 'en')
   if (!article) {
+    let target: string | null = null
     try {
-      const target = await loadEntryRedirect(adapterConfig(), 'article', slug)
-      if (target && target !== slug) permanentRedirect(`/news/${target}`)
+      target = await loadEntryRedirect(adapterConfig(), 'article', slug)
     } catch {
       // Ignore redirect lookup errors and render 404
     }
+    if (target && target !== slug) permanentRedirect(`/news/${target}`)
     notFound()
   }
 
@@ -101,6 +102,8 @@ export default async function NewsArticlePage({ params }: Props) {
               <img
                 src={article.featuredImage}
                 alt={article.title}
+                width={800}
+                height={500}
                 className="h-full w-full object-cover"
               />
             </div>
