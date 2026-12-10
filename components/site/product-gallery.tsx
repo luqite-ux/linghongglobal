@@ -16,20 +16,14 @@ export function ProductGallery({
 
   return (
     <div className="space-y-4">
-      <div className="aspect-[4/3] overflow-hidden rounded-lg border border-border bg-[#f7f7f5]">
+      <div className="aspect-[4/3] overflow-hidden rounded-lg border border-border bg-background">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={activeUrl}
           alt={`${productName} - view ${selected + 1}`}
           width={800}
           height={600}
-          className={
-            selected === 0 ||
-            activeUrl.includes('-4x3.webp') ||
-            /_IM(?:272|278|289|314|324|332)\./.test(activeUrl)
-              ? 'h-full w-full object-cover'
-              : 'h-full w-full object-contain'
-          }
+          className="h-full w-full object-cover"
         />
       </div>
       {safeImages.length > 1 && (
