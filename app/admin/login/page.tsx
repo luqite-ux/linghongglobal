@@ -1,14 +1,13 @@
-'use client'
-
-import { Suspense, useState } from 'react'
-import { useSearchParams } from 'next/navigation'
 import { ASSETS } from '@/lib/site-data'
 
-function LoginForm() {
-  const params = useSearchParams()
-  const [pending, setPending] = useState(false)
-  const reason = params.get('reason')
-  const error = params.get('error')
+export const dynamic = 'force-dynamic'
+
+export default async function AdminLoginPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ reason?: string; error?: string }>
+}) {
+  const { reason, error } = await searchParams
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-background p-4">
@@ -18,11 +17,15 @@ function LoginForm() {
           <img
             src={ASSETS.logo}
             alt="Kunshan Linghong Hardware Co., Ltd."
+            width={134}
+            height={40}
             className="mx-auto mb-4 h-10 w-auto object-contain"
           />
           <h1 className="font-heading text-2xl font-bold text-foreground">Management Console</h1>
           <p className="mt-1.5 text-sm text-muted-foreground">Kunshan Linghong Hardware Co., Ltd.</p>
-          <p className="mt-1 text-xs text-muted-foreground">Sign in once to manage products, articles, inquiries and settings.</p>
+          <p className="mt-1 text-xs text-muted-foreground">
+            Sign in once to manage products, articles, inquiries and settings.
+          </p>
         </div>
 
         {reason === 'unauthorized' && (
@@ -31,17 +34,16 @@ function LoginForm() {
           </p>
         )}
 
-        <form
-          action="/api/auth/login"
-          method="post"
-          className="space-y-4"
-          onSubmit={() => setPending(true)}
-        >
+        <form action="/api/auth/login" method="post" className="space-y-4">
           {error && (
-            <p className="rounded-md border border-destructive/40 bg-background px-3 py-2 text-sm text-destructive">{error}</p>
+            <p className="rounded-md border border-destructive/40 bg-background px-3 py-2 text-sm text-destructive">
+              {error}
+            </p>
           )}
           <div className="space-y-1.5">
-            <label htmlFor="email" className="text-sm font-semibold text-foreground">Email</label>
+            <label htmlFor="email" className="text-sm font-semibold text-foreground">
+              Email
+            </label>
             <input
               id="email"
               name="email"
@@ -52,7 +54,9 @@ function LoginForm() {
             />
           </div>
           <div className="space-y-1.5">
-            <label htmlFor="password" className="text-sm font-semibold text-foreground">Password</label>
+            <label htmlFor="password" className="text-sm font-semibold text-foreground">
+              Password
+            </label>
             <input
               id="password"
               name="password"
@@ -64,21 +68,12 @@ function LoginForm() {
           </div>
           <button
             type="submit"
-            disabled={pending}
-            className="h-11 w-full rounded-md bg-primary px-4 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 disabled:opacity-60"
+            className="h-11 w-full rounded-md bg-primary px-4 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
           >
-            {pending ? 'Signing in...' : 'Sign In'}
+            Sign In
           </button>
         </form>
       </div>
     </div>
-  )
-}
-
-export default function AdminLoginPage() {
-  return (
-    <Suspense fallback={<div className="flex min-h-screen items-center justify-center bg-background text-muted-foreground">Loading...</div>}>
-      <LoginForm />
-    </Suspense>
   )
 }
