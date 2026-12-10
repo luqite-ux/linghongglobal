@@ -28,7 +28,7 @@ export const FALLBACK_CAPABILITY_GALLERIES = {
     `${R2_PROD}/capability-equipment__p13_img06_IM250.webp`,
   ],
   tooling: [
-    `${R2_PROD}/capability-tooling__p14_img01_IM253.webp`,
+    `${R2_PROD}/capability-tooling__p14_img01_IM253-trim.webp`,
     `${R2_PROD}/capability-tooling__p14_img02_IM254.webp`,
     `${R2_PROD}/capability-tooling__p14_img03_IM255.webp`,
     `${R2_PROD}/capability-tooling__p14_img04_IM256.webp`,
