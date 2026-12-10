@@ -1,0 +1,17 @@
+{
+  "key": "peer-wiegel-nav",
+  "label": "Wiegel Navigation",
+  "requestedUrl": "https://www.wiegel.com/",
+  "finalUrl": "https://www.wiegel.com/",
+  "status": 200,
+  "title": "Metal Stamping Manufacturer: Precision, High Volume | Wiegel",
+  "checkedAt": "2026-12-10T01:45:13.053Z",
+  "browser": "headless_chromium_1255_with_proxy",
+  "screenshot": {
+    "path": "deliverables/blueprint-evidence/peer-wiegel-nav.png",
+    "sha256": "983efcf28c4c0e06c37f5b1a20de8200779e1b043e60ffe2b7ca402aff83c343"
+  },
+  "navCount": 0,
+  "headings": [],
+  "hasCanvas": 0
+}

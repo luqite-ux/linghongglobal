@@ -1,0 +1,30 @@
+{
+  "key": "ref-antigravity",
+  "label": "Antigravity white editorial rhythm & generous whitespace",
+  "requestedUrl": "https://antigravity.google/",
+  "finalUrl": "https://antigravity.google/",
+  "status": 200,
+  "title": "Google Antigravity — Gemini AI Agent Platform for Coding, IDE, CLI & Work",
+  "checkedAt": "2026-12-10T02:09:02.343Z",
+  "browser": "headless_chromium_1255_with_proxy",
+  "screenshot": {
+    "path": "deliverables/blueprint-evidence/ref-antigravity.png",
+    "sha256": "a83cf00540fcc1881a03fd141696ce76850bdbd83efca86aaf508efdd081ba5d"
+  },
+  "navCount": 35,
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "Experience liftoff with the next-gen agent platform Experience liftoff with the next-gen agent platform"
+    },
+    {
+      "tag": "H2",
+      "text": "Built for developers for the agent-first era"
+    },
+    {
+      "tag": "H2",
+      "text": "Stay in sync with Google Antigravity"
+    }
+  ],
+  "hasCanvas": 1
+}

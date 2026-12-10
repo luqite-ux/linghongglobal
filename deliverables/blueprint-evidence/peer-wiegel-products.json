@@ -1,0 +1,17 @@
+{
+  "key": "peer-wiegel-products",
+  "label": "Wiegel Stamped Parts",
+  "requestedUrl": "https://www.wiegel.com/stamped-parts/",
+  "finalUrl": "https://www.wiegel.com/stamped-parts/",
+  "status": 200,
+  "title": "Stamped Metal Parts - Full Service Custom Metal Stampings | Wiegel",
+  "checkedAt": "2026-12-10T01:45:20.311Z",
+  "browser": "headless_chromium_1255_with_proxy",
+  "screenshot": {
+    "path": "deliverables/blueprint-evidence/peer-wiegel-products.png",
+    "sha256": "6d7d0193ff3c9eae5a375841c10fce2e544c4866e877e475b72c3173ad5ef801"
+  },
+  "navCount": 0,
+  "headings": [],
+  "hasCanvas": 0
+}

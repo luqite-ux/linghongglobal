@@ -1,0 +1,17 @@
+{
+  "key": "peer-connorms-nav",
+  "label": "Connor Nav",
+  "requestedUrl": "https://www.connorms.com/",
+  "finalUrl": "https://www.connorms.com/",
+  "status": 200,
+  "title": "Connor Manufacturing: Precision Metal Fabrication Solutions",
+  "checkedAt": "2026-12-10T01:46:14.414Z",
+  "browser": "headless_chromium_1255_with_proxy",
+  "screenshot": {
+    "path": "deliverables/blueprint-evidence/peer-connorms-nav.png",
+    "sha256": "38ce1f1d37c1ab41b8eafa73230a1b2182cafdbd34dfb7bd996d65cba9274e41"
+  },
+  "navCount": 0,
+  "headings": [],
+  "hasCanvas": 0
+}

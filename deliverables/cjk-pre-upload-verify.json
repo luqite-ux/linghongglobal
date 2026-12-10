@@ -1,0 +1,1312 @@
+{
+  "schema_version": 1,
+  "rule_id": "VIS-IMAGE-CJK-OVERLAY",
+  "generated_at": "2026-12-10T02:14:34.779Z",
+  "engine": "windows-winrt-ocr:zh-Hans-CN",
+  "pass": true,
+  "inputs": {
+    "dirs": [
+      "d:\\Cursor\\Grand\\dulizhan\\.codex-delivery\\linghongglobal-intake\\prod-webp",
+      "d:\\Cursor\\Grand\\dulizhan\\.codex-delivery\\linghongglobal-intake\\v0-assets"
+    ],
+    "files": [],
+    "sitemap": null,
+    "scanned_pages_count": 0,
+    "allowlist": "d:\\Cursor\\Grand\\dulizhan\\linghongglobal\\deliverables\\cjk-allowlist.json",
+    "annotate_dir": null
+  },
+  "summary": {
+    "total_images": 124,
+    "clean_images": 113,
+    "allowlisted_in_scene_images": 11,
+    "flagged_cjk_images": 0,
+    "ocr_error_images": 0,
+    "download_errors": 0
+  },
+  "flagged_images": [],
+  "allowlisted_images": [
+    {
+      "source": "d:\\Cursor\\Grand\\dulizhan\\.codex-delivery\\linghongglobal-intake\\prod-webp\\capability-equipment__p13_img03_IM247.webp",
+      "sha256": "40c6fbf6a77465deed7bb732f7585b5e61d5bb71de23082017123aad9b558c55",
+      "width": 798,
+      "height": 1400,
+      "pages": [],
+      "cjk_char_count": 1,
+      "cjk_line_count": 1,
+      "cjk_texts": [
+        "冖0"
+      ],
+      "cjk_lines": [
+        {
+          "text": "冖0",
+          "cjk_count": 1,
+          "x": 615,
+          "y": 499,
+          "width": 151,
+          "height": 31,
+          "x_ratio": 0.7707,
+          "y_ratio": 0.3564,
+          "w_ratio": 0.1892,
+          "h_ratio": 0.0221
+        }
+      ],
+      "overlay_signals": [],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "40c6fbf6a77465deed7bb732f7585b5e61d5bb71de23082017123aad9b558c55",
+        "url_or_path": "capability-equipment__p13_img03_IM247.webp",
+        "classification": "IN_SCENE_CJK",
+        "reason": "OCR false positive on FR500 wire-cut EDM machine body; visually audited with zero CJK text overlay.",
+        "reviewed_at": null
+      }
+    },
+    {
+      "source": "d:\\Cursor\\Grand\\dulizhan\\.codex-delivery\\linghongglobal-intake\\prod-webp\\capability-factory__p03_img06_IM84.webp",
+      "sha256": "550acfe342892ea68f0f828fc3b4e946c113d982892497c0c4f72a26c0e925d5",
+      "width": 1400,
+      "height": 1400,
+      "pages": [],
+      "cjk_char_count": 8,
+      "cjk_line_count": 1,
+      "cjk_texts": [
+        "凵亻藺加的们而目"
+      ],
+      "cjk_lines": [
+        {
+          "text": "凵亻藺加的们而目",
+          "cjk_count": 8,
+          "x": 20,
+          "y": 1048,
+          "width": 979,
+          "height": 164,
+          "x_ratio": 0.0143,
+          "y_ratio": 0.7486,
+          "w_ratio": 0.6993,
+          "h_ratio": 0.1171
+        }
+      ],
+      "overlay_signals": [
+        "bottom_edge_cjk_band",
+        "possible_natural_scene_slot"
+      ],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "550acfe342892ea68f0f828fc3b4e946c113d982892497c0c4f72a26c0e925d5",
+        "url_or_path": "capability-factory__p03_img06_IM84.webp",
+        "classification": "IN_SCENE_CJK",
+        "reason": "OCR false positive on exterior factory building fence pickets; visually audited with zero CJK text overlay.",
+        "reviewed_at": null
+      }
+    },
+    {
+      "source": "d:\\Cursor\\Grand\\dulizhan\\.codex-delivery\\linghongglobal-intake\\prod-webp\\capability-factory__p10_img02_IM233.webp",
+      "sha256": "4dc4514a18c688c957e7c4791d57c50f9fbc6ca02cb900681c0956aee75981bf",
+      "width": 1400,
+      "height": 1050,
+      "pages": [],
+      "cjk_char_count": 4,
+      "cjk_line_count": 2,
+      "cjk_texts": [
+        "傍人严",
+        "一，0000，，0"
+      ],
+      "cjk_lines": [
+        {
+          "text": "傍人严",
+          "cjk_count": 3,
+          "x": 484,
+          "y": 444,
+          "width": 38,
+          "height": 18,
+          "x_ratio": 0.3457,
+          "y_ratio": 0.4229,
+          "w_ratio": 0.0271,
+          "h_ratio": 0.0171
+        },
+        {
+          "text": "一，0000，，0",
+          "cjk_count": 1,
+          "x": 182,
+          "y": 773,
+          "width": 156,
+          "height": 46,
+          "x_ratio": 0.13,
+          "y_ratio": 0.7362,
+          "w_ratio": 0.1114,
+          "h_ratio": 0.0438
+        }
+      ],
+      "overlay_signals": [
+        "possible_natural_scene_slot"
+      ],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "4dc4514a18c688c957e7c4791d57c50f9fbc6ca02cb900681c0956aee75981bf",
+        "url_or_path": "capability-factory__p10_img02_IM233.webp",
+        "classification": "IN_SCENE_CJK",
+        "reason": "Original workshop photo of 300T D2N-300 press containing native physical safety placard (当心机械伤人); zero digital overlay.",
+        "reviewed_at": null
+      }
+    },
+    {
+      "source": "d:\\Cursor\\Grand\\dulizhan\\.codex-delivery\\linghongglobal-intake\\prod-webp\\capability-qc_equipment__p24_img06_IM390.webp",
+      "sha256": "be4df254f18dfdb367e07a98ea07a5cc5db1fe14bbae3518de5c35d77a2f4e7a",
+      "width": 902,
+      "height": 1198,
+      "pages": [],
+      "cjk_char_count": 2,
+      "cjk_line_count": 1,
+      "cjk_texts": [
+        "G打的《"
+      ],
+      "cjk_lines": [
+        {
+          "text": "G打的《",
+          "cjk_count": 2,
+          "x": 231,
+          "y": 288,
+          "width": 129,
+          "height": 28,
+          "x_ratio": 0.2561,
+          "y_ratio": 0.2404,
+          "w_ratio": 0.143,
+          "h_ratio": 0.0238
+        }
+      ],
+      "overlay_signals": [],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "be4df254f18dfdb367e07a98ea07a5cc5db1fe14bbae3518de5c35d77a2f4e7a",
+        "url_or_path": "capability-qc_equipment__p24_img06_IM390.webp",
+        "classification": "IN_SCENE_CJK",
+        "reason": "Original lab photo of GIANT FORCE constant temp/humidity chamber with native equipment control label; zero digital overlay.",
+        "reviewed_at": null
+      }
+    },
+    {
+      "source": "d:\\Cursor\\Grand\\dulizhan\\.codex-delivery\\linghongglobal-intake\\prod-webp\\capability-qc_equipment__p24_img08_IM392.webp",
+      "sha256": "75a7ba7f5945f7f8487c3ce0cd8b6f4f0a5c07b5abe437a60194adb08e0b2471",
+      "width": 1050,
+      "height": 1400,
+      "pages": [],
+      "cjk_char_count": 8,
+      "cjk_line_count": 2,
+      "cjk_texts": [
+        "0《0杠",
+        "倦0动化不有瓮刷"
+      ],
+      "cjk_lines": [
+        {
+          "text": "0《0杠",
+          "cjk_count": 1,
+          "x": 240,
+          "y": 1083,
+          "width": 53,
+          "height": 9,
+          "x_ratio": 0.2286,
+          "y_ratio": 0.7736,
+          "w_ratio": 0.0505,
+          "h_ratio": 0.0064
+        },
+        {
+          "text": "倦0动化不有瓮刷",
+          "cjk_count": 7,
+          "x": 321,
+          "y": 1179,
+          "width": 135,
+          "height": 15,
+          "x_ratio": 0.3057,
+          "y_ratio": 0.8421,
+          "w_ratio": 0.1286,
+          "h_ratio": 0.0107
+        }
+      ],
+      "overlay_signals": [
+        "bottom_edge_cjk_band"
+      ],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "75a7ba7f5945f7f8487c3ce0cd8b6f4f0a5c07b5abe437a60194adb08e0b2471",
+        "url_or_path": "capability-qc_equipment__p24_img08_IM392.webp",
+        "classification": "IN_SCENE_CJK",
+        "reason": "Original lab photo of DANA universal tensile tester with native equipment nameplate (戴纳) and safety decal; zero digital overlay.",
+        "reviewed_at": null
+      }
+    },
+    {
+      "source": "d:\\Cursor\\Grand\\dulizhan\\.codex-delivery\\linghongglobal-intake\\prod-webp\\ev-electrode-collector-plates__p15_img08_IM272.webp",
+      "sha256": "b4aafc348e8cbc89c9408c731d5ffeae04017233c28baf4ac4bbad3972d955e4",
+      "width": 1400,
+      "height": 1050,
+      "pages": [],
+      "cjk_char_count": 3,
+      "cjk_line_count": 1,
+      "cjk_texts": [
+        "0《匚匚匚·0"
+      ],
+      "cjk_lines": [
+        {
+          "text": "0《匚匚匚·0",
+          "cjk_count": 3,
+          "x": 192,
+          "y": 140,
+          "width": 822,
+          "height": 107,
+          "x_ratio": 0.1371,
+          "y_ratio": 0.1333,
+          "w_ratio": 0.5871,
+          "h_ratio": 0.1019
+        }
+      ],
+      "overlay_signals": [
+        "top_edge_cjk_band"
+      ],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "b4aafc348e8cbc89c9408c731d5ffeae04017233c28baf4ac4bbad3972d955e4",
+        "url_or_path": "ev-electrode-collector-plates__p15_img08_IM272.webp",
+        "classification": "IN_SCENE_CJK",
+        "reason": "OCR false positive on blank square punch-slots in stamped aluminum/copper collector plate; visually audited zero CJK.",
+        "reviewed_at": null
+      }
+    },
+    {
+      "source": "d:\\Cursor\\Grand\\dulizhan\\.codex-delivery\\linghongglobal-intake\\prod-webp\\iatf-16949-2016__p25_img18_IM426.webp",
+      "sha256": "bc45910a40072e81f58549c0d2b4613892bd4809d3e47275c22281d723ed35da",
+      "width": 853,
+      "height": 1217,
+      "pages": [],
+      "cjk_char_count": 205,
+      "cjk_line_count": 28,
+      "cjk_texts": [
+        "邕到短沌00@碧卣@短黑b@@昶网）《00为〕0男匈短耵00河；〕",
+        "毒，质量管理体系认证证书",
+        "兹证明",
+        "昆山菱鸿五金有限公司",
+        "中国江苏省苏州市昆山开发区星辉路588号4#丆房，215300",
+        "IATFUSI编码：LPKHRN",
+        "质量管理体系通过了本公司根据：",
+        "<IÅTF16949汽车认证方案获得并保持IATF认可的規则》，第五版",
+        "实施的审核",
+        "符合以下标准要求：",
+        "认证注册范围：",
+        "五金冲压件的生产",
+        "允许删减：产品设计",
+        "注册日期，",
+        "有效期至：",
+        "IATF证书编号：",
+        "CASC证书编号：",
+        "2024年09月25日",
+        "2027年09月24日",
+        "总经理：",
+        "-匕京磊公司",
+        "回，",
+        "中国北京市朝·东大桥美孬到幢5层510室",
+        "本书所归C.As(《，乌苤未时企．止5",
+        "本书的有效，0可，网，．“\"。，以`．后山」lov“、1划，0、rg.",
+        "蜂订日期：无",
+        "第1頁",
+        "共1頁"
+      ],
+      "cjk_lines": [
+        {
+          "text": "邕到短沌00@碧卣@短黑b@@昶网）《00为〕0男匈短耵00河；〕",
+          "cjk_count": 16,
+          "x": 152,
+          "y": 26,
+          "width": 568,
+          "height": 16,
+          "x_ratio": 0.1782,
+          "y_ratio": 0.0218,
+          "w_ratio": 0.6659,
+          "h_ratio": 0.0127
+        },
+        {
+          "text": "毒，质量管理体系认证证书",
+          "cjk_count": 11,
+          "x": 84,
+          "y": 106,
+          "width": 559,
+          "height": 58,
+          "x_ratio": 0.0985,
+          "y_ratio": 0.0875,
+          "w_ratio": 0.6553,
+          "h_ratio": 0.0477
+        },
+        {
+          "text": "兹证明",
+          "cjk_count": 3,
+          "x": 397,
+          "y": 188,
+          "width": 51,
+          "height": 15,
+          "x_ratio": 0.4654,
+          "y_ratio": 0.1545,
+          "w_ratio": 0.0598,
+          "h_ratio": 0.0123
+        },
+        {
+          "text": "昆山菱鸿五金有限公司",
+          "cjk_count": 10,
+          "x": 278,
+          "y": 236,
+          "width": 288,
+          "height": 30,
+          "x_ratio": 0.3253,
+          "y_ratio": 0.1939,
+          "w_ratio": 0.3382,
+          "h_ratio": 0.0242
+        },
+        {
+          "text": "中国江苏省苏州市昆山开发区星辉路588号4#丆房，215300",
+          "cjk_count": 19,
+          "x": 210,
+          "y": 288,
+          "width": 429,
+          "height": 16,
+          "x_ratio": 0.2456,
+          "y_ratio": 0.2371,
+          "w_ratio": 0.5029,
+          "h_ratio": 0.0136
+        },
+        {
+          "text": "IATFUSI编码：LPKHRN",
+          "cjk_count": 2,
+          "x": 332,
+          "y": 327,
+          "width": 182,
+          "height": 16,
+          "x_ratio": 0.3898,
+          "y_ratio": 0.2687,
+          "w_ratio": 0.214,
+          "h_ratio": 0.0127
+        },
+        {
+          "text": "质量管理体系通过了本公司根据：",
+          "cjk_count": 14,
+          "x": 298,
+          "y": 415,
+          "width": 254,
+          "height": 18,
+          "x_ratio": 0.3494,
+          "y_ratio": 0.341,
+          "w_ratio": 0.2984,
+          "h_ratio": 0.0144
+        },
+        {
+          "text": "<IÅTF16949汽车认证方案获得并保持IATF认可的規则》，第五版",
+          "cjk_count": 19,
+          "x": 164,
+          "y": 446,
+          "width": 525,
+          "height": 18,
+          "x_ratio": 0.1928,
+          "y_ratio": 0.3665,
+          "w_ratio": 0.6155,
+          "h_ratio": 0.0148
+        },
+        {
+          "text": "实施的审核",
+          "cjk_count": 5,
+          "x": 374,
+          "y": 470,
+          "width": 86,
+          "height": 18,
+          "x_ratio": 0.4385,
+          "y_ratio": 0.3858,
+          "w_ratio": 0.1008,
+          "h_ratio": 0.0148
+        },
+        {
+          "text": "符合以下标准要求：",
+          "cjk_count": 8,
+          "x": 343,
+          "y": 502,
+          "width": 148,
+          "height": 18,
+          "x_ratio": 0.4021,
+          "y_ratio": 0.4121,
+          "w_ratio": 0.1729,
+          "h_ratio": 0.0144
+        },
+        {
+          "text": "认证注册范围：",
+          "cjk_count": 6,
+          "x": 360,
+          "y": 630,
+          "width": 112,
+          "height": 16,
+          "x_ratio": 0.4226,
+          "y_ratio": 0.5181,
+          "w_ratio": 0.1307,
+          "h_ratio": 0.0131
+        },
+        {
+          "text": "五金冲压件的生产",
+          "cjk_count": 8,
+          "x": 324,
+          "y": 663,
+          "width": 194,
+          "height": 24,
+          "x_ratio": 0.3804,
+          "y_ratio": 0.5448,
+          "w_ratio": 0.2274,
+          "h_ratio": 0.0201
+        },
+        {
+          "text": "允许删减：产品设计",
+          "cjk_count": 8,
+          "x": 348,
+          "y": 703,
+          "width": 151,
+          "height": 18,
+          "x_ratio": 0.4074,
+          "y_ratio": 0.5776,
+          "w_ratio": 0.177,
+          "h_ratio": 0.0144
+        },
+        {
+          "text": "注册日期，",
+          "cjk_count": 4,
+          "x": 278,
+          "y": 756,
+          "width": 116,
+          "height": 16,
+          "x_ratio": 0.3265,
+          "y_ratio": 0.6208,
+          "w_ratio": 0.136,
+          "h_ratio": 0.0136
+        },
+        {
+          "text": "有效期至：",
+          "cjk_count": 4,
+          "x": 278,
+          "y": 794,
+          "width": 117,
+          "height": 18,
+          "x_ratio": 0.3265,
+          "y_ratio": 0.6524,
+          "w_ratio": 0.1372,
+          "h_ratio": 0.0144
+        },
+        {
+          "text": "IATF证书编号：",
+          "cjk_count": 4,
+          "x": 278,
+          "y": 832,
+          "width": 116,
+          "height": 18,
+          "x_ratio": 0.3253,
+          "y_ratio": 0.6841,
+          "w_ratio": 0.1354,
+          "h_ratio": 0.0148
+        },
+        {
+          "text": "CASC证书编号：",
+          "cjk_count": 4,
+          "x": 276,
+          "y": 872,
+          "width": 117,
+          "height": 17,
+          "x_ratio": 0.3236,
+          "y_ratio": 0.7161,
+          "w_ratio": 0.1372,
+          "h_ratio": 0.014
+        },
+        {
+          "text": "2024年09月25日",
+          "cjk_count": 3,
+          "x": 459,
+          "y": 755,
+          "width": 144,
+          "height": 18,
+          "x_ratio": 0.5381,
+          "y_ratio": 0.6204,
+          "w_ratio": 0.1682,
+          "h_ratio": 0.0144
+        },
+        {
+          "text": "2027年09月24日",
+          "cjk_count": 3,
+          "x": 459,
+          "y": 794,
+          "width": 144,
+          "height": 18,
+          "x_ratio": 0.5381,
+          "y_ratio": 0.6524,
+          "w_ratio": 0.1682,
+          "h_ratio": 0.0144
+        },
+        {
+          "text": "总经理：",
+          "cjk_count": 3,
+          "x": 578,
+          "y": 973,
+          "width": 68,
+          "height": 18,
+          "x_ratio": 0.6782,
+          "y_ratio": 0.7995,
+          "w_ratio": 0.0797,
+          "h_ratio": 0.0144
+        },
+        {
+          "text": "-匕京磊公司",
+          "cjk_count": 5,
+          "x": 70,
+          "y": 1001,
+          "width": 522,
+          "height": 56,
+          "x_ratio": 0.0826,
+          "y_ratio": 0.8225,
+          "w_ratio": 0.6114,
+          "h_ratio": 0.046
+        },
+        {
+          "text": "回，",
+          "cjk_count": 1,
+          "x": 704,
+          "y": 1026,
+          "width": 20,
+          "height": 18,
+          "x_ratio": 0.8253,
+          "y_ratio": 0.8431,
+          "w_ratio": 0.0234,
+          "h_ratio": 0.0144
+        },
+        {
+          "text": "中国北京市朝·东大桥美孬到幢5层510室",
+          "cjk_count": 15,
+          "x": 218,
+          "y": 1063,
+          "width": 416,
+          "height": 26,
+          "x_ratio": 0.255,
+          "y_ratio": 0.8735,
+          "w_ratio": 0.4877,
+          "h_ratio": 0.0214
+        },
+        {
+          "text": "本书所归C.As(《，乌苤未时企．止5",
+          "cjk_count": 10,
+          "x": 99,
+          "y": 1100,
+          "width": 320,
+          "height": 12,
+          "x_ratio": 0.1161,
+          "y_ratio": 0.9043,
+          "w_ratio": 0.3757,
+          "h_ratio": 0.0103
+        },
+        {
+          "text": "本书的有效，0可，网，．“\"。，以`．后山」lov“、1划，0、rg.",
+          "cjk_count": 11,
+          "x": 206,
+          "y": 1120,
+          "width": 438,
+          "height": 14,
+          "x_ratio": 0.2421,
+          "y_ratio": 0.9207,
+          "w_ratio": 0.5141,
+          "h_ratio": 0.0111
+        },
+        {
+          "text": "蜂订日期：无",
+          "cjk_count": 5,
+          "x": 415,
+          "y": 1194,
+          "width": 80,
+          "height": 12,
+          "x_ratio": 0.4865,
+          "y_ratio": 0.9811,
+          "w_ratio": 0.0932,
+          "h_ratio": 0.0099
+        },
+        {
+          "text": "第1頁",
+          "cjk_count": 2,
+          "x": 702,
+          "y": 1194,
+          "width": 38,
+          "height": 14,
+          "x_ratio": 0.8236,
+          "y_ratio": 0.9807,
+          "w_ratio": 0.044,
+          "h_ratio": 0.0111
+        },
+        {
+          "text": "共1頁",
+          "cjk_count": 2,
+          "x": 762,
+          "y": 1194,
+          "width": 38,
+          "height": 12,
+          "x_ratio": 0.8939,
+          "y_ratio": 0.9815,
+          "w_ratio": 0.0445,
+          "h_ratio": 0.0103
+        }
+      ],
+      "overlay_signals": [
+        "top_edge_cjk_band",
+        "bottom_edge_cjk_band",
+        "dense_or_multi_block_cjk"
+      ],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "bc45910a40072e81f58549c0d2b4613892bd4809d3e47275c22281d723ed35da",
+        "url_or_path": "iatf-16949-2016__p25_img18_IM426.webp",
+        "classification": "IN_SCENE_CJK",
+        "reason": "Original Chinese IATF 16949:2016 quality certificate scan (Kunshan Linghong Hardware Co., Ltd., reg 2024-09-25 to 2027-09-24); authentic document preserved unedited.",
+        "reviewed_at": null
+      }
+    },
+    {
+      "source": "d:\\Cursor\\Grand\\dulizhan\\.codex-delivery\\linghongglobal-intake\\prod-webp\\iatf-16949-2016__p25_img19_IM427.webp",
+      "sha256": "fad6e3353254a8f7cfbea92f8d9a42c2bc36a652181191c15353c51b852eaef7",
+      "width": 852,
+      "height": 1210,
+      "pages": [],
+      "cjk_char_count": 41,
+      "cjk_line_count": 6,
+      "cjk_texts": [
+        "@@乪@过过0@营雹@与邕0为000@@为阝短卣对短是邑@00",
+        "CERTIFICATEG《S谰耵N",
+        "0弘6870",
+        "Thiscemficate卜the咪思rtyCASCandmustreturned《onreq•」estTOkeepthevabd0fregistrat•on,Su》謔Aodtt",
+        "forcorma℃以n、、d研y．TOatwmv.casc-cert.com、^嗍旧山画吵t．gt0venfyregistratton.",
+        "0030（吖00．i》30（网科3@（i]0000衣00「i的00讠以0（过的《过的00T00"
+      ],
+      "cjk_lines": [
+        {
+          "text": "@@乪@过过0@营雹@与邕0为000@@为阝短卣对短是邑@00",
+          "cjk_count": 16,
+          "x": 126,
+          "y": 18,
+          "width": 592,
+          "height": 15,
+          "x_ratio": 0.1473,
+          "y_ratio": 0.0149,
+          "w_ratio": 0.6948,
+          "h_ratio": 0.0124
+        },
+        {
+          "text": "CERTIFICATEG《S谰耵N",
+          "cjk_count": 2,
+          "x": 201,
+          "y": 103,
+          "width": 443,
+          "height": 29,
+          "x_ratio": 0.2359,
+          "y_ratio": 0.0851,
+          "w_ratio": 0.52,
+          "h_ratio": 0.024
+        },
+        {
+          "text": "0弘6870",
+          "cjk_count": 1,
+          "x": 471,
+          "y": 833,
+          "width": 60,
+          "height": 12,
+          "x_ratio": 0.5528,
+          "y_ratio": 0.6884,
+          "w_ratio": 0.0704,
+          "h_ratio": 0.0103
+        },
+        {
+          "text": "Thiscemficate卜the咪思rtyCASCandmustreturned《onreq•」estTOkeepthevabd0fregistrat•on,Su》謔Aodtt",
+          "cjk_count": 4,
+          "x": 98,
+          "y": 1089,
+          "width": 645,
+          "height": 13,
+          "x_ratio": 0.1156,
+          "y_ratio": 0.9,
+          "w_ratio": 0.757,
+          "h_ratio": 0.0107
+        },
+        {
+          "text": "forcorma℃以n、、d研y．TOatwmv.casc-cert.com、^嗍旧山画吵t．gt0venfyregistratton.",
+          "cjk_count": 7,
+          "x": 130,
+          "y": 1106,
+          "width": 582,
+          "height": 14,
+          "x_ratio": 0.1526,
+          "y_ratio": 0.9136,
+          "w_ratio": 0.6837,
+          "h_ratio": 0.0112
+        },
+        {
+          "text": "0030（吖00．i》30（网科3@（i]0000衣00「i的00讠以0（过的《过的00T00",
+          "cjk_count": 11,
+          "x": 121,
+          "y": 1138,
+          "width": 601,
+          "height": 16,
+          "x_ratio": 0.142,
+          "y_ratio": 0.9405,
+          "w_ratio": 0.7054,
+          "h_ratio": 0.0128
+        }
+      ],
+      "overlay_signals": [
+        "top_edge_cjk_band",
+        "bottom_edge_cjk_band",
+        "dense_or_multi_block_cjk"
+      ],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "fad6e3353254a8f7cfbea92f8d9a42c2bc36a652181191c15353c51b852eaef7",
+        "url_or_path": "iatf-16949-2016__p25_img19_IM427.webp",
+        "classification": "IN_SCENE_CJK",
+        "reason": "Original English IATF 16949:2016 certificate scan with bilingual CASC footer seal/OCR noise; authentic document preserved unedited.",
+        "reviewed_at": null
+      }
+    },
+    {
+      "source": "d:\\Cursor\\Grand\\dulizhan\\.codex-delivery\\linghongglobal-intake\\prod-webp\\precision-bare-copper-busbar__p19_img10_IM313.webp",
+      "sha256": "216f04195c1567d2d4a1a035a699f30f35497d91da105942a37c78753cec81d2",
+      "width": 956,
+      "height": 1276,
+      "pages": [],
+      "cjk_char_count": 2,
+      "cjk_line_count": 1,
+      "cjk_texts": [
+        "过0是"
+      ],
+      "cjk_lines": [
+        {
+          "text": "过0是",
+          "cjk_count": 2,
+          "x": 275,
+          "y": 959,
+          "width": 188,
+          "height": 40,
+          "x_ratio": 0.2877,
+          "y_ratio": 0.7516,
+          "w_ratio": 0.1972,
+          "h_ratio": 0.031
+        }
+      ],
+      "overlay_signals": [],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "216f04195c1567d2d4a1a035a699f30f35497d91da105942a37c78753cec81d2",
+        "url_or_path": "precision-bare-copper-busbar__p19_img10_IM313.webp",
+        "classification": "IN_SCENE_CJK",
+        "reason": "OCR false positive on specular reflections of orange insulated busbar checking fixture; visually audited zero CJK.",
+        "reviewed_at": null
+      }
+    },
+    {
+      "source": "d:\\Cursor\\Grand\\dulizhan\\.codex-delivery\\linghongglobal-intake\\v0-assets\\rep-cert-cn.png",
+      "sha256": "86eed126f614a1a84b5fec9a93d635fbd862f25f09c882053b120a7067f24f02",
+      "width": 853,
+      "height": 1217,
+      "pages": [],
+      "cjk_char_count": 217,
+      "cjk_line_count": 29,
+      "cjk_texts": [
+        "耳，质量管理体系认证证书",
+        "兹证明",
+        "昆山菱鸿五金有限公司",
+        "中国江苏省苏州市昆山开发区星辉路588号4#厂房，215300",
+        "IATFUSI编码：LPKHRN",
+        "质量管理体系通过了本公司根据：",
+        "<IÅTF16949汽车认证方案获得并保持IATF认可的規则》，第五版",
+        "实施的审核",
+        "符合以下标准要求：",
+        "认证注册范围：",
+        "五金冲压件的生产",
+        "允许删减：产品设计",
+        "注册日期．",
+        "有效期至：",
+        "IATF证书编号：",
+        "CASC证书编号：",
+        "2024年09月25日",
+        "2027年09月24日",
+        "总经理：",
+        "北京、国·证每公司",
+        "回，，回",
+        "中国北京市朝·东大桥了窄到幢5层510室",
+        "．5、，葑合监腎霜的要求才持的有．",
+        "本书所有归C.A所为，乌曼求时获过企业",
+        "本过书的有可网．丷，\"。，以`丶．．i后五：“、卜0、rg.",
+        "《000j030冬0．《00i0'孓@旃000曱00@的甭0《@6〕00（的》0",
+        "订日期：无",
+        "第1頁",
+        "共1頁"
+      ],
+      "cjk_lines": [
+        {
+          "text": "耳，质量管理体系认证证书",
+          "cjk_count": 11,
+          "x": 78,
+          "y": 103,
+          "width": 564,
+          "height": 62,
+          "x_ratio": 0.092,
+          "y_ratio": 0.0846,
+          "w_ratio": 0.6618,
+          "h_ratio": 0.0505
+        },
+        {
+          "text": "兹证明",
+          "cjk_count": 3,
+          "x": 398,
+          "y": 188,
+          "width": 50,
+          "height": 16,
+          "x_ratio": 0.466,
+          "y_ratio": 0.1541,
+          "w_ratio": 0.0592,
+          "h_ratio": 0.0127
+        },
+        {
+          "text": "昆山菱鸿五金有限公司",
+          "cjk_count": 10,
+          "x": 278,
+          "y": 236,
+          "width": 288,
+          "height": 30,
+          "x_ratio": 0.3253,
+          "y_ratio": 0.1939,
+          "w_ratio": 0.3382,
+          "h_ratio": 0.0242
+        },
+        {
+          "text": "中国江苏省苏州市昆山开发区星辉路588号4#厂房，215300",
+          "cjk_count": 19,
+          "x": 210,
+          "y": 288,
+          "width": 429,
+          "height": 16,
+          "x_ratio": 0.2456,
+          "y_ratio": 0.2371,
+          "w_ratio": 0.5029,
+          "h_ratio": 0.0136
+        },
+        {
+          "text": "IATFUSI编码：LPKHRN",
+          "cjk_count": 2,
+          "x": 332,
+          "y": 327,
+          "width": 182,
+          "height": 16,
+          "x_ratio": 0.3898,
+          "y_ratio": 0.2687,
+          "w_ratio": 0.214,
+          "h_ratio": 0.0127
+        },
+        {
+          "text": "质量管理体系通过了本公司根据：",
+          "cjk_count": 14,
+          "x": 298,
+          "y": 415,
+          "width": 254,
+          "height": 18,
+          "x_ratio": 0.3494,
+          "y_ratio": 0.341,
+          "w_ratio": 0.2984,
+          "h_ratio": 0.0144
+        },
+        {
+          "text": "<IÅTF16949汽车认证方案获得并保持IATF认可的規则》，第五版",
+          "cjk_count": 19,
+          "x": 164,
+          "y": 446,
+          "width": 525,
+          "height": 18,
+          "x_ratio": 0.1928,
+          "y_ratio": 0.3665,
+          "w_ratio": 0.6155,
+          "h_ratio": 0.0148
+        },
+        {
+          "text": "实施的审核",
+          "cjk_count": 5,
+          "x": 374,
+          "y": 470,
+          "width": 86,
+          "height": 18,
+          "x_ratio": 0.4385,
+          "y_ratio": 0.3858,
+          "w_ratio": 0.1008,
+          "h_ratio": 0.0148
+        },
+        {
+          "text": "符合以下标准要求：",
+          "cjk_count": 8,
+          "x": 343,
+          "y": 502,
+          "width": 147,
+          "height": 17,
+          "x_ratio": 0.4021,
+          "y_ratio": 0.4125,
+          "w_ratio": 0.1723,
+          "h_ratio": 0.014
+        },
+        {
+          "text": "认证注册范围：",
+          "cjk_count": 6,
+          "x": 360,
+          "y": 630,
+          "width": 112,
+          "height": 16,
+          "x_ratio": 0.4226,
+          "y_ratio": 0.5181,
+          "w_ratio": 0.1307,
+          "h_ratio": 0.0131
+        },
+        {
+          "text": "五金冲压件的生产",
+          "cjk_count": 8,
+          "x": 324,
+          "y": 663,
+          "width": 194,
+          "height": 24,
+          "x_ratio": 0.3804,
+          "y_ratio": 0.5448,
+          "w_ratio": 0.228,
+          "h_ratio": 0.0201
+        },
+        {
+          "text": "允许删减：产品设计",
+          "cjk_count": 8,
+          "x": 348,
+          "y": 703,
+          "width": 151,
+          "height": 18,
+          "x_ratio": 0.4074,
+          "y_ratio": 0.5776,
+          "w_ratio": 0.177,
+          "h_ratio": 0.0144
+        },
+        {
+          "text": "注册日期．",
+          "cjk_count": 4,
+          "x": 278,
+          "y": 756,
+          "width": 116,
+          "height": 16,
+          "x_ratio": 0.3259,
+          "y_ratio": 0.6208,
+          "w_ratio": 0.136,
+          "h_ratio": 0.0136
+        },
+        {
+          "text": "有效期至：",
+          "cjk_count": 4,
+          "x": 278,
+          "y": 794,
+          "width": 117,
+          "height": 18,
+          "x_ratio": 0.3265,
+          "y_ratio": 0.6524,
+          "w_ratio": 0.1372,
+          "h_ratio": 0.0144
+        },
+        {
+          "text": "IATF证书编号：",
+          "cjk_count": 4,
+          "x": 278,
+          "y": 832,
+          "width": 116,
+          "height": 18,
+          "x_ratio": 0.3253,
+          "y_ratio": 0.6841,
+          "w_ratio": 0.1354,
+          "h_ratio": 0.0148
+        },
+        {
+          "text": "CASC证书编号：",
+          "cjk_count": 4,
+          "x": 276,
+          "y": 872,
+          "width": 117,
+          "height": 17,
+          "x_ratio": 0.3236,
+          "y_ratio": 0.7161,
+          "w_ratio": 0.1372,
+          "h_ratio": 0.014
+        },
+        {
+          "text": "2024年09月25日",
+          "cjk_count": 3,
+          "x": 459,
+          "y": 755,
+          "width": 144,
+          "height": 18,
+          "x_ratio": 0.5381,
+          "y_ratio": 0.6204,
+          "w_ratio": 0.1682,
+          "h_ratio": 0.0144
+        },
+        {
+          "text": "2027年09月24日",
+          "cjk_count": 3,
+          "x": 459,
+          "y": 794,
+          "width": 144,
+          "height": 18,
+          "x_ratio": 0.5381,
+          "y_ratio": 0.6524,
+          "w_ratio": 0.1682,
+          "h_ratio": 0.0144
+        },
+        {
+          "text": "总经理：",
+          "cjk_count": 3,
+          "x": 578,
+          "y": 973,
+          "width": 68,
+          "height": 18,
+          "x_ratio": 0.6782,
+          "y_ratio": 0.7995,
+          "w_ratio": 0.0797,
+          "h_ratio": 0.0144
+        },
+        {
+          "text": "北京、国·证每公司",
+          "cjk_count": 7,
+          "x": 256,
+          "y": 1014,
+          "width": 336,
+          "height": 44,
+          "x_ratio": 0.3007,
+          "y_ratio": 0.8328,
+          "w_ratio": 0.3933,
+          "h_ratio": 0.0357
+        },
+        {
+          "text": "回，，回",
+          "cjk_count": 2,
+          "x": 704,
+          "y": 1026,
+          "width": 63,
+          "height": 18,
+          "x_ratio": 0.8253,
+          "y_ratio": 0.8431,
+          "w_ratio": 0.0739,
+          "h_ratio": 0.0144
+        },
+        {
+          "text": "中国北京市朝·东大桥了窄到幢5层510室",
+          "cjk_count": 15,
+          "x": 218,
+          "y": 1064,
+          "width": 416,
+          "height": 24,
+          "x_ratio": 0.255,
+          "y_ratio": 0.8747,
+          "w_ratio": 0.4877,
+          "h_ratio": 0.0201
+        },
+        {
+          "text": "．5、，葑合监腎霜的要求才持的有．",
+          "cjk_count": 12,
+          "x": 412,
+          "y": 1098,
+          "width": 331,
+          "height": 14,
+          "x_ratio": 0.483,
+          "y_ratio": 0.9026,
+          "w_ratio": 0.388,
+          "h_ratio": 0.0119
+        },
+        {
+          "text": "本书所有归C.A所为，乌曼求时获过企业",
+          "cjk_count": 15,
+          "x": 100,
+          "y": 1100,
+          "width": 256,
+          "height": 12,
+          "x_ratio": 0.1166,
+          "y_ratio": 0.9039,
+          "w_ratio": 0.3007,
+          "h_ratio": 0.0099
+        },
+        {
+          "text": "本过书的有可网．丷，\"。，以`丶．．i后五：“、卜0、rg.",
+          "cjk_count": 13,
+          "x": 206,
+          "y": 1120,
+          "width": 438,
+          "height": 14,
+          "x_ratio": 0.2421,
+          "y_ratio": 0.9207,
+          "w_ratio": 0.5141,
+          "h_ratio": 0.0111
+        },
+        {
+          "text": "《000j030冬0．《00i0'孓@旃000曱00@的甭0《@6〕00（的》0",
+          "cjk_count": 7,
+          "x": 139,
+          "y": 1147,
+          "width": 531,
+          "height": 14,
+          "x_ratio": 0.163,
+          "y_ratio": 0.9425,
+          "w_ratio": 0.6225,
+          "h_ratio": 0.0119
+        },
+        {
+          "text": "订日期：无",
+          "cjk_count": 4,
+          "x": 428,
+          "y": 1194,
+          "width": 66,
+          "height": 12,
+          "x_ratio": 0.5023,
+          "y_ratio": 0.9811,
+          "w_ratio": 0.0774,
+          "h_ratio": 0.0099
+        },
+        {
+          "text": "第1頁",
+          "cjk_count": 2,
+          "x": 702,
+          "y": 1194,
+          "width": 38,
+          "height": 14,
+          "x_ratio": 0.8236,
+          "y_ratio": 0.9807,
+          "w_ratio": 0.044,
+          "h_ratio": 0.0115
+        },
+        {
+          "text": "共1頁",
+          "cjk_count": 2,
+          "x": 762,
+          "y": 1194,
+          "width": 38,
+          "height": 12,
+          "x_ratio": 0.8939,
+          "y_ratio": 0.9815,
+          "w_ratio": 0.0445,
+          "h_ratio": 0.0103
+        }
+      ],
+      "overlay_signals": [
+        "top_edge_cjk_band",
+        "bottom_edge_cjk_band",
+        "dense_or_multi_block_cjk",
+        "possible_certificate_or_license_slot"
+      ],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "86eed126f614a1a84b5fec9a93d635fbd862f25f09c882053b120a7067f24f02",
+        "url_or_path": "rep-cert-cn.png",
+        "classification": "IN_SCENE_CJK",
+        "reason": "Original Chinese IATF 16949:2016 certificate PNG for v0 attachment.",
+        "reviewed_at": null
+      }
+    },
+    {
+      "source": "d:\\Cursor\\Grand\\dulizhan\\.codex-delivery\\linghongglobal-intake\\v0-assets\\rep-cert-en.png",
+      "sha256": "e496b54ec7d1141de635a7016f583f3dfccc8a001339ca481850891d9a85033a",
+      "width": 852,
+      "height": 1210,
+      "pages": [],
+      "cjk_char_count": 34,
+      "cjk_line_count": 5,
+      "cjk_texts": [
+        "@0苣匈〕轻为围@与000引@@奚匈0为爸@0阝0的对对00遄0",
+        "CERTIFICATEG《S谰耵犯N",
+        "0弘6870",
+        "Thiscertficate卜the咪思戊yCASCandmustreturned胆“requestTOkeep廿圯vabd0fregistrat•on,&国0、謔Aod1t",
+        "forcorman，以mandatory.TOatwm•v.casc-cert.comand嗍山)ve画吵t．gt0venfyregistrat•on."
+      ],
+      "cjk_lines": [
+        {
+          "text": "@0苣匈〕轻为围@与000引@@奚匈0为爸@0阝0的对对00遄0",
+          "cjk_count": 16,
+          "x": 126,
+          "y": 18,
+          "width": 592,
+          "height": 15,
+          "x_ratio": 0.1473,
+          "y_ratio": 0.0149,
+          "w_ratio": 0.6948,
+          "h_ratio": 0.0124
+        },
+        {
+          "text": "CERTIFICATEG《S谰耵犯N",
+          "cjk_count": 3,
+          "x": 201,
+          "y": 102,
+          "width": 443,
+          "height": 30,
+          "x_ratio": 0.2359,
+          "y_ratio": 0.0847,
+          "w_ratio": 0.52,
+          "h_ratio": 0.0244
+        },
+        {
+          "text": "0弘6870",
+          "cjk_count": 1,
+          "x": 471,
+          "y": 834,
+          "width": 60,
+          "height": 12,
+          "x_ratio": 0.5528,
+          "y_ratio": 0.6888,
+          "w_ratio": 0.0704,
+          "h_ratio": 0.0099
+        },
+        {
+          "text": "Thiscertficate卜the咪思戊yCASCandmustreturned胆“requestTOkeep廿圯vabd0fregistrat•on,&国0、謔Aod1t",
+          "cjk_count": 9,
+          "x": 98,
+          "y": 1089,
+          "width": 645,
+          "height": 13,
+          "x_ratio": 0.1156,
+          "y_ratio": 0.9,
+          "w_ratio": 0.757,
+          "h_ratio": 0.0107
+        },
+        {
+          "text": "forcorman，以mandatory.TOatwm•v.casc-cert.comand嗍山)ve画吵t．gt0venfyregistrat•on.",
+          "cjk_count": 5,
+          "x": 130,
+          "y": 1106,
+          "width": 582,
+          "height": 14,
+          "x_ratio": 0.1526,
+          "y_ratio": 0.9136,
+          "w_ratio": 0.6837,
+          "h_ratio": 0.0112
+        }
+      ],
+      "overlay_signals": [
+        "top_edge_cjk_band",
+        "bottom_edge_cjk_band",
+        "dense_or_multi_block_cjk",
+        "possible_certificate_or_license_slot"
+      ],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "e496b54ec7d1141de635a7016f583f3dfccc8a001339ca481850891d9a85033a",
+        "url_or_path": "rep-cert-en.png",
+        "classification": "IN_SCENE_CJK",
+        "reason": "Original English IATF 16949:2016 certificate PNG for v0 attachment.",
+        "reviewed_at": null
+      }
+    }
+  ],
+  "ocr_errors": [],
+  "download_errors": []
+}

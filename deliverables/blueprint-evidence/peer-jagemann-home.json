@@ -1,0 +1,74 @@
+{
+  "key": "peer-jagemann-home",
+  "label": "Jagemann Home",
+  "requestedUrl": "https://www.jagemann.com/",
+  "finalUrl": "https://jagemann.com/",
+  "status": 200,
+  "title": "Precision Deep Draw & Progressive Stamping - Jagemann",
+  "checkedAt": "2026-12-10T02:09:02.343Z",
+  "browser": "headless_chromium_1255_with_proxy",
+  "screenshot": {
+    "path": "deliverables/blueprint-evidence/peer-jagemann-home.png",
+    "sha256": "a97a28c6a4ff2df6ff537ff3cecb22fbbd9647bc196d66bd97c938b5d90b6e49"
+  },
+  "navCount": 26,
+  "headings": [
+    {
+      "tag": "H2",
+      "text": "FULL-SERVICE METAL STAMPING THAT’S BUILT TO PERFORM"
+    },
+    {
+      "tag": "H3",
+      "text": "Jagemann™ Specializes In:"
+    },
+    {
+      "tag": "H3",
+      "text": "JAGEMANN™ SPECIALIZES IN:"
+    },
+    {
+      "tag": "H2",
+      "text": "JAGEMANN™ STAMPING IS A FOURTH-GENERATION, FAMILY-OWNED METAL STAMPING MANUFACTURER BUILT FOR COMPLEXITY"
+    },
+    {
+      "tag": "H2",
+      "text": "INDUSTRIES WE SERVE WITH PRECISION METAL STAMPING"
+    },
+    {
+      "tag": "H3",
+      "text": "AUTOMOTIVE METAL STAMPING"
+    },
+    {
+      "tag": "H3",
+      "text": "CONSUMER PRODUCTS"
+    },
+    {
+      "tag": "H3",
+      "text": "ELECTRICAL METAL STAMPING & LIGHTING COMPONENTS"
+    },
+    {
+      "tag": "H3",
+      "text": "FLUID TRANSFER COMPONENTS"
+    },
+    {
+      "tag": "H3",
+      "text": "PLUMBING & HVAC METAL STAMPING"
+    },
+    {
+      "tag": "H3",
+      "text": "INDUSTRIAL EQUIPMENT"
+    },
+    {
+      "tag": "H3",
+      "text": "A METAL STAMPING PARTNER FOCUSED ON SOLVING CHALLENGES"
+    },
+    {
+      "tag": "H2",
+      "text": "Careers and Apprentice Programs in Metal Stamping"
+    },
+    {
+      "tag": "H2",
+      "text": "CAREERS AND APPRENTICE PROGRAMS IN METAL STAMPING"
+    }
+  ],
+  "hasCanvas": 0
+}

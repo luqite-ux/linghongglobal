@@ -1,0 +1,17 @@
+{
+  "key": "peer-jagemann-nav",
+  "label": "Jagemann Nav",
+  "requestedUrl": "https://jagemann.com/",
+  "finalUrl": "https://jagemann.com/",
+  "status": 200,
+  "title": "Precision Deep Draw & Progressive Stamping - Jagemann",
+  "checkedAt": "2026-12-10T01:47:54.791Z",
+  "browser": "headless_chromium_1255_with_proxy",
+  "screenshot": {
+    "path": "deliverables/blueprint-evidence/peer-jagemann-nav.png",
+    "sha256": "961a300035a76973dca8a411cc377cc25d184f2190babd3c8018b2b9ab7b77b9"
+  },
+  "navCount": 0,
+  "headings": [],
+  "hasCanvas": 0
+}

@@ -1,0 +1,17 @@
+{
+  "key": "peer-jagemann-products",
+  "label": "Jagemann Portfolio",
+  "requestedUrl": "https://jagemann.com/about/product-portfolio/",
+  "finalUrl": "https://jagemann.com/about/product-portfolio/",
+  "status": 200,
+  "title": "Precision Stamped Component Portfolio - Jagemann",
+  "checkedAt": "2026-12-10T01:48:00.430Z",
+  "browser": "headless_chromium_1255_with_proxy",
+  "screenshot": {
+    "path": "deliverables/blueprint-evidence/peer-jagemann-products.png",
+    "sha256": "5d16846cbbee342be335bc6be9a4dbcfc76da0e04d20aaab50d79d7eb8294176"
+  },
+  "navCount": 0,
+  "headings": [],
+  "hasCanvas": 0
+}

@@ -1,0 +1,38 @@
+{
+  "context": {
+    "projectId": "project-b1c53ccb-d5a1-498a-9c04-7a53f0d8d0b5",
+    "runId": "run-39b9663e-79eb-4830-b7b9-a97bc2659936",
+    "purpose": "build"
+  },
+  "scope": "current-run-only",
+  "otherRunIds": [],
+  "checkedAt": "2026-12-10T02:09:27.467Z",
+  "complete": false,
+  "issues": [
+    "ADOPTION_UNRECORDED",
+    "DELIVERY_UNRECORDED"
+  ],
+  "pending": 0,
+  "failedQueryCount": 0,
+  "queries": [
+    {
+      "receiptPath": "d:\\Cursor\\Grand\\dulizhan\\linghongglobal\\deliverables\\case-query-query-27ddaf7e-799a-42db-b763-d9a58e046f8e.json",
+      "requestId": "query-27ddaf7e-799a-42db-b763-d9a58e046f8e",
+      "request": {
+        "match": "fuzzy",
+        "sort": "relevance",
+        "limit": "10",
+        "query": "metal stamping busbar automotive hardware"
+      },
+      "status": 200,
+      "traceStatus": "recorded",
+      "decision": "missing",
+      "decisionSent": false,
+      "caseSlugs": [],
+      "reason": "",
+      "externalReferences": []
+    }
+  ],
+  "deliveries": [],
+  "note": "Current run only; other runs are not certified. Adoption is agent-reported, not Owner acceptance or proven design improvement."
+}

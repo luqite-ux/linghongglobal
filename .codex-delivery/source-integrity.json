@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "originalV0Output": "COMPLETE: official completed version b_D6g1g9jrQhT with 33 files",
+  "sourceIntegrityResult": "PASS",
+  "sourceAttachmentsResult": "PASS",
+  "localProductionBuild": "PASS: pnpm build",
+  "typescript": "PASS: tsc --noEmit",
+  "nextjsSecurityPatchResult": "PASS: next@16.5.1",
+  "attachmentHashesMatch": true,
+  "archivePath": "d:/Cursor/Grand/dulizhan/.codex-delivery/linghongglobal-intake/v0-source.zip",
+  "archiveSha256": "690e80de50e2f192ce354eb788197b26f8607a01886d8921367458ca09774cda",
+  "versionId": "b_D6g1g9jrQhT",
+  "materializedFileCount": 33,
+  "verifiedAt": "2026-12-10T02:22:00.571Z"
+}

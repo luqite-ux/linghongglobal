@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "sha256": "40c6fbf6a77465deed7bb732f7585b5e61d5bb71de23082017123aad9b558c55",
+      "url_or_path": "capability-equipment__p13_img03_IM247.webp",
+      "classification": "IN_SCENE_CJK",
+      "reason": "OCR false positive on FR500 wire-cut EDM machine body; visually audited with zero CJK text overlay.",
+      "verified_at": "2026-12-10T10:14:00+08:00"
+    },
+    {
+      "sha256": "550acfe342892ea68f0f828fc3b4e946c113d982892497c0c4f72a26c0e925d5",
+      "url_or_path": "capability-factory__p03_img06_IM84.webp",
+      "classification": "IN_SCENE_CJK",
+      "reason": "OCR false positive on exterior factory building fence pickets; visually audited with zero CJK text overlay.",
+      "verified_at": "2026-12-10T10:14:00+08:00"
+    },
+    {
+      "sha256": "4dc4514a18c688c957e7c4791d57c50f9fbc6ca02cb900681c0956aee75981bf",
+      "url_or_path": "capability-factory__p10_img02_IM233.webp",
+      "classification": "IN_SCENE_CJK",
+      "reason": "Original workshop photo of 300T D2N-300 press containing native physical safety placard (当心机械伤人); zero digital overlay.",
+      "verified_at": "2026-12-10T10:14:00+08:00"
+    },
+    {
+      "sha256": "be4df254f18dfdb367e07a98ea07a5cc5db1fe14bbae3518de5c35d77a2f4e7a",
+      "url_or_path": "capability-qc_equipment__p24_img06_IM390.webp",
+      "classification": "IN_SCENE_CJK",
+      "reason": "Original lab photo of GIANT FORCE constant temp/humidity chamber with native equipment control label; zero digital overlay.",
+      "verified_at": "2026-12-10T10:14:00+08:00"
+    },
+    {
+      "sha256": "75a7ba7f5945f7f8487c3ce0cd8b6f4f0a5c07b5abe437a60194adb08e0b2471",
+      "url_or_path": "capability-qc_equipment__p24_img08_IM392.webp",
+      "classification": "IN_SCENE_CJK",
+      "reason": "Original lab photo of DANA universal tensile tester with native equipment nameplate (戴纳) and safety decal; zero digital overlay.",
+      "verified_at": "2026-12-10T10:14:00+08:00"
+    },
+    {
+      "sha256": "b4aafc348e8cbc89c9408c731d5ffeae04017233c28baf4ac4bbad3972d955e4",
+      "url_or_path": "ev-electrode-collector-plates__p15_img08_IM272.webp",
+      "classification": "IN_SCENE_CJK",
+      "reason": "OCR false positive on blank square punch-slots in stamped aluminum/copper collector plate; visually audited zero CJK.",
+      "verified_at": "2026-12-10T10:14:00+08:00"
+    },
+    {
+      "sha256": "bc45910a40072e81f58549c0d2b4613892bd4809d3e47275c22281d723ed35da",
+      "url_or_path": "iatf-16949-2016__p25_img18_IM426.webp",
+      "classification": "IN_SCENE_CJK",
+      "reason": "Original Chinese IATF 16949:2016 quality certificate scan (Kunshan Linghong Hardware Co., Ltd., reg 2024-09-25 to 2027-09-24); authentic document preserved unedited.",
+      "verified_at": "2026-12-10T10:14:00+08:00"
+    },
+    {
+      "sha256": "fad6e3353254a8f7cfbea92f8d9a42c2bc36a652181191c15353c51b852eaef7",
+      "url_or_path": "iatf-16949-2016__p25_img19_IM427.webp",
+      "classification": "IN_SCENE_CJK",
+      "reason": "Original English IATF 16949:2016 certificate scan with bilingual CASC footer seal/OCR noise; authentic document preserved unedited.",
+      "verified_at": "2026-12-10T10:14:00+08:00"
+    },
+    {
+      "sha256": "216f04195c1567d2d4a1a035a699f30f35497d91da105942a37c78753cec81d2",
+      "url_or_path": "precision-bare-copper-busbar__p19_img10_IM313.webp",
+      "classification": "IN_SCENE_CJK",
+      "reason": "OCR false positive on specular reflections of orange insulated busbar checking fixture; visually audited zero CJK.",
+      "verified_at": "2026-12-10T10:14:00+08:00"
+    },
+    {
+      "sha256": "86eed126f614a1a84b5fec9a93d635fbd862f25f09c882053b120a7067f24f02",
+      "url_or_path": "rep-cert-cn.png",
+      "classification": "IN_SCENE_CJK",
+      "reason": "Original Chinese IATF 16949:2016 certificate PNG for v0 attachment.",
+      "verified_at": "2026-12-10T10:14:00+08:00"
+    },
+    {
+      "sha256": "e496b54ec7d1141de635a7016f583f3dfccc8a001339ca481850891d9a85033a",
+      "url_or_path": "rep-cert-en.png",
+      "classification": "IN_SCENE_CJK",
+      "reason": "Original English IATF 16949:2016 certificate PNG for v0 attachment.",
+      "verified_at": "2026-12-10T10:14:00+08:00"
+    }
+  ]
+}

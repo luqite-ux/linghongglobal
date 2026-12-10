@@ -1,0 +1,38 @@
+[
+  {
+    "banner_id": "banner-1",
+    "message_role": "core-electrification-busbar-offer",
+    "headline": "Custom EV Copper Busbars & Insert-Molded BDU Assemblies",
+    "supporting_copy": "Precision vulcanized, PVC dip-coated, and PA66+GF overmolded power interconnects built for electric vehicles and stationary energy storage.",
+    "evidence_refs": [
+      "QC.pdf P16-P18 Insulated & CCS Busbars",
+      "2022 Luxshare Avatr E11 BDU Program"
+    ],
+    "primary_cta_label": "Explore EV Busbars",
+    "primary_cta_target": "/products?category=new-energy-busbars"
+  },
+  {
+    "banner_id": "banner-2",
+    "message_role": "automated-stamping-capacity-and-tooling",
+    "headline": "Robotic 315T–600T Stamping Lines & In-House Progressive Dies",
+    "supporting_copy": "Eighteen automated robotic press lines in a 5,300 m² Kunshan plant supported by Sodick Wire EDM, CNC machining, and 3D strip CAD engineering.",
+    "evidence_refs": [
+      "QC.pdf P09-P14 Press Lines & Toolroom",
+      "10x 315T + 8x 250T Robotic Lines + APE-600"
+    ],
+    "primary_cta_label": "Inspect Manufacturing Fleet",
+    "primary_cta_target": "/capabilities"
+  },
+  {
+    "banner_id": "banner-3",
+    "message_role": "iatf16949-metrology-and-automotive-assurance",
+    "headline": "IATF 16949 Automotive Stamping Quality & Metrology Verification",
+    "supporting_copy": "Hexagon CMM dimensional audits, optical video inspection, and salt-spray testing backing automotive seat frames, door hinges, and battery trays.",
+    "evidence_refs": [
+      "QC.pdf P24 Hexagon CMM Lab",
+      "QC.pdf P25 IATF 16949:2016 CN & EN Certs (0546870)"
+    ],
+    "primary_cta_label": "View Certificates & Cases",
+    "primary_cta_target": "/certifications"
+  }
+]

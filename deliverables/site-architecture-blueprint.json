@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "projectId": "project-b1c53ccb-d5a1-498a-9c04-7a53f0d8d0b5",
+  "runId": "run-39b9663e-79eb-4830-b7b9-a97bc2659936",
+  "customer": "昆山菱鸿五金有限公司",
+  "officialEnglishName": "Kunshan Linghong Hardware Co., Ltd.",
+  "domain": "linghongglobal.com",
+  "templateFamily": "oem-fabrication",
+  "navigation": [
+    {
+      "label": "Home",
+      "route": "/",
+      "level": 1,
+      "source": "standard-entry",
+      "referencePeer": "wiegel.com"
+    },
+    {
+      "label": "Products",
+      "route": "/products",
+      "level": 1,
+      "source": "QC P15-P23 + Excel Categories",
+      "referencePeer": "connorms.com"
+    },
+    {
+      "label": "Capabilities",
+      "route": "/capabilities",
+      "level": 1,
+      "source": "QC P09-P14 & P24",
+      "referencePeer": "jagemann.com"
+    },
+    {
+      "label": "Cases",
+      "route": "/cases",
+      "level": 1,
+      "source": "QC P04 & P08 9 Programs",
+      "referencePeer": "connorms.com"
+    },
+    {
+      "label": "Certifications",
+      "route": "/certifications",
+      "level": 1,
+      "source": "QC P25 IATF 16949 CN/EN",
+      "referencePeer": "connorms.com"
+    },
+    {
+      "label": "About",
+      "route": "/about",
+      "level": 1,
+      "source": "Business License + QC P03/P07",
+      "referencePeer": "jagemann.com"
+    },
+    {
+      "label": "FAQ",
+      "route": "/faq",
+      "level": 1,
+      "source": "Excel FAQ Rows 2-29",
+      "referencePeer": "wiegel.com"
+    },
+    {
+      "label": "News",
+      "route": "/news",
+      "level": 1,
+      "source": "CMS news feed w/ empty state",
+      "referencePeer": "jagemann.com"
+    },
+    {
+      "label": "Contact",
+      "route": "/contact",
+      "level": 1,
+      "source": "Excel + QC P27 + info@linghongglobal.com",
+      "referencePeer": "wiegel.com"
+    }
+  ],
+  "productTaxonomy": [
+    {
+      "customerProduct": "Vulcanized Rubber Insulated Copper Busbar",
+      "category": "New Energy EV/ESS Busbars",
+      "route": "/products",
+      "source": "QC P16"
+    },
+    {
+      "customerProduct": "PVC Dip-Coated Copper Power Busbar",
+      "category": "New Energy EV/ESS Busbars",
+      "route": "/products",
+      "source": "QC P16"
+    },
+    {
+      "customerProduct": "Dual-Color BDU/PDU Busbars w/ Insert Nuts",
+      "category": "New Energy EV/ESS Busbars",
+      "route": "/products",
+      "source": "QC P17"
+    },
+    {
+      "customerProduct": "Insert-Molded BDU/PDU & CCS Busbars",
+      "category": "New Energy EV/ESS Busbars",
+      "route": "/products",
+      "source": "QC P18"
+    },
+    {
+      "customerProduct": "Precision Formed Bare Copper Busbars",
+      "category": "New Energy EV/ESS Busbars",
+      "route": "/products",
+      "source": "QC P19"
+    },
+    {
+      "customerProduct": "EV Electrode Collector Plates & Tabs",
+      "category": "EV Electrode Collector Stampings",
+      "route": "/products",
+      "source": "QC P15"
+    },
+    {
+      "customerProduct": "EV Battery Tray & Underbody Stampings",
+      "category": "Automotive Seat, Hinge & Body Stampings",
+      "route": "/products",
+      "source": "QC P20"
+    },
+    {
+      "customerProduct": "Automotive Seat Frame & CCB Brackets",
+      "category": "Automotive Seat, Hinge & Body Stampings",
+      "route": "/products",
+      "source": "QC P21 + Excel"
+    },
+    {
+      "customerProduct": "Four-Door & Two-Lid Hinges & Latches",
+      "category": "Automotive Seat, Hinge & Body Stampings",
+      "route": "/products",
+      "source": "QC P22"
+    },
+    {
+      "customerProduct": "Welded Door Hinge Mounting Brackets",
+      "category": "Automotive Seat, Hinge & Body Stampings",
+      "route": "/products",
+      "source": "QC P23"
+    },
+    {
+      "customerProduct": "Press-Fit Stud Brackets & Hardware",
+      "category": "Precision Hardware & Appliance Stampings",
+      "route": "/products",
+      "source": "QC P19 + Excel"
+    },
+    {
+      "customerProduct": "Appliance & Enclosure Shield Stampings",
+      "category": "Precision Hardware & Appliance Stampings",
+      "route": "/products",
+      "source": "QC P04/P19 + Excel"
+    }
+  ],
+  "designDirection": {
+    "surfacePolicy": "Pure #ffffff white card/page surfaces with subtle warm stone #f6f5f2/#f5f5f4 architectural dividers (ZERO blue-tinted backgrounds per VIS-WHITE-SURFACE-NO-BLUE-BG)",
+    "palette": {
+      "background": "#ffffff",
+      "surface": "#ffffff",
+      "warmNeutralDivider": "#f6f5f2",
+      "inkPrimary": "#0f172a",
+      "inkSecondary": "#475569",
+      "brandCobalt": "#0010ce",
+      "copperAccent": "#b45309",
+      "borderHairline": "#e5e5e5"
+    },
+    "typography": "Plus Jakarta Sans + Inter (sans UI/body) & JetBrains Mono (tabular engineering metrics)"
+  },
+  "routes": [
+    "/",
+    "/products",
+    "/products/[slug]",
+    "/capabilities",
+    "/cases",
+    "/certifications",
+    "/about",
+    "/faq",
+    "/news",
+    "/news/[slug]",
+    "/contact"
+  ],
+  "homepageSections": [
+    {
+      "sectionId": "hero-banner",
+      "type": "hero-carousel",
+      "informationGain": "Three differentiated commercial positioning slides with unique CTAs across EV busbars, 315T-600T robotic stamping, and IATF 16949 CMM metrology.",
+      "purpose": "Establish immediate direct-manufacturer credibility on pure light high-key banners with unobstructed left copy.",
+      "factSource": "QC.pdf P09/P16/P18/P24/P25",
+      "contentType": "3-slide interactive banner",
+      "desktopStrategy": "Full-width 1920x800 aspect hero carousel w/ left negative-space copy block",
+      "mobile390Strategy": "Clean vertical stacking w/ unobstructed image & high-contrast CTA",
+      "componentDecision": "Custom accessible carousel with Play/Pause/Prev/Next controls",
+      "referencePeers": [
+        "wiegel.com",
+        "connorms.com"
+      ]
+    },
+    {
+      "sectionId": "verified-kpi-counters",
+      "type": "metrics-strip",
+      "informationGain": "Quantitative verified plant capacity indicators: Est. 2016 (2009 origin), 5,300 m² facility, 18+ robotic press lines up to 600T, 2,000 pcs MOQ / 20-25d samples.",
+      "purpose": "Answer scale and minimum-order buyer thresholds above the fold.",
+      "factSource": "Business License + QC.pdf P03/P09/P11 + Excel FAQ #8/15",
+      "contentType": "4-column tabular count-up metrics",
+      "desktopStrategy": "4-column grid separated by subtle #e5e5e5 hairlines on #ffffff",
+      "mobile390Strategy": "2x2 clean grid maintaining readable tabular numerals",
+      "componentDecision": "Custom viewport CountUp component replacing Shadow DOM cream wrapper",
+      "referencePeers": [
+        "jagemann.com"
+      ]
+    },
+    {
+      "sectionId": "threejs-busbar-cell",
+      "type": "interactive-3d-configurator",
+      "informationGain": "Live 4-stage progressive stamping & insulated busbar Three.js cell with 2 procurement parameters updating press fit & prefilling the RFQ form.",
+      "purpose": "Translate customer manufacturing workflow & copper busbar customization into tangible interactive engineering value.",
+      "factSource": "QC.pdf P06/P14/P16-P20 + Owner 3D spec",
+      "contentType": "Procedural Three.js canvas + SVG reduced-motion fallback",
+      "desktopStrategy": "Compact single-viewport 2-column split (<=760px height) w/ CSS mask-image feathering on #ffffff",
+      "mobile390Strategy": "Stacked 320px 3D viewport + accessible select/button controls",
+      "componentDecision": "Custom procedural Three.js WebGL component w/ automatic WebGL/reduced-motion SVG fallback",
+      "referencePeers": [
+        "connorms.com"
+      ]
+    },
+    {
+      "sectionId": "product-portfolio-showcase",
+      "type": "product-showcase",
+      "informationGain": "Filterable catalog preview across 4 categories & 12 verified SKU series with clean studio photography and specification badges.",
+      "purpose": "Allow electrical & automotive sourcing engineers to filter by category and inspect exact manufacturing parameters.",
+      "factSource": "QC.pdf P15-P23 + Excel Categories",
+      "contentType": "Category filter bar + equal-height #ffffff cards grid",
+      "desktopStrategy": "Balanced 3/4-column grid matching filtered item count with zero empty holes",
+      "mobile390Strategy": "Single-column crisp card list w/ 4:3 product covers",
+      "componentDecision": "Custom React category filter grid + /products deep routes",
+      "referencePeers": [
+        "wiegel.com",
+        "jagemann.com"
+      ]
+    },
+    {
+      "sectionId": "manufacturing-qc-capabilities",
+      "type": "capabilities-proof",
+      "informationGain": "Shop-floor equipment transparency highlighting 10x 315T & 8x 250T robotic lines, APE-600 600T press, Sodick Wire EDM, and Hexagon CMM lab.",
+      "purpose": "Prove single-roof tooling-to-mass-production capability and dimensional inspection discipline.",
+      "factSource": "QC.pdf P09-P14 & P24",
+      "contentType": "Editorial machine showcase & real floor photography",
+      "desktopStrategy": "Clean 3-column hardware & metrology proof cards on #ffffff",
+      "mobile390Strategy": "Stacked shop-floor photo cards linking to /capabilities",
+      "componentDecision": "Custom editorial grid adapted cleanly from light principles",
+      "referencePeers": [
+        "jagemann.com",
+        "wiegel.com"
+      ]
+    },
+    {
+      "sectionId": "cases-and-partner-ecosystem",
+      "type": "cases-and-ecosystem",
+      "informationGain": "9 mass-production customer programs (2010 Sakura to 2024 Longjing/SVOLT 314Ah ESS) alongside served OEM & Tier-1 brand ecosystem.",
+      "purpose": "Establish real delivery track record across NEV, ESS, automotive seating/closures, and appliances.",
+      "factSource": "QC.pdf P04 & P08",
+      "contentType": "Program case cards + typographic English OEM partner strip",
+      "desktopStrategy": "Highlighted case cards + clean uniform monochrome Tier-1/OEM badges",
+      "mobile390Strategy": "Stacked case cards + 2-column partner directory grid",
+      "componentDecision": "Custom case matrix linking directly to /cases (avoiding mixed CJK raster cutouts)",
+      "referencePeers": [
+        "connorms.com"
+      ]
+    },
+    {
+      "sectionId": "certifications-dual-cards",
+      "type": "certifications-showcase",
+      "informationGain": "Individual full-resolution display of both CN & EN IATF 16949:2016 certificates (0546870 / CASC 2024A4634) with registrar metadata & zoom modal.",
+      "purpose": "Fulfill mandatory Tier-1 automotive quality verification & owner separate-certificate rule.",
+      "factSource": "QC.pdf P25-P26",
+      "contentType": "2-column portrait certificate cards w/ interactive lightbox",
+      "desktopStrategy": "Centered 2-column card layout matching 2 vertical certificates (0 empty tracks)",
+      "mobile390Strategy": "Full-width stacked certificate viewer w/ tap-to-zoom",
+      "componentDecision": "Custom pure-white 2-card Lightbox viewer replacing 4-col cream rail",
+      "referencePeers": [
+        "connorms.com"
+      ]
+    },
+    {
+      "sectionId": "faq-updates-and-rfq",
+      "type": "faq-and-inquiry",
+      "informationGain": "Top B2B procurement FAQs linking to full 26-item /faq hub + /news backend empty-state notice + split RFQ form with 4-digit CAPTCHA & 3D spec prefill.",
+      "purpose": "Convert engineering & sourcing evaluation directly into verified actionable inquiries.",
+      "factSource": "Excel FAQ Rows 2-29 + QC P27 + Owner formal contact",
+      "contentType": "Accordion FAQ + /news link + Split Contact & RFQ form w/ CAPTCHA",
+      "desktopStrategy": "Grouped FAQ preview + balanced 2-column Contact details & RFQ form",
+      "mobile390Strategy": "Vertical stack w/ 16px+ touch inputs and instant smooth-scroll prefill anchor #rfq-form",
+      "componentDecision": "Custom accessible accordion + HMAC CAPTCHA RFQ widget",
+      "referencePeers": [
+        "wiegel.com",
+        "connorms.com"
+      ]
+    }
+  ]
+}

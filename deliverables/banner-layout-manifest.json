@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "customer": "昆山菱鸿五金有限公司",
+  "generated_at": "2026-12-10T02:08:44.380Z",
+  "banner_folder_present": false,
+  "generation_method": "image-generator-anchored-on-real-customer-products-and-fleet",
+  "slides": [
+    {
+      "banner_id": "banner-1",
+      "title": "EV Copper Busbars & Insert-Molded BDU Assemblies",
+      "source_files": [
+        "p16_img09_IM282.jpg",
+        "p18_img06_IM297.jp2",
+        "p15_img06_IM270.jpg"
+      ],
+      "generated_file": "v0-assets/banner-1-busbars.webp",
+      "r2_url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/banner/banner-1-busbars.webp",
+      "dimensions": {
+        "width": 1920,
+        "height": 800
+      },
+      "aspect": "2.4:1",
+      "subject_side": "right",
+      "subject_bbox": {
+        "x": 0.45,
+        "y": 0.03,
+        "width": 0.52,
+        "height": 0.94
+      },
+      "safe_area_side": "left",
+      "safe_area_bbox": {
+        "x": 0.04,
+        "y": 0.14,
+        "width": 0.4,
+        "height": 0.72
+      },
+      "mobile_strategy": "Stack crisp hero image cleanly with unobstructed copy zone above lower focal cluster",
+      "overlay_policy": "NO dark vignette or gray scrim; pure high-key porcelain studio surface directly hosts #0f172a typography",
+      "clarity_verified": true
+    },
+    {
+      "banner_id": "banner-2",
+      "title": "Robotic 315T-600T Stamping Lines & Tooling",
+      "source_files": [
+        "p09_img01_IM228.jpg",
+        "p09_img02_IM229.jpg"
+      ],
+      "generated_file": "v0-assets/banner-2-stamping-lines.webp",
+      "r2_url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/banner/banner-2-stamping-lines.webp",
+      "dimensions": {
+        "width": 1920,
+        "height": 800
+      },
+      "aspect": "2.4:1",
+      "subject_side": "right",
+      "subject_bbox": {
+        "x": 0.43,
+        "y": 0.02,
+        "width": 0.55,
+        "height": 0.96
+      },
+      "safe_area_side": "left",
+      "safe_area_bbox": {
+        "x": 0.04,
+        "y": 0.14,
+        "width": 0.38,
+        "height": 0.72
+      },
+      "mobile_strategy": "Maintain clear light architecture spacing above press framing",
+      "overlay_policy": "Zero dark veil; natural high-key architectural white gallery floor/wall",
+      "clarity_verified": true
+    },
+    {
+      "banner_id": "banner-3",
+      "title": "IATF 16949 Automotive Metrology & Closure Hardware",
+      "source_files": [
+        "p24_img03_IM386.jpg",
+        "p22_img05_IM344.jp2",
+        "p21_img05_IM332.jpg"
+      ],
+      "generated_file": "v0-assets/banner-3-metrology-closure.webp",
+      "r2_url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/banner/banner-3-metrology-closure.webp",
+      "dimensions": {
+        "width": 1920,
+        "height": 800
+      },
+      "aspect": "2.4:1",
+      "subject_side": "right",
+      "subject_bbox": {
+        "x": 0.46,
+        "y": 0,
+        "width": 0.51,
+        "height": 0.99
+      },
+      "safe_area_side": "left",
+      "safe_area_bbox": {
+        "x": 0.04,
+        "y": 0.14,
+        "width": 0.4,
+        "height": 0.72
+      },
+      "mobile_strategy": "Frame CMM stylus and hardware neatly on granite without clipping copy",
+      "overlay_policy": "Pure light gallery negative space on left half; crisp machinery on right",
+      "clarity_verified": true
+    }
+  ]
+}

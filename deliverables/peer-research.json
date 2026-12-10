@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "projectId": "project-b1c53ccb-d5a1-498a-9c04-7a53f0d8d0b5",
+  "runId": "run-39b9663e-79eb-4830-b7b9-a97bc2659936",
+  "customer": "昆山菱鸿五金有限公司",
+  "customerIndustry": "Automotive Precision Metal Stamping, Progressive Die Tooling & EV/ESS Insulated Copper Busbars",
+  "products": [
+    "Vulcanized Rubber Insulated High-Voltage Copper Busbars",
+    "PVC Dip-Coated & Dual-Color BDU/PDU Busbars with Press-Fit Nuts",
+    "Insert-Molded BDU/PDU & CCS Busbar Assemblies",
+    "Automotive Seat Frame, Four-Door Two-Lid Hinges & EV Battery Tray Stampings"
+  ],
+  "targetBuyers": [
+    "EV Battery Pack / BDU-PDU Electrical & Thermal Packaging Engineers",
+    "Automotive Tier-1 Seating, Body-in-White & Closure Commodity Buyers",
+    "Stationary ESS & Industrial Stamping OEM Sourcing Managers"
+  ],
+  "generatedAt": "2026-12-10T02:09:02.343Z",
+  "internalCaseLibraryAdoption": {
+    "caseSlugs": [
+      "wayken-rapid-manufacturing",
+      "kennametal-tooling"
+    ],
+    "notes": "Adopted WayKen IATF 16949 tooling-to-mass-production buyer workflow and Kennametal technical application categorization without copying competitor copy or visuals."
+  },
+  "designReferencesReviewed": [
+    {
+      "name": "antigravity.google",
+      "url": "https://antigravity.google/",
+      "httpStatus": 200,
+      "adopted": [
+        "Pure white high-key editorial canvas",
+        "Crisp typographic hierarchy & breathing whitespace",
+        "Clean sticky pill navigation"
+      ],
+      "rejected": [
+        "Abstract floating dot background unlinked to manufacturing parts"
+      ],
+      "evidence": {
+        "path": "deliverables/blueprint-evidence/ref-antigravity.json",
+        "sha256": "64273b5c511dc9e220d90a1f261f5e80acbed71667680c0c1ce69bef9cf157e4"
+      }
+    },
+    {
+      "name": "hybpack.com",
+      "url": "https://www.hybpack.com/",
+      "httpStatus": 200,
+      "adopted": [
+        "3/4 isometric procedural Three.js mechanism with 4-step progress strip",
+        "Procurement controls updating 3D geometry and prefilling RFQ form via CTA"
+      ],
+      "rejected": [
+        "Dark navy background (restyled to light porcelain #FFFFFF stage w/ radial edge feathering)"
+      ],
+      "evidence": {
+        "path": "deliverables/blueprint-evidence/ref-hybpack.json",
+        "sha256": "62a6b00d2eebe19c13e3728963e417c12e1f6f0197f10dc07175aec297544102"
+      }
+    },
+    {
+      "name": "openai.com/index/gpt-6-astra/",
+      "url": "https://openai.com/index/gpt-6-astra/",
+      "httpStatus": 403,
+      "adopted": [],
+      "rejected": [
+        "Cloudflare human challenge HTTP 403; never bypassed per rules"
+      ],
+      "evidence": {
+        "path": "deliverables/blueprint-evidence/ref-openai.json",
+        "sha256": "0b429f6164e7b90fccfe1096fd84e2eb5425ccf2a7fa1a4d6c71e5241bc62164"
+      }
+    }
+  ],
+  "peers": [
+    {
+      "name": "Wiegel Tool Works",
+      "url": "https://www.wiegel.com/",
+      "normalizedDomain": "wiegel.com",
+      "source": "web",
+      "overseasEvidence": {
+        "country": "United States (Illinois)",
+        "whyCompetitor": "North American high-speed progressive metal stamping & EV busbar manufacturer serving Tier-1 automotive & electrification buyers.",
+        "sourceUrl": "https://www.wiegel.com/"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://www.wiegel.com/",
+          "checkedAt": "2026-12-10T02:09:02.343Z",
+          "observation": "Shop-floor stamping press hero feeding directly into capabilities & industry proof.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-wiegel-home.json",
+            "sha256": "ad6b8d45dc115c97367101e5aeb0996aa29966bcc9a1b51cf3d2ce18b4509f53"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://www.wiegel.com/",
+          "checkedAt": "2026-12-10T01:45:13.053Z",
+          "observation": "Single-row nav pairing utility contact/quote CTA with Stamped Parts & Capabilities links.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-wiegel-nav.json",
+            "sha256": "cd812f74fc416602c5d5b13a279a9db10e82909800f40809ea600f4b51236953"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://www.wiegel.com/stamped-parts/",
+          "checkedAt": "2026-12-10T01:45:20.311Z",
+          "observation": "Clear separation of stamped busbars, brackets, shields & terminals.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-wiegel-products.json",
+            "sha256": "665b9ad6a4da9ca092e1728a23d111530f5804fab3fdc165b151f70fc4192170"
+          }
+        }
+      ],
+      "homeSections": [
+        "Press-line hero",
+        "High-volume metal stamping intro",
+        "Stamped part categories",
+        "Industries served"
+      ],
+      "navigation": [
+        "Services",
+        "Stamped Parts",
+        "Industries Served",
+        "About Wiegel",
+        "Request a Quote"
+      ],
+      "productTaxonomy": [
+        "Busbars",
+        "Brackets",
+        "Shields",
+        "Terminals"
+      ],
+      "adopt": [
+        "Direct shop-floor hero confidence",
+        "Busbar & stamped bracket taxonomy separation"
+      ],
+      "reject": [
+        "Dense utility bar above sticky header and crimson-heavy dark banners"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.wiegel.com/",
+          "observation": "Verified HTTP 200 home, nav, and /stamped-parts/ layout screenshots."
+        }
+      ]
+    },
+    {
+      "name": "Connor Manufacturing (Amphenol Connor)",
+      "url": "https://www.connorms.com/",
+      "normalizedDomain": "connorms.com",
+      "source": "web",
+      "overseasEvidence": {
+        "country": "United States (Illinois / Global)",
+        "whyCompetitor": "Global supplier of custom EV copper busbars, stamped interconnects, and plastic insert-molded assemblies under IATF 16949.",
+        "sourceUrl": "https://www.connorms.com/"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://www.connorms.com/",
+          "checkedAt": "2026-12-10T02:09:02.343Z",
+          "observation": "Electrification value headline paired with vertical integration and IATF 16949 footer proof.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-connorms-home.json",
+            "sha256": "a83ddad1c0df3ae3cbb9722f094879726ea8c3a437e653b32efdc02b30c1a7e8"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://www.connorms.com/",
+          "checkedAt": "2026-12-10T01:46:14.414Z",
+          "observation": "Products & Capabilities top-level menus separating EV Busbars from Precision Metal Stamping.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-connorms-nav.json",
+            "sha256": "bf31c6175c9327358c4ff7665a6adfc23878fdd3c10e4d56c2b9691cc65d82a5"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://www.connorms.com/busbars-for-electric-vehicles/",
+          "checkedAt": "2026-12-10T01:46:19.926Z",
+          "observation": "Structured dielectric/thermal engineering bullets & custom busbar family grouping.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-connorms-products.json",
+            "sha256": "c25562af67206d1a60508fee40ff4b1d14ea8da8fc08616b91b07705e0b45f46"
+          }
+        }
+      ],
+      "homeSections": [
+        "Electrification hero",
+        "Integrated capabilities intro",
+        "Quality & global delivery proof"
+      ],
+      "navigation": [
+        "Home",
+        "About",
+        "Products",
+        "Capabilities",
+        "Quality",
+        "Contact Us"
+      ],
+      "productTaxonomy": [
+        "Busbars for Electric Vehicles",
+        "Precision Metal Stamping",
+        "Plastic Molding"
+      ],
+      "adopt": [
+        "Combining stamping + insert molding + EV busbars as vertical capabilities",
+        "Explicit IATF 16949 quality alignment"
+      ],
+      "reject": [
+        "Heavy full-width text walls and intrusive dark cookie modal"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.connorms.com/",
+          "observation": "Verified HTTP 200 home, dropdown nav, and /busbars-for-electric-vehicles/."
+        }
+      ]
+    },
+    {
+      "name": "Jagemann Stamping Co.",
+      "url": "https://jagemann.com/",
+      "normalizedDomain": "jagemann.com",
+      "source": "web",
+      "overseasEvidence": {
+        "country": "United States (Wisconsin)",
+        "whyCompetitor": "ISO/IATF deep-draw & progressive stamping manufacturer emphasizing single-roof press capacity and in-house tooling.",
+        "sourceUrl": "https://jagemann.com/"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://jagemann.com/",
+          "checkedAt": "2026-12-10T02:09:02.343Z",
+          "observation": "Front-loads press tonnage fleet and in-house tooling build/maintenance.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-jagemann-home.json",
+            "sha256": "9ffa0ed849990de6b0fe3d32d7455390f16c9dc2d06b08d672251455c94f2ec9"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://jagemann.com/",
+          "checkedAt": "2026-12-10T01:47:54.791Z",
+          "observation": "Dropdown detailing Progressive Stamping, Value Added Welding & Precision Tooling.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-jagemann-nav.json",
+            "sha256": "813a0c1af740eca6727c1e5e5b79bd34c03b21aa43eb503dcee6c7c0d8017011"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://jagemann.com/about/product-portfolio/",
+          "checkedAt": "2026-12-10T01:48:00.430Z",
+          "observation": "Clean portfolio photos of real circular flanged rings & deep-drawn automotive brackets.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/peer-jagemann-products.json",
+            "sha256": "3f49562d07e8c8312d19aca152bce0dc9762956aa290609e0f3a556e181c063e"
+          }
+        }
+      ],
+      "homeSections": [
+        "Press-shop hero",
+        "Press range & tooling narrative",
+        "Portfolio showcase"
+      ],
+      "navigation": [
+        "About",
+        "Capabilities",
+        "Industries Served",
+        "News & Blog",
+        "Contact"
+      ],
+      "productTaxonomy": [
+        "Progressive Stamping",
+        "Deep Draw Stamping",
+        "Precision Tooling"
+      ],
+      "adopt": [
+        "Single-roof tooling-to-press tonnage storytelling",
+        "Real multi-angle metal stamping studio photography"
+      ],
+      "reject": [
+        "Recruitment-centered hero headline distracting from B2B buyer specs"
+      ],
+      "evidence": [
+        {
+          "url": "https://jagemann.com/",
+          "observation": "Verified HTTP 200 home, dropdown nav, and product portfolio page."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "projectId": "project-b1c53ccb-d5a1-498a-9c04-7a53f0d8d0b5",
+  "runId": "run-39b9663e-79eb-4830-b7b9-a97bc2659936",
+  "customer": "昆山菱鸿五金有限公司",
+  "path": "deliverables/v0-prompt.txt",
+  "sha256": "b0d0aef2caaa9fded066be3c1b49309106e0e68a80b2ca5769a494d53a4a741f",
+  "attachmentCount": 11,
+  "attachments": [
+    "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/brand/logo.png",
+    "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/brand/icon.png",
+    "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/banner/banner-1-busbars.webp",
+    "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/banner/banner-2-stamping-lines.webp",
+    "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/banner/banner-3-metrology-closure.webp",
+    "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/representative/prod-vulcanized.png",
+    "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/representative/prod-ccs-p18.png",
+    "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/representative/prod-seat.png",
+    "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/representative/prod-tray.png",
+    "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/representative/cert-iatf-en.png",
+    "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/representative/cert-iatf-cn.png"
+  ],
+  "createdAt": "2026-12-10T02:08:44.384Z"
+}

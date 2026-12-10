@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "queries": [
+    {
+      "query": "hover scroll reveal ticker faq mega",
+      "at": "2026-12-10T01:47:12.976Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": []
+    },
+    {
+      "query": "counter scroll certificate faq",
+      "at": "2026-12-10T02:00:07.103Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": []
+    },
+    {
+      "query": "counter",
+      "at": "2026-12-10T02:00:20.358Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-counter-motion"
+      ]
+    },
+    {
+      "query": "certificate",
+      "at": "2026-12-10T02:00:20.575Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-certificate-motion"
+      ]
+    },
+    {
+      "query": "faq",
+      "at": "2026-12-10T02:00:20.798Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": []
+    },
+    {
+      "query": "scroll",
+      "at": "2026-12-10T02:00:34.243Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-scroll-motion",
+        "original-parallax-motion",
+        "original-header-motion"
+      ]
+    }
+  ],
+  "decision": "none",
+  "items": [],
+  "reason": "Inspected original-counter-motion and original-certificate-motion via anli_library MCP; Shadow DOM fixed #f2f1e9/#ebe7df cream background, 4-card fixed certificate rail (customer has 2 portraits requiring 2-column centered layout per better-layout), and embedded CN fallback strings conflict with pure white VIS-WHITE-SURFACE-NO-BLUE-BG and EN-STOREFRONT-ZERO-CJK. Adopting native React + Three.js + motion/react + custom accessible Counter/Lightbox components on pure #ffffff surface."
+}

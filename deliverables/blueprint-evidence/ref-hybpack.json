@@ -1,0 +1,78 @@
+{
+  "key": "ref-hybpack",
+  "label": "HYBPack business-tied 3D configurator w/ progress & parameter quote prefill",
+  "requestedUrl": "https://www.hybpack.com/",
+  "finalUrl": "https://www.hybpack.com/",
+  "status": 200,
+  "title": "Fully Automatic Strapping Machine Manufacturer in China | HYB",
+  "checkedAt": "2026-12-10T02:09:02.343Z",
+  "browser": "headless_chromium_1255_with_proxy",
+  "screenshot": {
+    "path": "deliverables/blueprint-evidence/ref-hybpack.png",
+    "sha256": "6e2e9f4620dfa4b9705d1651cdb8bc0e664eb0c7dd4fe59efb5e9bc35dc42235"
+  },
+  "navCount": 10,
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "Fully automatic strapping machines from our own factory"
+    },
+    {
+      "tag": "H2",
+      "text": "Three ways to automate strapping"
+    },
+    {
+      "tag": "H3",
+      "text": "Fully Automatic Strapping Machine"
+    },
+    {
+      "tag": "H3",
+      "text": "Power Roller Strapping Machine"
+    },
+    {
+      "tag": "H3",
+      "text": "Automatic Strapping Line System"
+    },
+    {
+      "tag": "H2",
+      "text": "Specifications taken from our own documents"
+    },
+    {
+      "tag": "H3",
+      "text": "Fully Automatic Strapping Machine"
+    },
+    {
+      "tag": "H3",
+      "text": "Power Roller Strapping Machine"
+    },
+    {
+      "tag": "H2",
+      "text": "See the machines running"
+    },
+    {
+      "tag": "H2",
+      "text": "Two brands, one factory"
+    },
+    {
+      "tag": "H2",
+      "text": "Built for end-of-line packing"
+    },
+    {
+      "tag": "H2",
+      "text": "Designed in Xiamen. Built in Zhangzhou."
+    },
+    {
+      "tag": "H2",
+      "text": "How we trade"
+    },
+    {
+      "tag": "H2",
+      "text": "Before you ask"
+    },
+    {
+      "tag": "H2",
+      "text": "Send your carton size and daily output"
+    }
+  ],
+  "hasCanvas": 1
+}

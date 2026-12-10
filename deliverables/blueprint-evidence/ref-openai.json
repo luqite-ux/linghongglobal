@@ -1,0 +1,17 @@
+{
+  "key": "ref-openai",
+  "label": "OpenAI editorial reference (Cloudflare 403 blocked, NOT bypassed)",
+  "requestedUrl": "https://openai.com/index/gpt-6-astra/",
+  "finalUrl": "https://openai.com/index/gpt-6-astra/",
+  "status": 403,
+  "title": "Just a moment...",
+  "checkedAt": "2026-12-10T02:09:02.343Z",
+  "browser": "headless_chromium_1255_with_proxy",
+  "screenshot": {
+    "path": "deliverables/blueprint-evidence/ref-openai.png",
+    "sha256": "9845f6cd592d629da810be30d99721d2e145e2e0da34e24249666b3003c06ae3"
+  },
+  "navCount": 0,
+  "headings": [],
+  "hasCanvas": 0
+}

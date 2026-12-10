@@ -1,0 +1,30 @@
+{
+  "key": "peer-connorms-home",
+  "label": "Connor Home",
+  "requestedUrl": "https://www.connorms.com/",
+  "finalUrl": "https://www.connorms.com/",
+  "status": 200,
+  "title": "Connor Manufacturing: Precision Metal Fabrication Solutions",
+  "checkedAt": "2026-12-10T02:09:02.343Z",
+  "browser": "headless_chromium_1255_with_proxy",
+  "screenshot": {
+    "path": "deliverables/blueprint-evidence/peer-connorms-home.png",
+    "sha256": "58796086592ece1a6370702c9be0aa1525ee663f248d484c4f7059fa943aacd3"
+  },
+  "navCount": 35,
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "CUSTOM-ENGINEERED METAL, PLASTIC, BUSBAR SOLUTIONS. INTEGRATED CAPABILITIES. GLOBAL DELIVERY"
+    },
+    {
+      "tag": "H2",
+      "text": "INNOVATING CONNECTIONS. ENABLING ELECTRIFICATION"
+    },
+    {
+      "tag": "H2",
+      "text": "WHY CONNOR?"
+    }
+  ],
+  "hasCanvas": 0
+}

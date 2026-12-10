@@ -1,0 +1,106 @@
+{
+  "key": "peer-wiegel-home",
+  "label": "Wiegel Home",
+  "requestedUrl": "https://www.wiegel.com/",
+  "finalUrl": "https://www.wiegel.com/",
+  "status": 200,
+  "title": "Metal Stamping Manufacturer: Precision, High Volume | Wiegel",
+  "checkedAt": "2026-12-10T02:09:02.343Z",
+  "browser": "headless_chromium_1255_with_proxy",
+  "screenshot": {
+    "path": "deliverables/blueprint-evidence/peer-wiegel-home.png",
+    "sha256": "596e0d3d4edb6e3deb9aee265eb40a773a788e7cf3650481162c424627b8c184"
+  },
+  "navCount": 35,
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "HIGH VOLUME METAL STAMPING MANUFACTURER FOR OEMS AND TIER SUPPLIERS"
+    },
+    {
+      "tag": "H2",
+      "text": "METAL STAMPED PARTS WE MANUFACTURE"
+    },
+    {
+      "tag": "H2",
+      "text": "CATCH UP WITH US ON LINKEDIN!"
+    },
+    {
+      "tag": "H2",
+      "text": "METAL STAMPING APPLICATIONS BY INDUSTRY"
+    },
+    {
+      "tag": "H3",
+      "text": "AUTOMOTIVE"
+    },
+    {
+      "tag": "H3",
+      "text": "LIGHTING"
+    },
+    {
+      "tag": "H3",
+      "text": "ELECTRICAL"
+    },
+    {
+      "tag": "H3",
+      "text": "E-MOBILITY"
+    },
+    {
+      "tag": "H3",
+      "text": "INSERT & INJECTION MOLDING"
+    },
+    {
+      "tag": "H2",
+      "text": "METAL STAMPING SERVICES"
+    },
+    {
+      "tag": "H3",
+      "text": "PROGRESSIVE DIE HEAVY STAMPING"
+    },
+    {
+      "tag": "H3",
+      "text": "PROGRESSIVE DIE HIGH SPEED STAMPING"
+    },
+    {
+      "tag": "H3",
+      "text": "ASSEMBLY SERVICES"
+    },
+    {
+      "tag": "H3",
+      "text": "WATERJET SERVICES"
+    },
+    {
+      "tag": "H3",
+      "text": "PRE-PRODUCTION SERVICES"
+    },
+    {
+      "tag": "H2",
+      "text": "METAL STAMPING MATERIALS"
+    },
+    {
+      "tag": "H2",
+      "text": "QUALITY CERTIFICATIONS AND MEMBERSHIPS"
+    },
+    {
+      "tag": "H3",
+      "text": "PROUD MEMBERS OF:"
+    },
+    {
+      "tag": "H3",
+      "text": "IATF 16949:2016"
+    },
+    {
+      "tag": "H3",
+      "text": "ISO 14001:2015"
+    },
+    {
+      "tag": "H3",
+      "text": "SIGN UP FOR OUR NEWSLETTER"
+    },
+    {
+      "tag": "H3",
+      "text": "HAVE A QUESTION?"
+    }
+  ],
+  "hasCanvas": 0
+}

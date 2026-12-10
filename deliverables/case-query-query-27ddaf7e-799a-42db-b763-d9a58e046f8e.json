@@ -1,0 +1,48 @@
+{
+  "context": {
+    "projectId": "project-b1c53ccb-d5a1-498a-9c04-7a53f0d8d0b5",
+    "runId": "run-39b9663e-79eb-4830-b7b9-a97bc2659936",
+    "purpose": "build"
+  },
+  "localRequestId": "query-27ddaf7e-799a-42db-b763-d9a58e046f8e",
+  "request": {
+    "match": "fuzzy",
+    "sort": "relevance",
+    "limit": "10",
+    "query": "metal stamping busbar automotive hardware"
+  },
+  "at": "2026-12-10T01:47:12.834Z",
+  "status": 200,
+  "response": {
+    "total": 0,
+    "limit": 10,
+    "items": [],
+    "meta": {
+      "searchVersion": "fuzzy-v2",
+      "normalizedIndustry": null,
+      "normalizedRegion": null,
+      "normalizedSort": "relevance",
+      "concepts": [
+        "automotive",
+        "metal",
+        "stamping",
+        "busbar",
+        "hardware"
+      ],
+      "rawTerms": [
+        "metal",
+        "stamping",
+        "busbar",
+        "hardware"
+      ],
+      "ignoredGenericTerms": true,
+      "matchDetails": [],
+      "experimental": true,
+      "requestId": "query-27ddaf7e-799a-42db-b763-d9a58e046f8e",
+      "traceStatus": "recorded",
+      "responseHash": "9ead0d048142744f06c5cd2a08bffeaede3cd4129a7885984c4863a79aeeaa8f",
+      "contextStatus": "linked",
+      "transport": "mcp"
+    }
+  }
+}

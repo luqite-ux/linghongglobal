@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "projectId": "project-b1c53ccb-d5a1-498a-9c04-7a53f0d8d0b5",
+  "runId": "run-39b9663e-79eb-4830-b7b9-a97bc2659936",
+  "customer": "昆山菱鸿五金有限公司",
+  "sections": [
+    {
+      "sectionId": "hero-banner",
+      "query": "hero carousel",
+      "candidates": [
+        {
+          "id": "original-hero-motion",
+          "productionReady": false,
+          "confidence": 0.6
+        }
+      ],
+      "decision": "rejected",
+      "reason": "Customer banner layout requires light porcelain negative-space DOM copy and Play/Pause 3-slide carousel over custom 1920x800 imagery.",
+      "receipt": "deliverables/case-query-query-27ddaf7e-799a-42db-b763-d9a58e046f8e.json"
+    },
+    {
+      "sectionId": "verified-kpi-counters",
+      "query": "counter",
+      "candidates": [
+        {
+          "id": "original-counter-motion",
+          "productionReady": false,
+          "confidence": 0.7
+        }
+      ],
+      "decision": "rejected",
+      "reason": "Inspected original-counter-motion Shadow DOM package via MCP; cream #f2f1e9 background and Chinese default footnote violate VIS-WHITE-SURFACE-NO-BLUE-BG and EN-STOREFRONT-ZERO-CJK.",
+      "receipt": "deliverables/case-query-query-27ddaf7e-799a-42db-b763-d9a58e046f8e.json"
+    },
+    {
+      "sectionId": "threejs-busbar-cell",
+      "query": "threejs interactive configurator",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "deliverables/case-query-query-27ddaf7e-799a-42db-b763-d9a58e046f8e.json"
+    },
+    {
+      "sectionId": "product-portfolio-showcase",
+      "query": "card-nav product filter",
+      "candidates": [
+        {
+          "id": "react-bits:card-nav",
+          "productionReady": false,
+          "confidence": 0.65
+        }
+      ],
+      "decision": "rejected",
+      "reason": "Inspected react-bits:card-nav recipe via MCP; custom pure #ffffff Tailwind filterable grid provides cleaner 4-category & 12-SKU product browsing.",
+      "receipt": "deliverables/case-query-query-27ddaf7e-799a-42db-b763-d9a58e046f8e.json"
+    },
+    {
+      "sectionId": "manufacturing-qc-capabilities",
+      "query": "magic-bento capabilities grid",
+      "candidates": [
+        {
+          "id": "react-bits:magic-bento",
+          "productionReady": false,
+          "confidence": 0.65
+        }
+      ],
+      "decision": "rejected",
+      "reason": "Inspected react-bits:magic-bento recipe via MCP; dark spotlight styling adapted manually into crisp pure #ffffff shop-floor & metrology showcase.",
+      "receipt": "deliverables/case-query-query-27ddaf7e-799a-42db-b763-d9a58e046f8e.json"
+    },
+    {
+      "sectionId": "cases-and-partner-ecosystem",
+      "query": "partner ticker cases",
+      "candidates": [
+        {
+          "id": "original-ticker-motion",
+          "productionReady": false,
+          "confidence": 0.6
+        }
+      ],
+      "decision": "rejected",
+      "reason": "Replaced fixed ticker marquee with crisp 9-case program proof cards and clean uniform English Tier-1/OEM badges on pure white background.",
+      "receipt": "deliverables/case-query-query-27ddaf7e-799a-42db-b763-d9a58e046f8e.json"
+    },
+    {
+      "sectionId": "certifications-dual-cards",
+      "query": "certificate",
+      "candidates": [
+        {
+          "id": "original-certificate-motion",
+          "productionReady": false,
+          "confidence": 0.7
+        }
+      ],
+      "decision": "rejected",
+      "reason": "Inspected original-certificate-motion Shadow DOM package via MCP; 4-card cream parchment rail leaves empty tracks for 2 vertical certs; replaced by 2-column #ffffff lightbox viewer.",
+      "receipt": "deliverables/case-query-query-27ddaf7e-799a-42db-b763-d9a58e046f8e.json"
+    },
+    {
+      "sectionId": "faq-updates-and-rfq",
+      "query": "faq accordion",
+      "candidates": [
+        {
+          "id": "original-grouped-faq",
+          "productionReady": false,
+          "confidence": 0.7
+        }
+      ],
+      "decision": "rejected",
+      "reason": "Adopted accessible grouped FAQ structure natively in React paired directly with server-validated 4-digit CAPTCHA RFQ form on #ffffff.",
+      "receipt": "deliverables/case-query-query-27ddaf7e-799a-42db-b763-d9a58e046f8e.json"
+    }
+  ],
+  "externalLibrariesPlanned": [
+    "three",
+    "@types/three",
+    "motion",
+    "lucide-react",
+    "@supabase/supabase-js",
+    "@aws-sdk/client-s3"
+  ]
+}

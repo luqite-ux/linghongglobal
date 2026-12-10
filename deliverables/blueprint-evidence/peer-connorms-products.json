@@ -1,0 +1,17 @@
+{
+  "key": "peer-connorms-products",
+  "label": "Connor EV Busbars",
+  "requestedUrl": "https://www.connorms.com/busbars-for-electric-vehicles/",
+  "finalUrl": "https://www.connorms.com/busbars-for-electric-vehicles/",
+  "status": 200,
+  "title": "Busbars for Electric Vehicles - Connor Manufacturing",
+  "checkedAt": "2026-12-10T01:46:19.926Z",
+  "browser": "headless_chromium_1255_with_proxy",
+  "screenshot": {
+    "path": "deliverables/blueprint-evidence/peer-connorms-products.png",
+    "sha256": "6d8ea9dbc82728520344940061a34583999dd585d862239d2dc16158d4f88281"
+  },
+  "navCount": 0,
+  "headings": [],
+  "hasCanvas": 0
+}

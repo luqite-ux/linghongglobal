@@ -1,0 +1,58 @@
+Build a complete, high-craft B2B English corporate inquiry website in Next.js (App Router, Tailwind CSS, TypeScript) for **Kunshan Linghong Hardware Co., Ltd.** (brand domain: **linghongglobal.com**, contact email: **info@linghongglobal.com**), a direct manufacturer in Kunshan, Jiangsu, China specializing in precision metal stamping, in-house progressive die tooling, automotive seat/hinge/battery-tray stampings, and insulated EV/ESS copper busbar assemblies.
+
+## CRITICAL DESIGN & INTERACTIVE REQUIREMENTS (MUST IMPLEMENT FAITHFULLY)
+
+1. **High-Key Pure White & Warm Neutral Editorial System (NO dark sections, NO blue-tinted backgrounds)**:
+   - Global surface policy: Pure crisp white `#FFFFFF` background across `body`, sections, and cards, punctuated only by ultra-subtle neutral warm stone `#F6F5F2` / `#F5F5F4` dividers and crisp `1px` `#E5E5E5` borders (strictly ZERO blue-tinted gray surfaces such as `#F8FAFC`, `#F1F5F9`, or `#EFF6FF`).
+   - Palette: Primary Brand Cobalt `#0010CE` (derived directly from customer LH monogram logo), Graphite Ink `#0F172A`, Muted Slate Body `#475569`, Conductive Copper Highlight `#B45309`.
+   - Typography: Clean modern geometric display headings (`Plus Jakarta Sans` + `Inter`, capped cleanly at 3 readable body font sizes) + `JetBrains Mono` with `font-variant-numeric: tabular-nums` for engineering specs and counters. Generous whitespace cadence inspired by calm modern tech editorial pages without generic box-inside-box card stacks.
+
+2. **Brand Identity, Header Navigation & Favicon**:
+   - Header: Single-row compact sticky navigation bar (<= 76px height), clicking logo links to `/`:
+     - Logo image (MUST use object-contain at real aspect ratio): https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/brand/logo.png
+     - Top nav links: `Home`, `Products` (expandable dropdown showing our 4 categories), `Capabilities`, `Cases`, `Certifications`, `About`, `FAQ`, `Contact` + high-contrast Cobalt CTA button `Get Quote`.
+   - Configure src/app/layout.tsx icon metadata pointing to square favicon: https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/brand/icon.png.
+
+3. **Three-Slide Commercial Hero Carousel (Unobstructed Subject & High-Contrast Copy)**:
+   - Use our 3 verified wide 1920x800 light-studio customer banners (`object-cover w-full h-full`):
+     - Slide 1 (EV Copper Busbars & BDU Assemblies): https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/banner/banner-1-busbars.webp -> Headline: "Custom EV Copper Busbars & Insert-Molded BDU Assemblies" -> CTA: "Explore EV Busbars" (/products?category=new-energy-busbars)
+     - Slide 2 (Robotic Stamping Lines & Tooling): https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/banner/banner-2-stamping-lines.webp -> Headline: "Robotic 315T–600T Stamping Lines & In-House Progressive Dies" -> CTA: "Inspect Manufacturing Fleet" (/capabilities)
+     - Slide 3 (IATF 16949 Metrology & Auto Hardware): https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/banner/banner-3-metrology-closure.webp -> Headline: "IATF 16949 Automotive Stamping Quality & Metrology Verification" -> CTA: "View Certificates & Cases" (/certifications)
+   - CRITICAL LAYOUT: All 3 banner subjects sit cleanly on the RIGHT side while the LEFT side (X: 4%..44%) is bright open studio negative space. Place a compact `w-fit max-w-xl text-left` editorial copy block on the LEFT with high-contrast dark `#0F172A` text directly on light canvas — strictly NO full-frame dark overlay/gray veil dimming the right-hand machinery or busbars! Include accessible Play/Pause, Previous, Next, and slide dot indicators.
+
+4. **Business-Bound Procedural Three.js 3D Stamping & Insulated Busbar Cell (Hero Engineering Highlight)**:
+   - Inspired directly by interactive industrial product demonstrators (like hybpack.com), build a **pure procedural Three.js (`three`) interactive 3/4 isometric manufacturing & product demonstrator** integrated directly on `#FFFFFF` with directional studio lighting, soft shadow plane, subtle CSS `mask-image` edge feathering (`mask-image: radial-gradient(ellipse 88% 84% at 50% 50%, #000 62%, transparent 100%)`, zero hard rectangular canvas borders), and compact single-viewport height (`<= 760px` container, never exceeding `820px` height at 1440x900).
+   - **4-Stage Animated Process Loop & Interactive Controls**:
+     - Cycle smoothly across 4 real shop-floor operations synced to an interactive 4-step progress strip below the 3D viewport: 01 Progressive Die Stamping & Piercing, 02 Multi-Plane CNC Busbar Forming, 03 Vulcanized / PA66+GF Insert Insulation, 04 Hexagon CMM & Dimensional Verification.
+     - Include Play/Pause & Step click buttons plus a crisp **static SVG engineering schematic fallback** rendered seamlessly when WebGL is unavailable or `prefers-reduced-motion: reduce` is enabled.
+   - **Two Live Procurement Configurator Controls Linked to Inquiry Form**:
+     - Control A (`Process / Insulation Type`): `Vulcanized Rubber Busbar`, `PVC Dip-Coated Busbar`, `Insert-Molded BDU/CCS`, `Automotive Structural Stamping`.
+     - Control B (`Material & Gauge Class`): `1.5 mm T2 Copper / SPCC`, `3.0 mm T2 Copper Bar`, `5.0 mm High-Current Busbar`, `6.0 mm EV Tray Plate`.
+     - Changing either control immediately updates the procedural 3D model geometry/insulation jacket color/thickness/clinch-nut inserts AND updates the live engineering fit readout (matching tonnage `250T–600T`, MOQ `2,000 pcs`, sample cycle `20–25 days`).
+     - Button `"Request Quote with This Spec"` smoothly scrolls to `#rfq-form` and **automatically pre-fills** the chosen Process Type + Material Gauge into the inquiry specification field!
+
+5. **Homepage Sections (>= 8 Structured Sections on Clean Pure #FFFFFF)**:
+   1) Sticky Header Navigation (`LH` logo + category menu + Get Quote)
+   2) 3-Slide Commercial Hero Carousel
+   3) Verified Manufacturing KPI Strip (CountUp: `2009` Stamping Heritage / Est. `2016`, `5,300 m²` Kunshan Facility, `18+` Automated Robotic Lines up to `600T`, `2,000 pcs` MOQ / `20–25 d` Sample Lead Time)
+   4) Procedural Three.js Interactive Stamping & Busbar Configurator
+   5) Four Product Families + Filterable Showcase of our **12 Real Product Series** (Pure `#FFFFFF` cards with crisp `object-contain` padding, category filter tabs, deep linking to `/products` and `/products/[slug]` — NO prices, NO cart):
+      - New Energy EV/ESS Busbars (Vulcanized Insulated Copper Busbar, PVC Dip-Coated Copper Busbar, Dual-Color BDU/PDU Busbars w/ Press-Fit Nuts, Insert-Molded BDU/PDU & CCS Busbar Assemblies, Precision Bare Copper Busbars)
+      - EV Electrode Collector Stampings (EV Electrode Collector Plates & Formed Copper Tabs)
+      - Automotive Seat, Hinge & Body Stampings (EV Battery Tray & Underbody Stampings, Automotive Seat Frame & CCB Brackets, Four-Door & Two-Lid Hinges/Latches, Stamped & Welded Door Hinge Mounting Brackets)
+      - Precision Hardware & Appliance Stampings (Press-Fit Stud Hardware Brackets, Home Appliance & Enclosure Metal Stampings)
+   6) Manufacturing Fleet, In-House Tooling & QC Metrology Lab linking to `/capabilities` (10x 315T & 8x 250T robotic lines, APE-600 600T, Nillte SV-1370 CNC, Sodick AG400Ls Wire EDM, Hexagon Explorer CMM, Weihong WHB-4030CNC VMM, Giant Force Salt-Spray, DANA Tensile)
+   7) Verified Customer Case Studies & Tier-1/OEM Ecosystem linking to `/cases` (9 milestone deliveries 2010–2024: Longjing/SVOLT 314Ah ESS, BatteroTech, Luxshare ICT Avatr E11 BDU, Gotion, ZTNER, PHA, Heda, Liangu, Kisheng, Sakura + clean English Tier-1/OEM badges grid, zero messy CJK image cutouts)
+   8) **Separate High-Clarity Certificates Showcase (`/` & `/certifications`)**: Display BOTH CN & EN IATF 16949:2016 certificates individually side-by-side in 210:297 portrait ratio with click-to-zoom lightbox (`object-contain`), plus ISO 9001:2015 & VDA 6.3 plans:
+      - English IATF 16949:2016 (0546870 / CASC 2024A4634): https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/representative/cert-iatf-en.png
+      - Chinese Original IATF 16949:2016 (0546870 / CASC 2024A4634): https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/representative/cert-iatf-cn.png
+   9) Procurement FAQ Accordion Preview (linking to full 26-FAQ `/faq`) + News CMS Card (`/news` clean empty state notice) + Split Contact & RFQ Section (`#rfq-form`):
+      - Kunshan Linghong Hardware Co., Ltd. | Address: No. 588 Xinghui Road, Building 4, Kunshan EDZ, Suzhou, Jiangsu 215300, China | Email: `info@linghongglobal.com` | Tel: `+86-512-55252615` | Mobile: `+86-13306260776` | Fax: `+86-512-55388608`
+      - Server-ready RFQ form with Spec prefill input + **4-digit image CAPTCHA verification field**
+   10) Clean Structured Dark Slate Footer (`#0F172A`) with clickable `LH` logo (`object-contain`), Kunshan address/tel/email, links, copyright `© 2026 Kunshan Linghong Hardware Co., Ltd. All rights reserved.`
+
+## STRICT PROHIBITIONS
+- NEVER use the words warranty, warranties, guarantee, guaranteed, 质保, 保修 anywhere.
+- NEVER include Simplified Chinese text in any visible English storefront text, headings, nav, buttons, or inputs.
+- NEVER include pricing, carts, checkout, fabricated employee counts, or fake news articles.
+- Use real R2 customer photos from attachments (https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/representative/prod-vulcanized.png, https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/representative/prod-ccs-p18.png, https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/representative/prod-seat.png, https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/v0-input/representative/prod-tray.png) across preview product cards.
