@@ -1,0 +1,13 @@
+{
+  "domain": "linghongglobal.com",
+  "adapterVersion": "1",
+  "capabilities": ["preview"],
+  "modules": [
+    "home.header",
+    "home.hero",
+    "home.showcase",
+    "home.capabilities",
+    "home.contact_block",
+    "home.seo"
+  ]
+}

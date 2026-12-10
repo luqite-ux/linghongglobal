@@ -1,0 +1,133 @@
+{
+  "pages": {
+    "home": {
+      "order": ["header", "hero", "showcase", "capabilities", "contact_block", "seo"],
+      "modules": {
+        "header": {
+          "hidden": false,
+          "values": {
+            "nav_item": {
+              "en": "Products"
+            },
+            "cta_label": {
+              "en": "Get Quote"
+            }
+          },
+          "styles": {
+            "nav_item": {
+              "fontFamily": "site-sans",
+              "fontWeight": 500,
+              "fontSizeDesktop": 14,
+              "fontSizeMobile": 16
+            }
+          }
+        },
+        "hero": {
+          "hidden": false,
+          "values": {
+            "eyebrow": {
+              "en": "EV / ESS Busbars"
+            },
+            "title": {
+              "en": "Custom EV Copper Busbars & Insert-Molded BDU Assemblies"
+            },
+            "body": {
+              "en": "Vulcanized, PVC dip-coated and insert-molded busbar assemblies for EV battery packs, BDU/PDU and ESS programs."
+            }
+          },
+          "styles": {
+            "eyebrow": {
+              "fontFamily": "site-mono",
+              "fontWeight": 500,
+              "fontSizeDesktop": 14,
+              "fontSizeMobile": 14
+            },
+            "title": {
+              "fontFamily": "site-heading",
+              "fontWeight": 700,
+              "fontSizeDesktop": 42,
+              "fontSizeMobile": 24
+            },
+            "body": {
+              "fontFamily": "site-sans",
+              "fontWeight": 400,
+              "fontSizeDesktop": 16,
+              "fontSizeMobile": 16
+            }
+          }
+        },
+        "showcase": {
+          "hidden": false,
+          "values": {
+            "heading": {
+              "en": "Twelve stamping and busbar series built to drawing"
+            },
+            "description": {
+              "en": "Select a manufacturing family below or inspect technical specifications, MOQ and multi-angle part views on any series."
+            }
+          },
+          "styles": {
+            "heading": {
+              "fontFamily": "site-heading",
+              "fontWeight": 700,
+              "fontSizeDesktop": 36,
+              "fontSizeMobile": 30
+            },
+            "description": {
+              "fontFamily": "site-sans",
+              "fontWeight": 400,
+              "fontSizeDesktop": 16,
+              "fontSizeMobile": 16
+            }
+          }
+        },
+        "capabilities": {
+          "hidden": false,
+          "values": {
+            "subtitle": {
+              "en": "Everything from die to measurement report under one roof"
+            }
+          },
+          "styles": {
+            "subtitle": {
+              "fontFamily": "site-heading",
+              "fontWeight": 700,
+              "fontSizeDesktop": 36,
+              "fontSizeMobile": 30
+            }
+          }
+        },
+        "contact_block": {
+          "hidden": false,
+          "values": {
+            "heading": {
+              "en": "Send your drawing and specification"
+            },
+            "intro": {
+              "en": "Share your part drawing, material specification and annual volume. Our Kunshan engineering sales team replies directly via email."
+            }
+          },
+          "styles": {
+            "intro": {
+              "fontFamily": "site-sans",
+              "fontWeight": 400,
+              "fontSizeDesktop": 16,
+              "fontSizeMobile": 16
+            }
+          }
+        },
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Kunshan Linghong Hardware | Precision Metal Stamping & EV Busbars"
+            },
+            "description": {
+              "en": "Direct manufacturer in Kunshan, China: precision metal stampings, in-house progressive dies, automotive seat/hinge/battery tray parts, and insulated EV/ESS copper busbar assemblies. IATF 16949:2016 registered."
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -118,3 +118,13 @@
   -webkit-mask-image: radial-gradient(ellipse 88% 84% at 50% 50%, #000 62%, transparent 100%);
   mask-image: radial-gradient(ellipse 88% 84% at 50% 50%, #000 62%, transparent 100%);
 }
+
+.hq-typo[style*='--hq-font-size-mobile'] {
+  font-size: var(--hq-font-size-mobile) !important;
+}
+
+@media (min-width: 768px) {
+  .hq-typo[style*='--hq-font-size-desktop'] {
+    font-size: var(--hq-font-size-desktop) !important;
+  }
+}

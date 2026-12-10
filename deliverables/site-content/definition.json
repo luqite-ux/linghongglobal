@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "fontFamilies": [
+    { "key": "site-sans", "label": "Inter" },
+    { "key": "site-heading", "label": "Plus Jakarta Sans" },
+    { "key": "site-mono", "label": "JetBrains Mono" }
+  ],
+  "pages": [
+    {
+      "key": "home",
+      "path": "/",
+      "label": "Homepage & Global Header",
+      "modules": [
+        {
+          "key": "header",
+          "type": "navigation",
+          "label": "Primary Navigation",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "nav_item",
+              "type": "text",
+              "label": "Navigation Link Label",
+              "localized": true,
+              "required": true,
+              "maxLength": 60,
+              "typography": {
+                "fontFamilies": ["site-sans", "site-heading"],
+                "fontWeights": [400, 500, 600, 700],
+                "fontSize": { "min": 12, "max": 20 },
+                "defaults": {
+                  "fontFamily": "site-sans",
+                  "fontWeight": 500,
+                  "fontSizeDesktop": 14,
+                  "fontSizeMobile": 16
+                }
+              }
+            },
+            {
+              "key": "cta_label",
+              "type": "text",
+              "label": "Header CTA Button",
+              "localized": true,
+              "required": true,
+              "maxLength": 40
+            }
+          ]
+        },
+        {
+          "key": "hero",
+          "type": "hero",
+          "label": "Primary Hero Banner",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "eyebrow",
+              "type": "text",
+              "label": "Banner Eyebrow",
+              "localized": true,
+              "required": true,
+              "maxLength": 80,
+              "typography": {
+                "fontFamilies": ["site-mono", "site-sans", "site-heading"],
+                "fontWeights": [400, 500, 600, 700],
+                "fontSize": { "min": 11, "max": 20 },
+                "defaults": {
+                  "fontFamily": "site-mono",
+                  "fontWeight": 500,
+                  "fontSizeDesktop": 14,
+                  "fontSizeMobile": 14
+                }
+              }
+            },
+            {
+              "key": "title",
+              "type": "text",
+              "label": "Banner Headline",
+              "localized": true,
+              "required": true,
+              "maxLength": 140,
+              "typography": {
+                "fontFamilies": ["site-heading", "site-sans"],
+                "fontWeights": [500, 600, 700, 800],
+                "fontSize": { "min": 22, "max": 64 },
+                "defaults": {
+                  "fontFamily": "site-heading",
+                  "fontWeight": 700,
+                  "fontSizeDesktop": 42,
+                  "fontSizeMobile": 24
+                }
+              }
+            },
+            {
+              "key": "body",
+              "type": "textarea",
+              "label": "Banner Summary",
+              "localized": true,
+              "required": true,
+              "maxLength": 320,
+              "typography": {
+                "fontFamilies": ["site-sans", "site-heading"],
+                "fontWeights": [400, 500, 600],
+                "fontSize": { "min": 12, "max": 22 },
+                "defaults": {
+                  "fontFamily": "site-sans",
+                  "fontWeight": 400,
+                  "fontSizeDesktop": 16,
+                  "fontSizeMobile": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "key": "showcase",
+          "type": "section",
+          "label": "Product Families Showcase",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "heading",
+              "type": "text",
+              "label": "Section Heading",
+              "localized": true,
+              "required": true,
+              "maxLength": 120,
+              "typography": {
+                "fontFamilies": ["site-heading", "site-sans"],
+                "fontWeights": [500, 600, 700, 800],
+                "fontSize": { "min": 24, "max": 52 },
+                "defaults": {
+                  "fontFamily": "site-heading",
+                  "fontWeight": 700,
+                  "fontSizeDesktop": 36,
+                  "fontSizeMobile": 30
+                }
+              }
+            },
+            {
+              "key": "description",
+              "type": "textarea",
+              "label": "Section Subtitle",
+              "localized": true,
+              "required": true,
+              "maxLength": 320,
+              "typography": {
+                "fontFamilies": ["site-sans", "site-heading"],
+                "fontWeights": [400, 500, 600],
+                "fontSize": { "min": 13, "max": 22 },
+                "defaults": {
+                  "fontFamily": "site-sans",
+                  "fontWeight": 400,
+                  "fontSizeDesktop": 16,
+                  "fontSizeMobile": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "key": "capabilities",
+          "type": "section",
+          "label": "Manufacturing Fleet & Metrology",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "subtitle",
+              "type": "text",
+              "label": "Capabilities Heading",
+              "localized": true,
+              "required": true,
+              "maxLength": 140,
+              "typography": {
+                "fontFamilies": ["site-heading", "site-sans"],
+                "fontWeights": [500, 600, 700, 800],
+                "fontSize": { "min": 24, "max": 52 },
+                "defaults": {
+                  "fontFamily": "site-heading",
+                  "fontWeight": 700,
+                  "fontSizeDesktop": 36,
+                  "fontSizeMobile": 30
+                }
+              }
+            }
+          ]
+        },
+        {
+          "key": "contact_block",
+          "type": "section",
+          "label": "Contact & RFQ Section",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "heading",
+              "type": "text",
+              "label": "Contact Section Heading",
+              "localized": true,
+              "required": true,
+              "maxLength": 120
+            },
+            {
+              "key": "intro",
+              "type": "textarea",
+              "label": "Contact Body Copy",
+              "localized": true,
+              "required": true,
+              "maxLength": 320,
+              "typography": {
+                "fontFamilies": ["site-sans", "site-heading"],
+                "fontWeights": [400, 500, 600],
+                "fontSize": { "min": 13, "max": 22 },
+                "defaults": {
+                  "fontFamily": "site-sans",
+                  "fontWeight": 400,
+                  "fontSizeDesktop": 16,
+                  "fontSizeMobile": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "key": "seo",
+          "type": "seo",
+          "label": "Homepage SEO Metadata",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "title",
+              "type": "text",
+              "label": "SEO Meta Title",
+              "localized": true,
+              "required": true,
+              "maxLength": 120
+            },
+            {
+              "key": "description",
+              "type": "textarea",
+              "label": "SEO Meta Description",
+              "localized": true,
+              "required": true,
+              "maxLength": 240
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

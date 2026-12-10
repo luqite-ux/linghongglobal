@@ -1,18 +1,84 @@
 import Link from 'next/link'
+import type { CSSProperties } from 'react'
 import { ArrowRight } from 'lucide-react'
 import { ASSETS, EQUIPMENT } from '@/lib/site-data'
+import { FALLBACK_CAPABILITY_GALLERIES } from '@/lib/catalog'
 
-export function CapabilitiesSection({ standalone = false }: { standalone?: boolean }) {
+const GALLERY_GROUPS = [
+  {
+    key: 'equipment',
+    title: 'Automated Stamping Press Lines (250T-600T)',
+    description: '10x 315T and 8x 250T robotic stamping lines paired with our APE-600 600T press for battery trays and structural frames.',
+    captionPrefix: 'Automated Stamping Line',
+  },
+  {
+    key: 'tooling',
+    title: 'In-House Progressive Die Tool Room',
+    description: 'Sodick AG400Ls Wire EDM, Nillte SV-1370 CNC machining centers and die maintenance bays.',
+    captionPrefix: 'Tooling & Die Center',
+  },
+  {
+    key: 'qc',
+    title: 'Metrology & Reliability Laboratory',
+    description: 'Hexagon Explorer CMM, Weihong optical VMM, Giant Force salt-spray chamber and DANA tensile testing.',
+    captionPrefix: 'QC & Metrology Instrument',
+  },
+  {
+    key: 'factory',
+    title: 'Kunshan 5,300 m² Manufacturing Bays',
+    description: 'Automated stamping, busbar forming/insulation, assembly and warehouse control at No. 588 Xinghui Road.',
+    captionPrefix: 'Production Workshop',
+  },
+] as const
+
+export function CapabilitiesSection({
+  standalone = false,
+  banner2 = ASSETS.banner2,
+  banner3 = ASSETS.banner3,
+  factoryGallery = [...FALLBACK_CAPABILITY_GALLERIES.factory],
+  equipmentGallery = [...FALLBACK_CAPABILITY_GALLERIES.equipment],
+  toolingGallery = [...FALLBACK_CAPABILITY_GALLERIES.tooling],
+  qcGallery = [...FALLBACK_CAPABILITY_GALLERIES.qc],
+  subtitle = 'Everything from die to measurement report under one roof',
+  subtitleStyle,
+}: {
+  standalone?: boolean
+  banner2?: string
+  banner3?: string
+  factoryGallery?: string[]
+  equipmentGallery?: string[]
+  toolingGallery?: string[]
+  qcGallery?: string[]
+  subtitle?: string
+  subtitleStyle?: CSSProperties
+}) {
+  const galleryByKey = {
+    equipment: equipmentGallery,
+    tooling: toolingGallery,
+    qc: qcGallery,
+    factory: factoryGallery,
+  }
+
   return (
     <section id="capabilities" className="border-b border-border bg-background py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {!standalone && (
           <div className="flex flex-wrap items-end justify-between gap-6">
             <div className="max-w-2xl">
-              <p className="font-mono text-sm font-medium uppercase tracking-widest text-copper">Fleet, tooling & metrology</p>
-              <h2 className="mt-3 text-balance text-3xl font-bold md:text-4xl">Everything from die to measurement report under one roof</h2>
+              <p className="font-mono text-sm font-medium uppercase tracking-widest text-copper">
+                Fleet, tooling &amp; metrology
+              </p>
+              <h2
+                style={subtitleStyle}
+                className="hq-typo mt-3 text-balance text-3xl font-bold md:text-4xl"
+              >
+                {subtitle}
+              </h2>
             </div>
-            <Link href="/capabilities" className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
+            <Link
+              href="/capabilities"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline"
+            >
               Full capabilities <ArrowRight className="size-4" />
             </Link>
           </div>
@@ -21,13 +87,27 @@ export function CapabilitiesSection({ standalone = false }: { standalone?: boole
         <div className="mt-10 grid gap-6 md:grid-cols-2">
           <figure className="overflow-hidden rounded-lg border border-border">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={ASSETS.banner2 || '/placeholder.svg'} alt="Robotic stamping line with yellow robot arms beside large presses" className="aspect-[16/9] w-full object-cover object-right" loading="lazy" />
-            <figcaption className="border-t border-border px-5 py-3 text-sm text-muted-foreground">Robotic 250T and 315T stamping lines</figcaption>
+            <img
+              src={banner2 || ASSETS.banner2}
+              alt="Robotic stamping line with yellow robot arms beside large presses"
+              className="aspect-[16/9] w-full object-cover object-right"
+              loading="lazy"
+            />
+            <figcaption className="border-t border-border px-5 py-3 text-sm text-muted-foreground">
+              Robotic 250T and 315T stamping lines
+            </figcaption>
           </figure>
           <figure className="overflow-hidden rounded-lg border border-border">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={ASSETS.banner3 || '/placeholder.svg'} alt="Hexagon coordinate measuring machine inspecting a stamped part" className="aspect-[16/9] w-full object-cover object-right" loading="lazy" />
-            <figcaption className="border-t border-border px-5 py-3 text-sm text-muted-foreground">QC metrology laboratory</figcaption>
+            <img
+              src={banner3 || ASSETS.banner3}
+              alt="Hexagon coordinate measuring machine inspecting a stamped part"
+              className="aspect-[16/9] w-full object-cover object-right"
+              loading="lazy"
+            />
+            <figcaption className="border-t border-border px-5 py-3 text-sm text-muted-foreground">
+              QC metrology laboratory
+            </figcaption>
           </figure>
         </div>
 
@@ -42,6 +122,45 @@ export function CapabilitiesSection({ standalone = false }: { standalone?: boole
             </li>
           ))}
         </ul>
+
+        {standalone && (
+          <div className="mt-16 space-y-16 border-t border-border pt-14">
+            {GALLERY_GROUPS.map((group) => {
+              const imgs = galleryByKey[group.key]
+              return (
+                <div key={group.key} id={`gallery-${group.key}`}>
+                  <div className="max-w-2xl">
+                    <h2 className="text-2xl font-bold">{group.title}</h2>
+                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                      {group.description}
+                    </p>
+                  </div>
+                  <ul className="mt-6 grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+                    {imgs.map((url, idx) => (
+                      <li
+                        key={url}
+                        className="overflow-hidden rounded-lg border border-border bg-[#faf9f6]"
+                      >
+                        <div className="aspect-[4/3] overflow-hidden bg-background">
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img
+                            src={url}
+                            alt={`${group.captionPrefix} ${idx + 1} - Kunshan Linghong Hardware`}
+                            className="h-full w-full object-cover"
+                            loading="lazy"
+                          />
+                        </div>
+                        <p className="border-t border-border px-3 py-2 font-mono text-xs text-muted-foreground">
+                          {group.captionPrefix} #{String(idx + 1).padStart(2, '0')}
+                        </p>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )
+            })}
+          </div>
+        )}
       </div>
     </section>
   )

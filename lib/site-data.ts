@@ -306,7 +306,7 @@ export const FAQS = [
   ['Do you offer surface treatments?', 'Tin, nickel and silver plating, coating and other finishes can be arranged for your part through our process route.'],
   ['Do you offer welding and sub-assembly?', 'Yes. We produce stamped and welded brackets and assemblies with press-fit hardware.'],
   ['How do you pack and ship parts?', 'Parts are packed for export in protective trays or cartons. Incoterms such as FOB and CIF can be quoted.'],
-  ['What is the lead time for mass production?', 'Production lead time depends on tooling status, volume and material. We confirm schedule in the quotation.'],
+  ['What is the lead time for mass production?', 'Standard mass production lead time is approximately 20 days after tooling approval and sample sign-off, scaled to order volume.'],
   ['Can you review my design for manufacturability?', 'Yes. Our engineers provide feedback on forming, tolerances and material utilisation before tooling starts.'],
   ['Can you sign an NDA?', 'Yes. We are happy to sign a non-disclosure agreement before receiving confidential drawings.'],
   ['Can I audit your factory?', 'Customer visits and audits can be scheduled. Contact us with your preferred dates.'],

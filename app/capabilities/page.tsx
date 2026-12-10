@@ -1,17 +1,34 @@
 import type { Metadata } from 'next'
 import { PageIntro } from '@/components/site/page-intro'
 import { CapabilitiesSection } from '@/components/site/capabilities-section'
+import { getTenantSiteData } from '@/lib/catalog'
+
+export const revalidate = 60
 
 export const metadata: Metadata = {
   title: 'Capabilities',
-  description: 'Robotic 250T–600T stamping lines, in-house progressive die tooling, wire EDM, CMM and salt-spray laboratory in Kunshan.',
+  description:
+    'Robotic 250T-600T stamping lines, in-house progressive die tooling, wire EDM, CMM and salt-spray laboratory in Kunshan.',
 }
 
-export default function CapabilitiesPage() {
+export default async function CapabilitiesPage() {
+  const tenant = await getTenantSiteData('en')
   return (
     <>
-      <PageIntro eyebrow="Capabilities" title="Manufacturing fleet, in-house tooling and QC metrology" description="Robotic stamping lines, tool room machines and a measurement laboratory operating from one 5,300 m² Kunshan facility." />
-      <CapabilitiesSection standalone />
+      <PageIntro
+        eyebrow="Capabilities"
+        title="Manufacturing fleet, in-house tooling and QC metrology"
+        description="Robotic stamping lines, tool room machines and a measurement laboratory operating from one 5,300 m² Kunshan facility."
+      />
+      <CapabilitiesSection
+        standalone
+        banner2={tenant.bannerUrls[1]}
+        banner3={tenant.bannerUrls[2]}
+        factoryGallery={tenant.factoryGallery}
+        equipmentGallery={tenant.equipmentGallery}
+        toolingGallery={tenant.toolingGallery}
+        qcGallery={tenant.qcGallery}
+      />
     </>
   )
 }

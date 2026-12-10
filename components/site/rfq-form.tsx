@@ -1,20 +1,43 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { RefreshCw } from 'lucide-react'
 import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
 import { Label } from '@/components/ui/label'
+import { InquiryCaptchaField } from '@/components/inquiry-captcha-field'
+import { trackConversionEvent } from '@/lib/analytics-events'
 
-type Status = { kind: 'idle' } | { kind: 'sending' } | { kind: 'ok' } | { kind: 'error'; message: string }
+type Status =
+  | { kind: 'idle' }
+  | { kind: 'sending' }
+  | { kind: 'error'; message: string }
 
-export function RfqForm({ initialSpec = '' }: { initialSpec?: string }) {
+export function RfqForm({
+  initialSpec = '',
+  formId = 'home-rfq',
+  locale = 'en',
+  heading = 'Request a Quote',
+  subcopy = 'Share your part drawing, alloy, thickness and annual volume. Our engineering team replies with feasibility, tooling, MOQ and sample timing.',
+}: {
+  initialSpec?: string
+  formId?: string
+  locale?: string
+  heading?: string
+  subcopy?: string
+}) {
   const [spec, setSpec] = useState(initialSpec)
-  const [nonce, setNonce] = useState(0)
+  const [refreshKey, setRefreshKey] = useState(0)
   const [status, setStatus] = useState<Status>({ kind: 'idle' })
 
   useEffect(() => {
-    const onPrefill = (e: Event) => setSpec((e as CustomEvent<string>).detail)
+    setSpec(initialSpec)
+  }, [initialSpec])
+
+  useEffect(() => {
+    const onPrefill = (e: Event) => {
+      const detail = (e as CustomEvent<string>).detail
+      if (typeof detail === 'string') setSpec(detail)
+    }
     window.addEventListener('rfq-prefill', onPrefill)
     return () => window.removeEventListener('rfq-prefill', onPrefill)
   }, [])
@@ -22,92 +45,123 @@ export function RfqForm({ initialSpec = '' }: { initialSpec?: string }) {
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
     const form = e.currentTarget
-    const data = Object.fromEntries(new FormData(form).entries())
+    const fd = new FormData(form)
+    const name = String(fd.get('name') ?? '').trim()
+    const company = String(fd.get('company') ?? '').trim()
+    const email = String(fd.get('email') ?? '').trim()
+    const phone = String(fd.get('phone') ?? '').trim()
+    const country = String(fd.get('country') ?? '').trim()
+    const quantity = String(fd.get('quantity') ?? '').trim()
+    const messageBody = String(fd.get('message') ?? '').trim()
+    const captchaScope = String(fd.get('captchaScope') ?? '').trim()
+    const captchaToken = String(fd.get('captchaToken') ?? '').trim()
+    const captchaAnswer = String(fd.get('captchaAnswer') ?? '').trim()
+
+    const combinedLines = [
+      spec ? `Specification: ${spec}` : '',
+      quantity ? `Annual Quantity: ${quantity}` : '',
+      messageBody,
+    ].filter(Boolean)
+
     setStatus({ kind: 'sending' })
     try {
-      const res = await fetch('/api/rfq', {
+      const res = await fetch('/api/inquiries', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...data, spec }),
+        body: JSON.stringify({
+          name,
+          company,
+          email,
+          phone,
+          country,
+          subject: spec ? `RFQ: ${spec}` : `Website RFQ (${formId})`,
+          message: combinedLines.join('\n'),
+          source_page: typeof window !== 'undefined' ? window.location.pathname : '/',
+          captchaScope,
+          captchaToken,
+          captchaAnswer,
+        }),
       })
-      const json = await res.json()
-      if (!res.ok || !json.ok) throw new Error(json.error || 'Something went wrong.')
-      setStatus({ kind: 'ok' })
-      form.reset()
-      setSpec('')
+      const json = (await res.json().catch(() => ({}))) as { ok?: boolean; error?: string }
+      if (!res.ok || !json.ok) {
+        throw new Error(json.error || 'Unable to submit inquiry. Please verify the code and try again.')
+      }
+
+      trackConversionEvent('generate_lead', { form: formId, locale })
+      window.setTimeout(() => {
+        window.location.assign(locale === 'en' ? '/thank-you/' : `/${locale}/thank-you/`)
+      }, 150)
     } catch (err) {
-      setStatus({ kind: 'error', message: err instanceof Error ? err.message : 'Something went wrong.' })
-    } finally {
-      setNonce((n) => n + 1)
+      setStatus({
+        kind: 'error',
+        message: err instanceof Error ? err.message : 'Something went wrong. Please try again.',
+      })
+      setRefreshKey((k) => k + 1)
     }
   }
 
-  if (status.kind === 'ok') {
-    return (
-      <div id="rfq-form" role="status" className="rounded-lg border border-border p-8">
-        <h3 className="text-xl font-bold">Thank you. Your inquiry was submitted.</h3>
-        <p className="mt-2 text-base leading-relaxed text-muted-foreground">Our sales engineers will review your specification and reply by email.</p>
-        <button type="button" onClick={() => setStatus({ kind: 'idle' })} className="mt-5 text-sm font-semibold text-primary hover:underline">
-          Send another inquiry
-        </button>
-      </div>
-    )
-  }
-
   return (
-    <form id="rfq-form" onSubmit={onSubmit} className="rounded-lg border border-border bg-background p-6 sm:p-8">
-      <h3 className="text-xl font-bold">Request a Quote</h3>
-      <p className="mt-1 text-sm text-muted-foreground">Attach drawing details in the message and we will confirm feasibility, MOQ and sample cycle.</p>
+    <form
+      id="rfq-form"
+      data-rfq-form={formId}
+      onSubmit={onSubmit}
+      className="rounded-lg border border-border bg-background p-6 sm:p-8"
+    >
+      <h3 className="text-xl font-bold">{heading}</h3>
+      <p className="mt-1 text-sm text-muted-foreground">{subcopy}</p>
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
         <div className="grid gap-1.5">
-          <Label htmlFor="name">Full name</Label>
-          <Input id="name" name="name" required maxLength={120} autoComplete="name" />
+          <Label htmlFor={`${formId}-name`}>Full name</Label>
+          <Input id={`${formId}-name`} name="name" required maxLength={120} autoComplete="name" />
         </div>
         <div className="grid gap-1.5">
-          <Label htmlFor="company">Company</Label>
-          <Input id="company" name="company" required maxLength={160} autoComplete="organization" />
+          <Label htmlFor={`${formId}-company`}>Company</Label>
+          <Input id={`${formId}-company`} name="company" required maxLength={160} autoComplete="organization" />
         </div>
         <div className="grid gap-1.5">
-          <Label htmlFor="email">Work email</Label>
-          <Input id="email" name="email" type="email" required maxLength={200} autoComplete="email" />
+          <Label htmlFor={`${formId}-email`}>Work email</Label>
+          <Input id={`${formId}-email`} name="email" type="email" required maxLength={200} autoComplete="email" />
         </div>
         <div className="grid gap-1.5">
-          <Label htmlFor="phone">Phone (optional)</Label>
-          <Input id="phone" name="phone" type="tel" maxLength={40} autoComplete="tel" />
+          <Label htmlFor={`${formId}-phone`}>Phone (optional)</Label>
+          <Input id={`${formId}-phone`} name="phone" type="tel" maxLength={40} autoComplete="tel" />
         </div>
         <div className="grid gap-1.5">
-          <Label htmlFor="country">Country / region</Label>
-          <Input id="country" name="country" maxLength={80} autoComplete="country-name" />
+          <Label htmlFor={`${formId}-country`}>Country / region</Label>
+          <Input id={`${formId}-country`} name="country" maxLength={80} autoComplete="country-name" />
         </div>
         <div className="grid gap-1.5">
-          <Label htmlFor="quantity">Annual quantity</Label>
-          <Input id="quantity" name="quantity" maxLength={80} placeholder="e.g. 50,000 pcs" />
+          <Label htmlFor={`${formId}-quantity`}>Annual quantity</Label>
+          <Input id={`${formId}-quantity`} name="quantity" maxLength={80} placeholder="e.g. 50,000 pcs" />
         </div>
         <div className="grid gap-1.5 sm:col-span-2">
-          <Label htmlFor="spec">Specification (process and material gauge)</Label>
-          <Input id="spec" name="spec" value={spec} onChange={(e) => setSpec(e.target.value)} maxLength={600} placeholder="Choose a spec in the configurator or type your own" />
+          <Label htmlFor={`${formId}-spec`}>Specification (process and material gauge)</Label>
+          <Input
+            id={`${formId}-spec`}
+            name="spec"
+            value={spec}
+            onChange={(e) => setSpec(e.target.value)}
+            maxLength={600}
+            placeholder="Choose a spec in the configurator or enter your drawing details"
+          />
         </div>
         <div className="grid gap-1.5 sm:col-span-2">
-          <Label htmlFor="message">Message</Label>
-          <Textarea id="message" name="message" required maxLength={3000} rows={4} />
+          <Label htmlFor={`${formId}-message`}>Message</Label>
+          <Textarea id={`${formId}-message`} name="message" required maxLength={3000} rows={4} />
         </div>
 
-        <div className="grid gap-1.5 sm:col-span-2">
-          <Label htmlFor="captcha">Verification code</Label>
-          <div className="flex flex-wrap items-center gap-3">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`/api/captcha?n=${nonce}`} alt="Four-digit verification code" width={160} height={56} className="h-14 w-40 rounded-md border border-border" />
-            <button type="button" onClick={() => setNonce((n) => n + 1)} aria-label="Load a new verification code" className="inline-flex size-10 items-center justify-center rounded-md border border-border hover:border-primary hover:text-primary">
-              <RefreshCw className="size-4" />
-            </button>
-            <Input id="captcha" name="captcha" required inputMode="numeric" pattern="[0-9]{4}" maxLength={4} autoComplete="off" placeholder="4 digits" className="w-32 font-mono" />
-          </div>
-        </div>
+        <InquiryCaptchaField
+          answerName={`${formId}-captchaAnswer`}
+          refreshKey={refreshKey}
+          className="sm:col-span-2"
+        />
       </div>
 
       {status.kind === 'error' && (
-        <p role="alert" className="mt-4 text-sm font-medium text-destructive">{status.message}</p>
+        <p role="alert" className="mt-4 text-sm font-medium text-destructive">
+          {status.message}
+        </p>
       )}
 
       <button
@@ -115,7 +169,7 @@ export function RfqForm({ initialSpec = '' }: { initialSpec?: string }) {
         disabled={status.kind === 'sending'}
         className="mt-6 inline-flex h-12 w-full items-center justify-center rounded-md bg-primary px-5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 disabled:opacity-60"
       >
-        {status.kind === 'sending' ? 'Sending…' : 'Submit RFQ'}
+        {status.kind === 'sending' ? 'Sending...' : 'Submit RFQ'}
       </button>
     </form>
   )
