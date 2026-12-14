@@ -31,9 +31,20 @@ export function CasesSection({ standalone = false }: { standalone?: boolean }) {
         <div className="mt-14">
           <h3 className="text-sm font-semibold uppercase tracking-wider text-muted-foreground">Tier-1 and OEM ecosystem</h3>
           <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-            {ECOSYSTEM.map((n) => (
-              <li key={n} className="flex h-20 items-center justify-center rounded-lg border border-border bg-background px-3 text-center font-heading text-base font-bold text-foreground">
-                {n}
+            {ECOSYSTEM.map((partner) => (
+              <li
+                key={partner.name}
+                className="flex h-24 items-center justify-center rounded-lg border border-border bg-white px-4 py-3 transition-colors hover:border-primary/40"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={partner.logo}
+                  alt={`${partner.name} logo`}
+                  width={480}
+                  height={180}
+                  className="max-h-14 w-auto max-w-full object-contain"
+                  loading="lazy"
+                />
               </li>
             ))}
           </ul>

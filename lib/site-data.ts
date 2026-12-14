@@ -272,19 +272,24 @@ export const CASES = [
   { year: '2010', partner: 'Sakura', program: 'Early stamping partnership' },
 ]
 
-export const ECOSYSTEM = [
-  'SVOLT',
-  'Longjing',
-  'Luxshare ICT',
-  'Avatr',
-  'Gotion',
-  'BatteroTech',
-  'ZTNER',
-  'PHA',
-  'Heda',
-  'Liangu',
-  'Kisheng',
-  'Sakura',
+export type EcosystemPartner = {
+  name: string
+  logo: string
+}
+
+export const ECOSYSTEM: EcosystemPartner[] = [
+  { name: 'SVOLT', logo: `${R2}/partners/svolt-v1.png` },
+  { name: 'Luxshare ICT', logo: `${R2}/partners/luxshare-ict-v1.png` },
+  { name: 'Avatr', logo: `${R2}/partners/avatr-v1.png` },
+  { name: 'Gotion High-Tech', logo: `${R2}/partners/gotion-v1.png` },
+  { name: 'BatteroTech', logo: `${R2}/partners/batterotech-v1.png` },
+  { name: 'ZTNER', logo: `${R2}/partners/ztner-v1.png` },
+  { name: 'PHA', logo: `${R2}/partners/pha-v1.png` },
+  { name: 'Heda', logo: `${R2}/partners/heda-v1.png` },
+  { name: 'SAIC Motor', logo: `${R2}/partners/saic-motor-v1.png` },
+  { name: 'Volkswagen', logo: `${R2}/partners/volkswagen-v1.png` },
+  { name: 'Geely Auto', logo: `${R2}/partners/geely-auto-v1.png` },
+  { name: 'KIA', logo: `${R2}/partners/kia-v1.png` },
 ]
 
 export const FAQS = [
