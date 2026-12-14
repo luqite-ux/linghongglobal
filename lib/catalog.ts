@@ -138,6 +138,8 @@ export type TenantPublicData = {
   seoDescription: string
   seoKeywords: string[]
   bannerUrls: string[]
+  facilityStampingUrl: string
+  facilityMetrologyUrl: string
   factoryGallery: string[]
   equipmentGallery: string[]
   toolingGallery: string[]
@@ -246,6 +248,8 @@ export const getTenantSiteData = unstable_cache(
         'IATF 16949 stamping',
       ],
       bannerUrls: [ASSETS.banner1, ASSETS.banner2, ASSETS.banner3],
+      facilityStampingUrl: ASSETS.facilityStamping,
+      facilityMetrologyUrl: ASSETS.facilityMetrology,
       factoryGallery: [...FALLBACK_CAPABILITY_GALLERIES.factory],
       equipmentGallery: [...FALLBACK_CAPABILITY_GALLERIES.equipment],
       toolingGallery: [...FALLBACK_CAPABILITY_GALLERIES.tooling],
@@ -310,6 +314,8 @@ export const getTenantSiteData = unstable_cache(
       seoDescription: pickI18nText(data.seo_description_i18n as Record<string, unknown>, locale, defLang, fallback.seoDescription),
       seoKeywords: pickI18nArray(data.seo_keywords_i18n as Record<string, unknown>, locale, defLang, fallback.seoKeywords),
       bannerUrls: Array.isArray(assets.banners) && assets.banners.length > 0 ? assets.banners.map(String) : fallback.bannerUrls,
+      facilityStampingUrl: typeof assets.facilityStamping === 'string' && assets.facilityStamping.trim() ? assets.facilityStamping.trim() : fallback.facilityStampingUrl,
+      facilityMetrologyUrl: typeof assets.facilityMetrology === 'string' && assets.facilityMetrology.trim() ? assets.facilityMetrology.trim() : fallback.facilityMetrologyUrl,
       factoryGallery: Array.isArray(assets.factory) && assets.factory.length > 0 ? assets.factory.map(String) : fallback.factoryGallery,
       equipmentGallery: Array.isArray(assets.equipment) && assets.equipment.length > 0 ? assets.equipment.map(String) : fallback.equipmentGallery,
       toolingGallery: Array.isArray(assets.tooling) && assets.tooling.length > 0 ? assets.tooling.map(String) : fallback.toolingGallery,
@@ -318,7 +324,7 @@ export const getTenantSiteData = unstable_cache(
       certEnUrl: typeof certs.en === 'string' && certs.en ? certs.en : fallback.certEnUrl,
     }
   },
-  ['linghong-tenant-v1'],
+  ['linghong-tenant-v2'],
   { revalidate: 60, tags: ['site-content', 'products', 'categories'] },
 )
 
@@ -444,7 +450,7 @@ export const getBackendProducts = unstable_cache(
       }
     })
   },
-  ['linghong-products-v1'],
+  ['linghong-products-v2'],
   { revalidate: 60, tags: ['products'] },
 )
 

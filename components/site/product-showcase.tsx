@@ -55,12 +55,12 @@ export function ProductShowcase({
           </Link>
         </div>
 
-        <div className="mt-10 grid gap-px overflow-hidden rounded-lg border border-border bg-border md:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
           {categories.map((c) => (
             <Link
               key={c.slug}
               href={`/products?category=${c.slug}`}
-              className="bg-background p-5 transition-colors hover:bg-[#faf9f6]"
+              className="rounded-lg border border-border bg-background p-5 transition-colors hover:border-primary/40 hover:bg-[#faf9f6]"
             >
               <h3 className="text-base font-bold">{c.name}</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{c.description}</p>

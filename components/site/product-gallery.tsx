@@ -16,7 +16,7 @@ export function ProductGallery({
 
   return (
     <div className="space-y-4">
-      <div className="aspect-[4/3] overflow-hidden rounded-lg border border-border bg-background">
+      <div className="aspect-[4/3] overflow-hidden rounded-lg border border-border bg-white">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={activeUrl}
@@ -36,7 +36,7 @@ export function ProductGallery({
               aria-label={`View image ${idx + 1} of ${safeImages.length} for ${productName}`}
               aria-current={idx === selected ? 'true' : undefined}
               className={cn(
-                'aspect-[4/3] overflow-hidden rounded-md border bg-background transition-colors',
+                'aspect-[4/3] overflow-hidden rounded-md border bg-white transition-colors',
                 idx === selected
                   ? 'border-primary ring-2 ring-primary/20'
                   : 'border-border hover:border-foreground/40',

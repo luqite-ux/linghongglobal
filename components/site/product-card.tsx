@@ -13,7 +13,7 @@ export function ProductCard({
       href={`/products/${product.slug}`}
       className="group flex h-full flex-col overflow-hidden rounded-lg border border-border bg-background transition-colors hover:border-primary"
     >
-      <div className="aspect-[4/3] w-full shrink-0 overflow-hidden border-b border-border bg-background">
+      <div className="aspect-[4/3] w-full shrink-0 overflow-hidden border-b border-border bg-white">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={product.image || '/placeholder.svg'}

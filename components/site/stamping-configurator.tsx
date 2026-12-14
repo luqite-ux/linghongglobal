@@ -114,9 +114,9 @@ export function StampingConfigurator() {
               >
                 {playing ? <Pause className="size-4" /> : <Play className="size-4" />}
               </button>
-              <ol className="grid flex-1 grid-cols-2 gap-px overflow-hidden rounded-md border border-border bg-border md:grid-cols-4">
+              <ol className="grid flex-1 grid-cols-2 gap-2 md:grid-cols-4">
                 {PROCESS_STEPS.map((s, i) => (
-                  <li key={s.title} className="bg-background">
+                  <li key={s.title} className="overflow-hidden rounded-md border border-border bg-background">
                     <button
                       type="button"
                       onClick={() => setStage(i)}

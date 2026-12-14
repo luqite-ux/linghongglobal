@@ -70,8 +70,8 @@ export default async function LocalizedHomePage({
         description={readText(showcaseMod, 'description', locale)}
       />
       <CapabilitiesSection
-        banner2={tenant.bannerUrls[1]}
-        banner3={tenant.bannerUrls[2]}
+        stampingImage={tenant.facilityStampingUrl}
+        metrologyImage={tenant.facilityMetrologyUrl}
         factoryGallery={tenant.factoryGallery}
         equipmentGallery={tenant.equipmentGallery}
         toolingGallery={tenant.toolingGallery}

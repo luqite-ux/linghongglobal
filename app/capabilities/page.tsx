@@ -23,8 +23,8 @@ export default async function CapabilitiesPage() {
       />
       <CapabilitiesSection
         standalone
-        banner2={tenant.bannerUrls[1]}
-        banner3={tenant.bannerUrls[2]}
+        stampingImage={tenant.facilityStampingUrl}
+        metrologyImage={tenant.facilityMetrologyUrl}
         factoryGallery={tenant.factoryGallery}
         equipmentGallery={tenant.equipmentGallery}
         toolingGallery={tenant.toolingGallery}

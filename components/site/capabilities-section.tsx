@@ -33,8 +33,8 @@ const GALLERY_GROUPS = [
 
 export function CapabilitiesSection({
   standalone = false,
-  banner2 = ASSETS.banner2,
-  banner3 = ASSETS.banner3,
+  stampingImage = ASSETS.facilityStamping,
+  metrologyImage = ASSETS.facilityMetrology,
   factoryGallery = [...FALLBACK_CAPABILITY_GALLERIES.factory],
   equipmentGallery = [...FALLBACK_CAPABILITY_GALLERIES.equipment],
   toolingGallery = [...FALLBACK_CAPABILITY_GALLERIES.tooling],
@@ -43,8 +43,8 @@ export function CapabilitiesSection({
   subtitleStyle,
 }: {
   standalone?: boolean
-  banner2?: string
-  banner3?: string
+  stampingImage?: string
+  metrologyImage?: string
   factoryGallery?: string[]
   equipmentGallery?: string[]
   toolingGallery?: string[]
@@ -85,28 +85,28 @@ export function CapabilitiesSection({
         )}
 
         <div className="mt-10 grid gap-6 md:grid-cols-2">
-          <figure className="overflow-hidden rounded-lg border border-border">
+          <figure className="overflow-hidden rounded-lg border border-border bg-white">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={banner2 || ASSETS.banner2}
+              src={stampingImage || ASSETS.facilityStamping}
               alt="Robotic stamping line with yellow robot arms beside large presses"
-              width={1200}
-              height={675}
-              className="aspect-[16/9] w-full object-cover object-right"
+              width={1600}
+              height={900}
+              className="aspect-[16/9] w-full object-cover object-center"
               loading="lazy"
             />
             <figcaption className="border-t border-border px-5 py-3 text-sm text-muted-foreground">
               Robotic 250T and 315T stamping lines
             </figcaption>
           </figure>
-          <figure className="overflow-hidden rounded-lg border border-border">
+          <figure className="overflow-hidden rounded-lg border border-border bg-white">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={banner3 || ASSETS.banner3}
+              src={metrologyImage || ASSETS.facilityMetrology}
               alt="Hexagon coordinate measuring machine inspecting a stamped part"
-              width={1200}
-              height={675}
-              className="aspect-[16/9] w-full object-cover object-right"
+              width={1600}
+              height={900}
+              className="aspect-[16/9] w-full object-cover object-center"
               loading="lazy"
             />
             <figcaption className="border-t border-border px-5 py-3 text-sm text-muted-foreground">

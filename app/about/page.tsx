@@ -61,14 +61,14 @@ export default async function AboutPage() {
             </div>
           </div>
           <div>
-            <div className="overflow-hidden rounded-lg border border-border">
+            <div className="overflow-hidden rounded-lg border border-border bg-white">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={tenant.bannerUrls[1] || tenant.factoryGallery[0] || '/placeholder.svg'}
+                src={tenant.facilityStampingUrl || tenant.factoryGallery[0] || '/placeholder.svg'}
                 alt="Robotic stamping line at Kunshan Linghong Hardware factory"
-                width={1200}
-                height={675}
-                className="aspect-[16/9] w-full object-cover object-right"
+                width={1600}
+                height={900}
+                className="aspect-[16/9] w-full object-cover object-center"
               />
             </div>
             <dl className="mt-6 border-t border-border">

@@ -30,9 +30,9 @@ export function CasesSection({ standalone = false }: { standalone?: boolean }) {
 
         <div className="mt-14">
           <h3 className="text-sm font-semibold uppercase tracking-wider text-muted-foreground">Tier-1 and OEM ecosystem</h3>
-          <ul className="mt-4 grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-3 lg:grid-cols-6">
+          <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
             {ECOSYSTEM.map((n) => (
-              <li key={n} className="flex h-20 items-center justify-center bg-background px-3 text-center font-heading text-base font-bold text-foreground">
+              <li key={n} className="flex h-20 items-center justify-center rounded-lg border border-border bg-background px-3 text-center font-heading text-base font-bold text-foreground">
                 {n}
               </li>
             ))}
