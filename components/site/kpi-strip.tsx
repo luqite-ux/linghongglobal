@@ -60,7 +60,7 @@ export function KpiStrip() {
         </div>
         <div className="lg:border-r lg:border-border lg:px-8">
           <p className="whitespace-nowrap font-mono text-3xl font-semibold tabular-nums text-foreground sm:text-4xl lg:text-5xl">
-            <CountUp to={5300} /> <span className="text-[0.55em] font-medium text-muted-foreground">m²</span>
+            <CountUp to={8300} /> <span className="text-[0.55em] font-medium text-muted-foreground">m²</span>
           </p>
           <p className="mt-2 text-sm font-medium text-foreground">Kunshan Facility</p>
           <p className="text-sm text-muted-foreground">Kunshan EDZ, Jiangsu</p>

@@ -79,12 +79,17 @@ export default async function HomePage() {
         <ProductShowcase
           categories={categories}
           products={products}
-          heading={readText(
-            showcaseMod,
-            'heading',
-            'en',
-            'Twelve stamping and busbar series built to drawing',
-          )}
+          heading={(() => {
+            const raw = readText(
+              showcaseMod,
+              'heading',
+              'en',
+              'Fourteen stamping and busbar series built to drawing',
+            )
+            return raw === 'Twelve stamping and busbar series built to drawing' && products.length >= 14
+              ? 'Fourteen stamping and busbar series built to drawing'
+              : raw
+          })()}
           description={readText(
             showcaseMod,
             'description',
@@ -98,6 +103,7 @@ export default async function HomePage() {
       <RevealBlock>
         <CapabilitiesSection
           stampingImage={tenant.facilityStampingUrl}
+          pressLineImage={tenant.facilityPressLineUrl}
           metrologyImage={tenant.facilityMetrologyUrl}
           factoryGallery={tenant.factoryGallery}
           equipmentGallery={tenant.equipmentGallery}

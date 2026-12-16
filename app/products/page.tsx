@@ -16,7 +16,7 @@ export const revalidate = 60
 export const metadata: Metadata = {
   title: 'Products',
   description:
-    'Twelve stamping and copper busbar series: EV/ESS busbars, electrode collectors, automotive stampings and precision hardware.',
+    'Fourteen stamping and copper busbar series: EV/ESS busbars, electrode collectors, automotive stampings and precision hardware.',
   alternates: { canonical: '/products' },
 }
 
@@ -55,7 +55,7 @@ export default async function ProductsPage({
         description={
           active
             ? active.description
-            : 'Twelve product series built to customer drawing from our Kunshan factory. Send a drawing for a specification review.'
+            : 'Fourteen product series built to customer drawing from our Kunshan factory. Send a drawing for a specification review.'
         }
       />
       <section className="bg-background py-12">

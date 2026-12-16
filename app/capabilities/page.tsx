@@ -19,11 +19,12 @@ export default async function CapabilitiesPage() {
       <PageIntro
         eyebrow="Capabilities"
         title="Manufacturing fleet, in-house tooling and QC metrology"
-        description="Robotic stamping lines, tool room machines and a measurement laboratory operating from one 5,300 m² Kunshan facility."
+        description="Robotic stamping lines, tool room machines and a measurement laboratory operating from one 8,300 m² Kunshan facility."
       />
       <CapabilitiesSection
         standalone
         stampingImage={tenant.facilityStampingUrl}
+        pressLineImage={tenant.facilityPressLineUrl}
         metrologyImage={tenant.facilityMetrologyUrl}
         factoryGallery={tenant.factoryGallery}
         equipmentGallery={tenant.equipmentGallery}

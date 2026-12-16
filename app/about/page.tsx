@@ -21,7 +21,7 @@ export default async function AboutPage() {
     ['Registered capital', '5,000,000 RMB'],
     ['Company established', tenant.establishedDate],
     ['Stamping heritage', `Since ${tenant.heritageYear}`],
-    ['Facility', '5,300 m², Building 4, No. 588 Xinghui Road, Kunshan EDZ'],
+    ['Facility', '8,300 m², Building 4, No. 588 Xinghui Road, Kunshan EDZ'],
     ['Robotic press fleet', '18+ lines (250T-315T) & 600T hydraulic press'],
     ['Quality registration', 'IATF 16949:2016 (No. 0546870)'],
   ]
@@ -37,7 +37,7 @@ export default async function AboutPage() {
         <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div className="space-y-5 text-base leading-relaxed text-muted-foreground">
             <p>
-              Operating from a 5,300 m² manufacturing facility in Kunshan Economic Development Zone (Suzhou, Jiangsu), we trace our stamping fabrication roots to 2009 and incorporated Kunshan Linghong Hardware Co., Ltd. on August 23, 2016.
+              Operating from an 8,300 m² manufacturing facility in Kunshan Economic Development Zone (Suzhou, Jiangsu), we trace our stamping fabrication roots to 2009 and incorporated Kunshan Linghong Hardware Co., Ltd. on August 23, 2016.
             </p>
             <p>
               We design, machine, wire-cut and maintain progressive dies in-house, run ten 315T and eight 250T robotic stamping lines alongside a 600T press, and finish parts with forming, vulcanized rubber insulation, PVC dip coating, insert molding, welding and CMM dimensional inspection under one roof.

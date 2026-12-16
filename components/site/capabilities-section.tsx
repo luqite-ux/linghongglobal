@@ -25,7 +25,7 @@ const GALLERY_GROUPS = [
   },
   {
     key: 'factory',
-    title: 'Kunshan 5,300 m² Manufacturing Bays',
+    title: 'Kunshan 8,300 m² Manufacturing Bays',
     description: 'Automated stamping, busbar forming/insulation, assembly and warehouse control at No. 588 Xinghui Road.',
     captionPrefix: 'Production Workshop',
   },
@@ -34,6 +34,7 @@ const GALLERY_GROUPS = [
 export function CapabilitiesSection({
   standalone = false,
   stampingImage = ASSETS.facilityStamping,
+  pressLineImage = ASSETS.facilityPressLine,
   metrologyImage = ASSETS.facilityMetrology,
   factoryGallery = [...FALLBACK_CAPABILITY_GALLERIES.factory],
   equipmentGallery = [...FALLBACK_CAPABILITY_GALLERIES.equipment],
@@ -44,6 +45,7 @@ export function CapabilitiesSection({
 }: {
   standalone?: boolean
   stampingImage?: string
+  pressLineImage?: string
   metrologyImage?: string
   factoryGallery?: string[]
   equipmentGallery?: string[]
@@ -84,7 +86,7 @@ export function CapabilitiesSection({
           </div>
         )}
 
-        <div className="mt-10 grid gap-6 md:grid-cols-2">
+        <div className="mt-10 grid gap-6 md:grid-cols-3">
           <figure className="overflow-hidden rounded-lg border border-border bg-white">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -97,6 +99,20 @@ export function CapabilitiesSection({
             />
             <figcaption className="border-t border-border px-5 py-3 text-sm text-muted-foreground">
               Robotic 250T and 315T stamping lines
+            </figcaption>
+          </figure>
+          <figure className="overflow-hidden rounded-lg border border-border bg-white">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={pressLineImage || ASSETS.facilityPressLine}
+              alt="Automated multi-press robotic stamping transfer line inside Kunshan Linghong workshop"
+              width={986}
+              height={634}
+              className="aspect-[16/9] w-full object-cover object-center"
+              loading="lazy"
+            />
+            <figcaption className="border-t border-border px-5 py-3 text-sm text-muted-foreground">
+              Automated multi-press robotic transfer line
             </figcaption>
           </figure>
           <figure className="overflow-hidden rounded-lg border border-border bg-white">

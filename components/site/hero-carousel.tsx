@@ -46,7 +46,7 @@ export function HeroCarousel({
     {
       bannerId: 'banner-1',
       image: bannerUrls[0] || ASSETS.banner1,
-      alt: 'Kunshan Linghong Hardware 5,300 square meter manufacturing facility exterior in Kunshan Economic Development Zone',
+      alt: 'Kunshan Linghong Hardware 8,300 square meter manufacturing facility exterior in Kunshan Economic Development Zone',
       eyebrow: primaryEyebrow,
       title: primaryTitle,
       body: primaryBody,

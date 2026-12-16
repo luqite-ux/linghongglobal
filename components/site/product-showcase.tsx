@@ -10,7 +10,7 @@ import { ProductCard } from './product-card'
 export function ProductShowcase({
   categories,
   products,
-  heading = 'Twelve stamping and busbar series built to drawing',
+  heading = 'Fourteen stamping and busbar series built to drawing',
   description = 'Select a manufacturing family below or inspect technical specifications, MOQ and multi-angle part views on any series.',
   headingStyle,
   descriptionStyle,

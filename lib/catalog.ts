@@ -20,6 +20,7 @@ export const FALLBACK_CAPABILITY_GALLERIES = {
     `${R2_PROD}/capability-factory__p12_img02_IM242.webp`,
   ],
   equipment: [
+    'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linghongglobal/facility/robotic-press-line-goanwin.webp',
     `${R2_PROD}/capability-equipment__p13_img01_IM245.webp`,
     `${R2_PROD}/capability-equipment__p13_img02_IM246.webp`,
     `${R2_PROD}/capability-equipment__p13_img03_IM247.webp`,
@@ -139,6 +140,7 @@ export type TenantPublicData = {
   seoKeywords: string[]
   bannerUrls: string[]
   facilityStampingUrl: string
+  facilityPressLineUrl: string
   facilityMetrologyUrl: string
   factoryGallery: string[]
   equipmentGallery: string[]
@@ -249,6 +251,7 @@ export const getTenantSiteData = unstable_cache(
       ],
       bannerUrls: [ASSETS.banner1, ASSETS.banner2, ASSETS.banner3],
       facilityStampingUrl: ASSETS.facilityStamping,
+      facilityPressLineUrl: ASSETS.facilityPressLine,
       facilityMetrologyUrl: ASSETS.facilityMetrology,
       factoryGallery: [...FALLBACK_CAPABILITY_GALLERIES.factory],
       equipmentGallery: [...FALLBACK_CAPABILITY_GALLERIES.equipment],
@@ -315,6 +318,7 @@ export const getTenantSiteData = unstable_cache(
       seoKeywords: pickI18nArray(data.seo_keywords_i18n as Record<string, unknown>, locale, defLang, fallback.seoKeywords),
       bannerUrls: Array.isArray(assets.banners) && assets.banners.length > 0 ? assets.banners.map(String) : fallback.bannerUrls,
       facilityStampingUrl: typeof assets.facilityStamping === 'string' && assets.facilityStamping.trim() ? assets.facilityStamping.trim() : fallback.facilityStampingUrl,
+      facilityPressLineUrl: typeof assets.facilityPressLine === 'string' && assets.facilityPressLine.trim() ? assets.facilityPressLine.trim() : fallback.facilityPressLineUrl,
       facilityMetrologyUrl: typeof assets.facilityMetrology === 'string' && assets.facilityMetrology.trim() ? assets.facilityMetrology.trim() : fallback.facilityMetrologyUrl,
       factoryGallery: Array.isArray(assets.factory) && assets.factory.length > 0 ? assets.factory.map(String) : fallback.factoryGallery,
       equipmentGallery: Array.isArray(assets.equipment) && assets.equipment.length > 0 ? assets.equipment.map(String) : fallback.equipmentGallery,
